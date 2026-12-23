@@ -1,0 +1,2 @@
+# Optional CPU grammar diagnostics, not an LLM provider.
+stanza==1.15.0

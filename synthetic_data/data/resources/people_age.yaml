@@ -1,0 +1,25 @@
+# DRAFT word lists for the age bands a scenario person can voice (age_18_30, age_31_50, age_51_plus). Read by sdg.people.PeopleTagger.
+# Band names are age_18_30, age_31_50, age_51_plus (a bare 18_30 would be read by YAML as the number 1830).
+# Every speaker is an adult, so a role that is a child (child, baby, teenage_*, boy, girl, schoolboy) can voice NO band:
+# it is never chosen as the speaker. Everything else defaults to all three bands.
+# Only the head phrase counts (see people_gender.yaml). Order of the rules:
+#   1. minor roles -> no band
+#   2. senior_roles (exact role) and senior_modifiers anywhere in the head phrase -> age_51_plus
+#   3. young_modifiers anywhere in the head phrase -> age_18_30
+#   4. the LAST head word: senior_head -> age_51_plus, young_head -> age_18_30, adult_head -> age_31_50 and age_51_plus
+#   5. otherwise all three bands
+# An explicit modifier beats the head word (young_mother -> age_18_30, elderly_mother -> age_51_plus).
+# "senior" alone is NOT a modifier: senior_engineer, senior_agent mean rank, not age. Add true elders to senior_roles.
+# The overrides at the bottom win over everything. Shape: <scenario_id>: {<role>: [bands]} ([] = cannot speak).
+# Not reviewed by a native speaker; the guesses below are reasoned, not measured.
+version: people-age-v1
+minor_roles: [boy, girl]
+minor_last_words: [child, children, kid, kids, baby, infant, schoolboy, schoolgirl, schoolchild]
+minor_words: [teenage, teen]
+senior_roles: [senior, senior_citizen]
+senior_modifiers: [elderly, old, retired, retiree, pensioner]
+young_modifiers: [young, youth, student]
+senior_head: [grandmother, grandfather, grandparent, grandparents, grandma, grandpa, dadi, nani, dada, nana, elder, retiree, pensioner]
+young_head: [grandson, granddaughter, student]
+adult_head: [mother, mothers, father, fathers, uncle, uncles, aunt, aunts, mausi, chachi, chacha, bua, sasur, saas]
+overrides: {}

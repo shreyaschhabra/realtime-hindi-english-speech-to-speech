@@ -1,0 +1,8 @@
+{
+ "planned": 22,
+ "accepted": 22,
+ "rejected": 0,
+ "wall_s": 339,
+ "max_reattempts": 2,
+ "template_sha256": "4ae86751e91649e62037ce064eb3f51345da558782254293d820b9671d1429ce"
+}

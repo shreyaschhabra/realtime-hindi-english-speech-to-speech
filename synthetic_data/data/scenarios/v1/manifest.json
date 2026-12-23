@@ -1,0 +1,201 @@
+{
+  "scenario_set_version": "scen-v1",
+  "frozen": true,
+  "card_count": 924,
+  "schema_version": "scenario-card-v1",
+  "unique_id_count": 924,
+  "domain_counts": {
+    "agriculture_livestock": 44,
+    "automotive": 44,
+    "culture_religion_festivals": 45,
+    "education": 44,
+    "financial_services": 45,
+    "food_dining": 43,
+    "government_services": 45,
+    "healthcare": 43,
+    "home_utilities_housing": 45,
+    "insurance_claims": 44,
+    "legal_documents": 44,
+    "local_commerce_trade": 45,
+    "logistics_courier": 45,
+    "media_news_information": 45,
+    "shopping_delivery": 45,
+    "social_family": 45,
+    "sports_hobbies": 43,
+    "technology_internet": 45,
+    "telecom": 35,
+    "travel_transport": 45,
+    "workplace_scheduling": 45
+  },
+  "source_collection": "combine_scenario.zip (final combined collection, 924 records)",
+  "source_archive_sha256": "b16b24653c2e3dccd258a857052a605cb25f77bd76b186c24d8c8156aef5aae7",
+  "imported_at": "2026-10-21T16:01:35.171208Z",
+  "source_provenance": [
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scenarios/PROMPT.md v1",
+      "date": "2026-10-20",
+      "count": 38
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scenarios/PROMPT.md v2",
+      "date": "2026-10-20",
+      "count": 466
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, agriculture_livestock trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, automotive trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, culture_religion_festivals trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, education trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, financial_services trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, food_dining trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, government_services trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, healthcare trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, home_utilities_housing trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, insurance_claims trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, legal_documents trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, local_commerce_trade trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, logistics_courier trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, media_news_information trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, shopping_delivery trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, social_family trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, sports_hobbies trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, technology_internet trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, telecom trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, travel_transport trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, workplace_scheduling trial",
+      "date": "2026-10-20",
+      "count": 20
+    }
+  ],
+  "curation_counts": {
+    "accepted_automated_screen; human_reviewed=false": 90
+  },
+  "human_review_recorded": false,
+  "files": {
+    "agriculture_livestock.jsonl": "6fd140b7627d055ef58c47d9e6fb8a77abb9eefbbf56d5ebe16d4a646ed241b7",
+    "automotive.jsonl": "61bc90912e862d30775405474fe58fcde41b6f4883663f81de8b24c2ddde914b",
+    "culture_religion_festivals.jsonl": "d38a743828ef570ba0ce16143188d31ec4a034b0e409ffed3e527bc9075623a8",
+    "education.jsonl": "7379da66ce39c5e0b7c2adf4920df9c70ad6fbeff2ef19621809174248b43ef7",
+    "financial_services.jsonl": "e03749a3bbfaef53a0356ccdb03fd77eb6ddd6ea26e0f19cbfa6ecfe988cb50f",
+    "food_dining.jsonl": "5886423504cabc87996a67a88302db2e034b14a66eef3e6344b02068a20af80c",
+    "government_services.jsonl": "6af9bf62b3a662565567a134040c1897f967e2f1d20a31bcbea6cf2671fc5577",
+    "healthcare.jsonl": "a556f60a2a5103982991a287fe43afbebb7292d51ed2d278585301326d2ec855",
+    "home_utilities_housing.jsonl": "5994f157d0eb4dc03568cbffec21d5f385b0f29488f88444e54d792de82e3f9b",
+    "insurance_claims.jsonl": "0c102aecb7478a86a2e0ec23e94d1d42990154d84cc6dc33873b0fbfbe741228",
+    "legal_documents.jsonl": "270af34db43c30e6950c7b857ace9b9a472bd88b70fb88c636a7b19ab3605ec4",
+    "local_commerce_trade.jsonl": "1a4b186c108b47c1abcf27f71e80f1f75e2a965fc6aac983ff7bc5fd3d11968c",
+    "logistics_courier.jsonl": "3ca0de8c61bb4fd2515d442bc0940577ff229468623280f8476bf4e733689849",
+    "media_news_information.jsonl": "5200645ef5df9b47523d1859bdac38803636f515ec11be6e617bae0d73a8aa96",
+    "shopping_delivery.jsonl": "ff3adfeba9e8ee0ce6061a3e18977156161f3a798c1bc614fb0d8dbec1b4d8eb",
+    "social_family.jsonl": "220ac939b87b4bed7d87edab2e91879241a8f26c5286724a2e3c2381783b0e41",
+    "sports_hobbies.jsonl": "c0d7221553d4769da57b3555fb3cffd53965b7af5883244c80a16d6c40f4dbaa",
+    "technology_internet.jsonl": "a00dc7835ecd95108e4a85e98d7cebe8af82fa214d1fe6e378bc50d498fb2e68",
+    "telecom.jsonl": "7e85625775a161b0cc9056f6a8362372c0eaab89ec6b51c9237d2ab928876fb6",
+    "travel_transport.jsonl": "7d7ae66804a27d45e7aac8c031660c04546d18a58214f4431581d977eaec7fd7",
+    "workplace_scheduling.jsonl": "74252183d64804f997d1a6d918ac0b321f1ba2eab7925159a1c99253aef2a1a6"
+  },
+  "content_fingerprint": "c6ee0ee2bc589cf4c0ac7698090f925d4185cf989489660976f4d7763dd5c128"
+}

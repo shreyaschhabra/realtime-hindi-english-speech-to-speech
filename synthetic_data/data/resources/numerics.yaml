@@ -1,0 +1,175 @@
+# Numeric sampling profiles for EntityCatalog. DRAFT values: curated for plausibility, not an approved
+# research decision. Keywords are matched (lower-case substring) against the brief's `from` hint.
+resources_version: numerics-v2-draft-2026-11-01
+
+amount_styles: {standard: 0.50, colloquial: 0.30, sau_based: 0.20}   # requested style weights
+amount_granularity: [[1000000, 1], [500000, 2], [100000, 3], [50000, 2], [10000, 3], [5000, 2], [1000, 4], [500, 3], [100, 4], [50, 2], [10, 2], [1, 1]]  # [step, weight]; a step is used only if step*5 <= value
+
+amount_profiles:          # ranges are [min, max, weight] in rupees
+  - {name: micro, paise_prob: 0.05, ranges: [[10, 99, 2], [100, 999, 6]],
+     keywords: [recharge, fare, toll, parking, tip, late fee, penalty, fine, cab, auto, meal, tea, snack, delivery charge, data pack, top-up, topup]}
+  - {name: small, paise_prob: 0.02, ranges: [[100, 999, 3], [1000, 9999, 5]],
+     keywords: [bill, fee, ticket, charge, price, cost, grocer*, shopping, order, refund, deposit, rent of, tuition, medicine, repair, subscription, plan, cash, withdraw]}
+  - {name: medium, paise_prob: 0.0, ranges: [[1000, 9999, 3], [10000, 99999, 5]],
+     keywords: [emi, premium, school fee, rent, installment, instalment, payment, advance, wage, bonus, scholarship, fee of, hospital, treatment, equipment, wedding, amount sent, amount paid, transfer, debit]}
+  - {name: large, paise_prob: 0.0, ranges: [[10000, 99999, 2], [100000, 999999, 5]],
+     keywords: [salary, loan, claim, compensation, settlement, deposit of, insurance, pension, sum, subsidy, insured, invoice, tractor, vehicle, bike price]}
+  - {name: property, paise_prob: 0.0, ranges: [[100000, 999999, 2], [1000000, 9999999, 5], [10000000, 50000000, 2]],
+     keywords: [property, land, plot, flat, registry, mortgage, home loan, house price, sale deed, gold, farm price, shop price, agreement value, circle rate, stamp duty base]}
+domain_amount_profile:    # used when no keyword matches; value is the profile name
+  agriculture_livestock: medium
+  automotive: large
+  culture_religion_festivals: small
+  education: medium
+  financial_services: medium
+  food_dining: small
+  government_services: small
+  healthcare: medium
+  home_utilities_housing: medium
+  insurance_claims: large
+  legal_documents: medium
+  local_commerce_trade: small
+  logistics_courier: small
+  media_news_information: small
+  shopping_delivery: small
+  social_family: medium
+  sports_hobbies: small
+  technology_internet: small
+  telecom: micro
+  travel_transport: small
+  workplace_scheduling: medium
+default_amount_profile: small
+
+percent_style_weights: {colloquial: 0.5, decimal: 0.5}   # for values like 7.5: साढ़े सात vs सात दशमलव पाँच
+percent_profiles:         # value = min + k*step
+  - {name: rate, min: 1, max: 24, step: 0.5, keywords: [interest, rate, yield, return]}
+  - {name: discount, min: 5, max: 70, step: 5, keywords: [discount, offer, sale, cashback, "off"]}
+  - {name: tax, min: 5, max: 30, step: 5, keywords: [tax, gst, slab, tds, duty, commission, brokerage]}
+  - {name: ratio, min: 50, max: 90, step: 5, keywords: [ratio, margin, coverage, share, refund, attendance, marks, score]}
+  - {name: change, min: 1, max: 30, step: 1, keywords: [increase, hike, rise, drop, growth, cut, reduction, burn]}
+default_percent_profile: change
+
+count_profiles:           # integer counts; weights decay with value
+  - {name: days, min: 1, max: 30, keywords: [day, days, week]}
+  - {name: minutes, min: 5, max: 120, keywords: [minute, late, delay, wait]}
+  - {name: hours, min: 1, max: 24, keywords: [hour]}
+  - {name: few, min: 1, max: 10, keywords: [passenger, bag, seat, person, people, child, member, guest, helper, ticket, parcel, box, item, room, bed]}
+  - {name: year, min: 2015, max: 2026, keywords: [year, passing year, batch]}
+  - {name: number, min: 1, max: 100, keywords: [question, page, ward, number, roll, serial, rank]}
+default_count_profile: {name: general, min: 1, max: 20}
+ordinal_keywords: [ordinal, rank, position, installment, instalment, floor, edition, attempt, round, term, turn, first, second, third]
+ordinal_max: 10
+
+quantity_units:           # `values` or min/max/step; `fractions` allows quarter-multiple colloquial forms; `pav` allows पाव/पौन
+  - {key: kg, aliases: [केजी, किलोग्राम, किलोग्राम्स, किलोज़], dev: किलो, min: 0.25, max: 20, step: 0.25, fractions: true, pav: true,
+     keywords: [weight, kg, grain, wheat, rice, sugar, produce, vegetable, fruit, load, flour, dal, fertili*, seed, sack, scale]}
+  - {key: gram, aliases: [ग्राम्स], dev: ग्राम, min: 50, max: 1000, step: 50, fractions: true, pav: false, keywords: [gram, spice, medicine dose, gold weight]}
+  - {key: quintal, aliases: [क्विंटल्स], dev: क्विंटल, min: 1, max: 60, step: 0.5, fractions: true, pav: false, keywords: [quintal, harvest, yield, crop, procurement, mandi]}
+  - {key: tonne, aliases: [टन्स], dev: टन, min: 1, max: 30, step: 0.5, fractions: true, pav: false, keywords: [tonne, ton, truck load, cargo, capacity]}
+  - {key: litre, aliases: [लिटर, लीटर्स], dev: लीटर, min: 0.25, max: 20, step: 0.25, fractions: true, pav: true, keywords: [litre, liter, milk, oil, fuel, petrol, diesel, water, tank]}
+  - {key: km, aliases: [केएम, किलोमीटर्स], dev: किलोमीटर, min: 1, max: 500, step: 1, fractions: false, pav: false, keywords: [kilometre, kilometer, km, distance, route, mileage]}
+  - {key: metre, aliases: [मीटर्स], dev: मीटर, min: 1, max: 100, step: 1, fractions: true, pav: false, keywords: [metre, meter, length, height, width, cloth, pipe, cable]}
+  - {key: acre, aliases: [एकर, एकड, एकड़्स], dev: एकड़, min: 0.5, max: 20, step: 0.5, fractions: true, pav: false, keywords: [acre, area sown, land holding, farm size, field size, plot size]}
+  - {key: bigha, aliases: [बीघे], dev: बीघा, min: 1, max: 20, step: 0.5, fractions: true, pav: false, keywords: [bigha, total land, heir, holding]}
+  - {key: sqft, aliases: [वर्ग फीट, स्क्वायर फ़ीट, स्क्वायर फीट, स्क्वेयर फ़ुट, स्क्वायर फुट], dev: वर्ग फ़ुट, min: 200, max: 5000, step: 50, fractions: false, pav: false, keywords: [sq ft, square feet, carpet, built-up, floor area, flat size, shop size]}
+  - {key: gb, aliases: [जी बी], dev: जीबी, values: [1, 1.5, 2, 3, 4, 5, 8, 10, 16, 32, 50, 64, 128, 256], fractions: true, pav: false,
+     keywords: [data, storage, memory, gb, plan size, data limit, download, pack]}
+  - {key: mbps, aliases: [एम बी पी एस], dev: एमबीपीएस, values: [2, 5, 10, 20, 50, 100, 200, 300, 500], fractions: false, pav: false, keywords: [speed, mbps, bandwidth, broadband]}
+  - {key: minute, aliases: [मिनिट, मिनट्स], dev: मिनट, min: 5, max: 120, step: 5, fractions: false, pav: false, keywords: [minute, duration of call, talk time, session length]}
+  - {key: hour, aliases: [घंटा, घंटों, आवर, आवर्स], dev: घंटे, min: 1, max: 24, step: 0.5, fractions: true, pav: false, keywords: [hour, duration, module duration, shift, working hours, battery backup]}
+  - {key: day, aliases: [दिनों, डे, डेज़], dev: दिन, min: 1, max: 30, step: 1, fractions: false, pav: false, keywords: [day, validity, leave, notice period]}
+  - {key: month, aliases: [महीना, महीनों, मंथ, मंथ्स], dev: महीने, min: 1, max: 24, step: 1, fractions: false, pav: false, keywords: [month, tenure, lock-in, warranty]}
+  - {key: decibel, aliases: [डीबी], dev: डेसिबल, values: [45, 50, 55, 60, 65, 70, 75, 80, 100], fractions: false, pav: false, keywords: [decibel, loudspeaker, noise, sound limit, db]}
+  - {key: dozen, aliases: [डज़न], dev: दर्जन, min: 0.5, max: 10, step: 0.5, fractions: true, pav: false, keywords: [dozen, eggs, bananas]}
+  - {key: unit, aliases: [यूनिट्स], dev: यूनिट, min: 50, max: 800, step: 10, fractions: false, pav: false, keywords: [electricity unit, units consumed, meter reading, consumption]}
+  # added 1 Nov 2026: units across weight, volume, length, land (by region), data, power, temperature, speed, time, packs, foreign currency,
+  # each with its Hindi and English spoken forms. Land sizes vary by state; only the spoken unit and a plausible count are used, never a conversion.
+  - {key: milligram, dev: मिलीग्राम, aliases: [एमजी, मिलीग्राम्स], values: [5, 10, 20, 25, 40, 50, 100, 250, 500, 650], fractions: false, pav: false, keywords: [mg, milligram, tablet strength, dose strength]}
+  - {key: tola, dev: तोला, aliases: [तोले], min: 0.5, max: 20, step: 0.5, fractions: true, pav: false, keywords: [tola, gold, jewellery weight, silver]}
+  - {key: ml, dev: एमएल, aliases: [मिलीलीटर, मिली, मिलीलीटर्स], values: [5, 10, 15, 30, 50, 100, 150, 200, 250, 300, 500, 750], fractions: false, pav: false, keywords: [ml, millilitre, syrup, bottle size, dose, perfume]}
+  - {key: cm, dev: सेंटीमीटर, aliases: [सेमी, सीएम], min: 1, max: 200, step: 1, fractions: false, pav: false, keywords: [cm, centimetre, height, wound, size]}
+  - {key: mm, dev: मिलीमीटर, aliases: [एमएम], min: 1, max: 100, step: 1, fractions: false, pav: false, keywords: [mm, millimetre, rainfall, pipe diameter, thickness]}
+  - {key: inch, dev: इंच, aliases: [इंचेस], values: [1, 2, 3, 4, 6, 12, 24, 32, 40, 43, 50, 55, 65], fractions: false, pav: false, keywords: [inch, screen size, tv size, waist, pipe]}
+  - {key: foot, dev: फ़ुट, aliases: [फीट, फुट, फ़ीट], min: 1, max: 60, step: 1, fractions: true, pav: false, keywords: [foot, feet, height, length of room, depth of borewell, wall]}
+  - {key: yard, dev: गज, aliases: [यार्ड], min: 1, max: 50, step: 0.5, fractions: true, pav: false, keywords: [yard, gaj, cloth length, suit piece]}
+  - {key: hectare, dev: हेक्टेयर, aliases: [हेक्टर], min: 0.5, max: 20, step: 0.5, fractions: true, pav: false, keywords: [hectare, ha, crop area, insured area]}
+  - {key: sqyard, dev: वर्ग गज, aliases: [स्क्वायर यार्ड, गज़ का प्लॉट], values: [50, 60, 80, 100, 120, 150, 200, 250, 300, 500], fractions: false, pav: false, keywords: [square yard, gaj, plot, plot size, plot area]}
+  - {key: sqm, dev: वर्ग मीटर, aliases: [स्क्वायर मीटर, स्क्वेयर मीटर], min: 20, max: 500, step: 5, fractions: false, pav: false, keywords: [square metre, sq m, built-up area]}
+  - {key: kanal, dev: कनाल, aliases: [कनालें], min: 1, max: 40, step: 1, fractions: true, pav: false, keywords: [kanal, punjab land, haryana land, jammu land, himachal land]}
+  - {key: marla, dev: मरला, aliases: [मरले], min: 1, max: 20, step: 1, fractions: true, pav: false, keywords: [marla, house plot punjab, haryana plot]}
+  - {key: biswa, dev: बिस्वा, aliases: [बिस्से, बिसवा], min: 1, max: 20, step: 1, fractions: false, pav: false, keywords: [biswa, up land, bihar land, uttarakhand land]}
+  - {key: katha, dev: कट्ठा, aliases: [कट्ठे, कठ्ठा, कट्ठा जमीन], min: 1, max: 20, step: 1, fractions: true, pav: false, keywords: [katha, bihar land, bengal land, assam land, jharkhand land]}
+  - {key: dhur, dev: धुर, aliases: [धूर], min: 1, max: 20, step: 1, fractions: false, pav: false, keywords: [dhur, bihar land small plot]}
+  - {key: guntha, dev: गुंठा, aliases: [गुंठे, गुंथा, गुंटा], min: 1, max: 40, step: 1, fractions: false, pav: false, keywords: [guntha, maharashtra land, karnataka land, telangana land, gujarat land]}
+  - {key: cent, dev: सेंट, aliases: [सेंट्स], min: 1, max: 100, step: 1, fractions: false, pav: false, keywords: [cent, kerala land, tamil nadu land, andhra land, house plot south]}
+  - {key: ground, dev: ग्राउंड, aliases: [ग्राउंड्स], min: 1, max: 10, step: 0.5, fractions: true, pav: false, keywords: [ground, chennai plot, tamil nadu plot]}
+  - {key: decimal, dev: डिसमिल, aliases: [डेसिमल, डिसमल], min: 1, max: 100, step: 1, fractions: false, pav: false, keywords: [decimal, dismil, odisha land, bengal land, bihar land, jharkhand land]}
+  - {key: mb, dev: एमबी, aliases: [मेगाबाइट, एम बी], values: [100, 200, 300, 500, 512, 700, 900], fractions: false, pav: false, keywords: [mb, megabyte, file size, attachment size, app size]}
+  - {key: tb, dev: टीबी, aliases: [टेराबाइट], values: [1, 2, 4], fractions: false, pav: false, keywords: [tb, terabyte, hard disk, cloud storage]}
+  - {key: mah, dev: एमएएच, aliases: [एम ए एच, मिलीएम्पियर आवर], values: [3000, 4000, 4500, 5000, 6000, 10000, 20000], fractions: false, pav: false, keywords: [mah, battery capacity, power bank]}
+  - {key: watt, dev: वॉट, aliases: [वाट, वॉट्स], values: [5, 9, 10, 12, 15, 20, 40, 60, 100, 150, 500, 750, 1000, 1500, 2000], fractions: false, pav: false, keywords: [watt, bulb, charger, appliance power, iron, heater]}
+  - {key: kw, dev: किलोवाट, aliases: [केडब्ल्यू, किलोवॉट], min: 1, max: 10, step: 0.5, fractions: true, pav: false, keywords: [kilowatt, kw, sanctioned load, solar capacity, connected load]}
+  - {key: volt, dev: वोल्ट, aliases: [वोल्ट्स], values: [5, 12, 24, 48, 110, 220, 230, 440], fractions: false, pav: false, keywords: [volt, voltage, battery voltage, supply voltage]}
+  - {key: ampere, dev: एम्पियर, aliases: [एम्प, एम्पीयर], values: [5, 6, 10, 15, 16, 32, 63], fractions: false, pav: false, keywords: [ampere, amp, mcb, socket rating]}
+  - {key: hp, dev: हॉर्सपावर, aliases: [एचपी, हॉर्स पावर], values: [0.5, 1, 1.5, 2, 3, 5, 7.5, 10], fractions: true, pav: false, keywords: [hp, horsepower, pump motor, tubewell motor, submersible]}
+  - {key: degree, dev: डिग्री, aliases: [डिग्री सेल्सियस, डिग्री फ़ारेनहाइट, डिग्री फारेनहाइट], values: [30, 35, 36, 37, 38, 39, 40, 42, 45, 47, 99, 100, 101, 102, 103, 104], fractions: false, pav: false, keywords: [degree, temperature, fever, heat, weather, ac setting]}
+  - {key: kmph, dev: किलोमीटर प्रति घंटा, aliases: [केएमपीएच, किलोमीटर पर आवर, किलोमीटर की रफ़्तार], values: [20, 30, 40, 50, 60, 80, 100, 120], fractions: false, pav: false, keywords: [speed, speed limit, kmph, overspeeding]}
+  - {key: cc, dev: सीसी, aliases: [सी सी], values: [100, 110, 125, 150, 160, 200, 350, 1000, 1200, 1500], fractions: false, pav: false, keywords: [cc, engine capacity, bike engine]}
+  - {key: second, dev: सेकंड, aliases: [सेकेंड, सेकंड्स], min: 5, max: 60, step: 5, fractions: false, pav: false, keywords: [second, seconds, delay, otp validity, timer]}
+  - {key: week, dev: हफ़्ते, aliases: [हफ्ते, हफ़्ता, हफ्ता, सप्ताह, वीक, वीक्स], min: 1, max: 12, step: 1, fractions: false, pav: false, keywords: [week, weeks, notice, course length, delivery time]}
+  - {key: year, dev: साल, aliases: [वर्ष, बरस, ईयर, ईयर्स], min: 1, max: 40, step: 1, fractions: true, pav: false, keywords: [year, years, age, tenure, experience, policy term, warranty years, lease]}
+  - {key: packet, dev: पैकेट, aliases: [पैकेट्स, पुड़िया], min: 1, max: 50, step: 1, fractions: false, pav: false, keywords: [packet, pack, sachet, biscuit, milk packet]}
+  - {key: bottle, dev: बोतल, aliases: [बोतलें, बॉटल], min: 1, max: 24, step: 1, fractions: false, pav: false, keywords: [bottle, syrup bottle, water bottle, oil bottle]}
+  - {key: sack, dev: बोरी, aliases: [बोरे, बोरियाँ, बैग], min: 1, max: 100, step: 1, fractions: false, pav: false, keywords: [sack, bag of cement, urea bag, grain bag]}
+  - {key: crate, dev: क्रेट, aliases: [कैरेट, क्रेट्स], min: 1, max: 100, step: 1, fractions: false, pav: false, keywords: [crate, tomato crate, mango crate, egg tray]}
+  - {key: box, dev: डिब्बे, aliases: [डिब्बा, बॉक्स], min: 1, max: 50, step: 1, fractions: false, pav: false, keywords: [box, sweet box, carton box, parcel box]}
+  - {key: carton, dev: कार्टन, aliases: [कार्टून, कार्टन्स], min: 1, max: 50, step: 1, fractions: false, pav: false, keywords: [carton, cartons, wholesale pack]}
+  - {key: strip, dev: स्ट्रिप, aliases: [पत्ते, पत्ता, स्ट्रिप्स], min: 1, max: 10, step: 1, fractions: false, pav: false, keywords: [strip, medicine strip, tablet strip]}
+  - {key: tablet, dev: गोली, aliases: [गोलियाँ, टैबलेट, टैबलेट्स], min: 1, max: 30, step: 1, fractions: true, pav: false, keywords: [tablet, pill, medicine count, dose count]}
+  - {key: piece, dev: पीस, aliases: [नग], min: 1, max: 100, step: 1, fractions: false, pav: false, keywords: [piece, pieces, items, units ordered]}
+  - {key: pair, dev: जोड़ी, aliases: [जोड़े, पेयर], min: 1, max: 10, step: 1, fractions: false, pav: false, keywords: [pair, shoes, earrings, bangles set]}
+  - {key: bundle, dev: गट्ठर, aliases: [गट्ठे, बंडल], min: 1, max: 50, step: 1, fractions: false, pav: false, keywords: [bundle, fodder, berseem, wire bundle, notes bundle]}
+  - {key: trolley, dev: ट्रॉली, aliases: [ट्रॉलियाँ], min: 1, max: 20, step: 1, fractions: false, pav: false, keywords: [trolley, tractor trolley, load of sand, bricks load]}
+  - {key: cylinder, dev: सिलेंडर, aliases: [सिलिंडर], min: 1, max: 5, step: 1, fractions: false, pav: false, keywords: [cylinder, gas cylinder, oxygen cylinder, refill]}
+  - {key: plate, dev: प्लेट, aliases: [प्लेटें], min: 10, max: 500, step: 10, fractions: false, pav: false, keywords: [plate, catering, guests, per plate, thali count]}
+  - {key: ticket, dev: टिकट, aliases: [टिकटें, टिकट्स], min: 1, max: 10, step: 1, fractions: false, pav: false, keywords: [ticket, tickets, passes, seats booked]}
+  - {key: dose, dev: खुराक, aliases: [डोज़, डोज], min: 1, max: 5, step: 1, fractions: false, pav: false, keywords: [dose, vaccine dose, booster]}
+  - {key: spoon, dev: चम्मच, aliases: [स्पून], min: 1, max: 5, step: 0.5, fractions: true, pav: false, keywords: [spoon, teaspoon, syrup dose, recipe]}
+  - {key: glass, dev: गिलास, aliases: [ग्लास], min: 1, max: 10, step: 1, fractions: false, pav: false, keywords: [glass, water intake, lassi]}
+  - {key: usd, dev: डॉलर, aliases: [डॉलर्स, यूएस डॉलर], min: 50, max: 5000, step: 50, fractions: false, pav: false, keywords: [dollar, usd, remittance from us, freelance payment]}
+  - {key: aed, dev: दिरहम, aliases: [दिरहम्स, यूएई दिरहम], min: 100, max: 10000, step: 100, fractions: false, pav: false, keywords: [dirham, aed, dubai salary, gulf remittance]}
+  - {key: sar, dev: रियाल, aliases: [सऊदी रियाल, रियाल्स], min: 100, max: 10000, step: 100, fractions: false, pav: false, keywords: [riyal, saudi salary, gulf remittance]}
+  - {key: eur, dev: यूरो, aliases: [यूरोज़], min: 50, max: 5000, step: 50, fractions: false, pav: false, keywords: [euro, eur, europe payment]}
+  - {key: gbp, dev: पाउंड, aliases: [पाउंड्स, ब्रिटिश पाउंड], min: 50, max: 5000, step: 50, fractions: false, pav: false, keywords: [pound, gbp, uk remittance]}
+domain_quantity_units:    # fallback list when no keyword matches (explicitly recorded as unit_source=domain)
+  agriculture_livestock: [kg, quintal, acre, bigha, litre]
+  telecom: [gb, mbps, minute]
+  technology_internet: [gb, mbps, hour]
+  food_dining: [kg, litre, gram]
+  shopping_delivery: [kg, gram, litre]
+  local_commerce_trade: [kg, gram, litre, metre]
+  logistics_courier: [kg, tonne, km]
+  travel_transport: [km, kg, hour]
+  home_utilities_housing: [unit, litre, sqft, metre]
+  legal_documents: [acre, bigha, sqft]
+  education: [hour, day, month]
+  healthcare: [gram, litre, day]
+  workplace_scheduling: [hour, day, minute]
+  personal_services: [inch, metre, piece, ml]
+  investments_tax: [year, month, tola]
+  events_entertainment: [ticket, plate, hour]
+default_quantity_units: [kg, litre, metre]
+
+date_kind_weights: {dom: 0.25, dom_month: 0.10, day_month: 0.25, full_date: 0.15, relative: 0.15, weekday: 0.10}   # dom_month = इस / अगले / पिछले महीने की N तारीख (added 31 Oct 2026)
+# कल and परसों are both past and future in Hindi; the canonical value records which one is meant
+# (attribute `direction`), and the writer must use the matching tense.
+relative_dates: [[परसों, "-2d"], [कल, "-1d"], [आज, "0d"], [कल, "+1d"], [परसों, "+2d"]]
+date_years: [2025, 2026, 2027]
+date_day_weights: {1: 3, 5: 2, 10: 3, 15: 4, 20: 3, 25: 3, 30: 2}   # other days weight 1
+time_style_weights: {clock: 0.75, baje_minute: 0.25}   # clock = सवा/साढ़े/पौने forms where exact
+
+# Value forms added 31 Oct 2026 (the manual-transcripts taxonomy has them; shares are proposed, not measured against real speech).
+approx_amount_share: 0.08     # share of standard whole-rupee amounts of 100 or more said as "करीब / लगभग / यही कोई <amount>"
+approx_prefixes: [करीब, लगभग, यही कोई]
+time_relation_share: 0.20     # share of times said with a relation
+time_relations: {after: के बाद, before: से पहले, around: के आसपास}

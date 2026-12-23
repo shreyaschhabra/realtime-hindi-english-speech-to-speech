@@ -1,0 +1,25 @@
+# DRAFT word lists for tagging scenario people by gender (ARCHITECTURE.md §7). Read by sdg.people.PeopleTagger.
+# Roles are snake_case ids such as groom_mother or woman_customer. Only the head phrase counts: it stops at a
+# head_stops word ("member_with_daughter" -> member), and "-in-law" is dropped ("brother-in-law" -> brother).
+# - head_words decide a role only as its LAST word: groom_mother -> female, wife_lawyer (her lawyer) -> neutral.
+# - modifiers count anywhere in the head phrase: woman_customer -> female. If they conflict with the head, the head wins
+#   (boy_aunt -> female).
+# Pronouns in a person's description are hints for human review, never tags ("his" often means someone else).
+version: people-gender-v1
+head_words:
+  female: [mother, mothers, wife, wives, daughter, daughters, sister, sisters, aunt, aunts, grandmother, granddaughter,
+           bride, brides, niece, landlady, hostess, housewife, maid, actress, mausi, chachi, bua, didi, bhabhi, bahu,
+           dadi, nani, saas]
+  male: [father, fathers, husband, husbands, son, sons, brother, brothers, uncle, uncles, grandfather, grandson,
+         groom, grooms, nephew, landlord, businessman, salesman, milkman, lineman, boatman, watchman, middleman,
+         foreman, headmaster, postman, monk, chacha, dada, nana, bhaiya, sasur, devar, jija,
+         imam, maulvi, maulana, qazi, muezzin, pandit, pujari, purohit, priest, granthi, ragi, mahant]   # religious roles held by men in practice (pilot, 1 Nov 2026)
+modifiers:
+  female: [woman, women, girl, girls, lady, ladies, female, widow, schoolgirl]
+  male: [man, men, boy, boys, gentleman, male, widower, schoolboy]
+# A role's head phrase stops at these words; what follows describes someone or something else.
+# "on" is quoted because a bare on is YAML true.
+head_stops: [of, with, who, whose, whom, from, for, at, in, "on", to, that, which, abroad]
+pronouns:
+  female: [she, her, hers, herself]
+  male: [he, him, his, himself]

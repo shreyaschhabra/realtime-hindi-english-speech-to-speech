@@ -1,0 +1,87 @@
+# ILLUSTRATIVE configuration. NOT approved production settings.
+# In particular these are placeholders chosen only to exercise validation:
+#   - hours_total: 140 and max_scripts_per_scenario: 25
+#   - the equal domain shares in domains.yaml
+#   - all quota shares, duration bands, entity ranges and disfluency budgets
+#   - the script similarity threshold is 0.93 on the Granite embedder
+# Items ARCHITECTURE.md marks "decided" (e.g. the embedder, config-driven bands) fix the
+# *mechanism* only; the numbers stay open until reviewed and the pilot is run.
+config_version: pipeline-v25-2026-11-06-v17    # bump on every value change; tests/config_fingerprints.json must match
+status: illustrative            # illustrative | approved
+planner_version: planner-v1
+scenario_set_version: scen-v3   # refreshed 6 Nov 2026: 1,029 cards across 24 domains
+
+budget:
+  hours_total: 140              # PROVISIONAL generation target, not a promise: filtering will leave fewer; the best 200 h of the combined real and synthetic pool are kept. Was 170 until 31 Oct (owner decision)
+  hours_cap: 200                # PS cap, total synthetic + real
+  max_scripts_per_scenario: 25  # cap; 140 h over 883 scenarios needs about 21 each; the per-scenario count is set by hours
+  voices_per_script: 1
+  words_per_second: 2.6         # 5 Nov 2026: 2.1 -> 2.6. Real TTS (Gemini 3.8 Flash-Lite, mapped voices, 58 clips, pilot2 + e2e_10min) pooled 2.55 and 2.60 w/s, audio = 0.80 of planned at 2.1; was 2.1 (1 Nov, 18 clips, 2.06). Measured WITHOUT a style field: re-measure when the style field is on (an earlier casual style prompt read slower, 1.90)
+  minimal_pair_share_cap: 0.10  # only checked at config load (pair share <= cap); the planner does not read it
+
+duration_bands:                 # seconds; contiguous, max <= 60 (PS clip limit). Bands are targets: clips are
+                                # re-bucketed by measured length after TTS. target_max_s caps a band's per-slot targets.
+  - {name: d05_10, min_s: 5,  max_s: 10, share: 0.05}   # 1 Nov 2026: 0.10 -> 0.05
+  - {name: d10_20, min_s: 10, max_s: 20, share: 0.25}
+  - {name: d20_40, min_s: 20, max_s: 40, share: 0.45}
+  - {name: d40_60, min_s: 40, max_s: 60, share: 0.25, target_max_s: 52}   # 1 Nov: share 0.20 -> 0.25; target_max 55 -> 52. 6 Nov: over-tolerance +20% is capped at 58 s of speech (150 words at 2.6 w/s) so a 52 s target cannot plan past the 60 s limit
+
+entities_per_band:              # inclusive [min, max]
+  d05_10: [1, 2]
+  d10_20: [2, 3]
+  d20_40: [2, 5]
+  d40_60: [4, 8]
+
+disfluency_per_band:
+  d05_10: {min_count: 1, max_count: 1, allowed: [filled_pause, discourse_filler]}
+  d10_20: {min_count: 1, max_count: 2, allowed: [filled_pause, discourse_filler, repetition, false_start]}
+  d20_40: {min_count: 2, max_count: 3, allowed: [filled_pause, discourse_filler, repetition, false_start]}
+  d40_60: {min_count: 2, max_count: 4, allowed: [filled_pause, discourse_filler, repetition, false_start, prolongation, part_word_stutter]}
+
+quotas:                         # each axis sums to 1; dealt as exact decks by the planner
+  gender:   {female: 0.50, male: 0.50}
+  speech_register: {formal: 0.50, casual: 0.50}
+  age_band: {"age_18_30": 0.35, "age_31_50": 0.40, "age_51_plus": 0.25}   # persona axis (29 Oct); the TTS stage will use it to pick voices
+  mode:                         # real speech has almost no announcements or voice notes (shared-docs issue 12)
+    straight: 0.32
+    already_talking: 0.27
+    question: 0.15
+    complaint: 0.15
+    short_hello: 0.05
+    announcement: 0.03
+    voice_note: 0.03
+  hard_case:
+    none: 0.34
+    negation: 0.15
+    self_correction_entity: 0.15
+    condition: 0.10
+    refusal_confirmation: 0.10   # added 31 Oct 2026, proposed share, taken from none
+    approximate_relative: 0.06   # added 31 Oct 2026, proposed share, taken from none
+    minimal_pair_half: 0.10
+  pair_differs_in: {negation: 0.34, self_correction: 0.33, condition: 0.33}   # dealt over minimal pairs
+  position: {early: 0.34, mid: 0.33, late: 0.33}   # soft, requested and recorded
+  digit_style: {hindi_names: 0.55, english_names: 0.25, grouped: 0.15, english_grouped: 0.05}   # 30 Oct: Hindi names 0.60 to 0.55, English grouped (थर्टी सेवन) 0 to 0.05; real speakers read about 80% in Hindi names (shared-docs issue 12)
+
+mode_allowed_bands:             # joint constraints; modes not listed may use any band
+  voice_note: [d10_20, d20_40, d40_60]
+
+validation:                     # mechanical checks only; no judge call
+  max_attempts: 3               # hard cap on writer calls per slot: the first call and 2 reattempts (30 Oct); must be >= 1 + max_script_retries
+  word_count_tolerance: 0.25    # fraction below word_target (and above, unless the next line is set)
+  word_count_tolerance_over: 0.20  # 6 Nov 2026: +10% -> +20%, capped at 58 s of speech. +20% covers 79% of the Luna medium over-length rejects; +25% was reviewed and cut back
+
+similarity:
+  # Default on this machine. Swap ids live in scripts/muse_sample.py:
+  # gemma, bge (BAAI/bge-m3), minilm.
+  model: ibm-granite/granite-embedding-97m-multilingual-r2
+  mode: enforce                 # 1 Nov 2026 (owner): Granite rejects near-duplicates; a blocked transcript is retried within validation.max_attempts
+  threshold_script: 0.93        # cosine on entity-masked text, same domain, same run; used together with min_shared_4grams
+  calibration_version: granite-0.93-shared4-1-2026-11-01   # candidate rule from tuning_reasoning/similarity.md (41 labelled pairs, one labeller): to be re-checked on the generated set
+  max_script_retries: 2
+  min_shared_4grams: 1          # and at least one shared 4-word run of real words (entity masks excluded): precision 0.80 vs 0.38 for cosine alone, replay rejection 23% vs 63%
+
+llm:                            # provider-neutral settings; provider/model injected at runtime
+  writer:   {temperature: 0.8, max_output_tokens: 16384}  # T 0.8 chosen in the 30 Oct sweep (docs/research/single_model/tuning_reasoning/temperature.md); room above the 8000 reasoning budget
+
+prompts:                        # role -> file under config/prompts/
+  writer: writer_single_v17.md   # Plan/Entities/Draft/Check/Clip; strict counts, no numeric self-score or lexicon dump

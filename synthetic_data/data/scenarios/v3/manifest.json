@@ -1,0 +1,243 @@
+{
+  "scenario_set_version": "scen-v3",
+  "frozen": true,
+  "card_count": 1029,
+  "schema_version": "scenario-card-v1",
+  "unique_id_count": 1029,
+  "domain_counts": {
+    "agriculture_livestock": 49,
+    "automotive": 42,
+    "culture_religion_festivals": 44,
+    "education": 41,
+    "events_entertainment": 44,
+    "financial_services": 45,
+    "food_dining": 40,
+    "government_services": 44,
+    "healthcare": 43,
+    "home_utilities_housing": 49,
+    "insurance_claims": 42,
+    "investments_tax": 37,
+    "legal_documents": 38,
+    "local_commerce_trade": 47,
+    "logistics_courier": 43,
+    "media_news_information": 45,
+    "personal_services": 47,
+    "shopping_delivery": 44,
+    "social_family": 38,
+    "sports_hobbies": 42,
+    "technology_internet": 45,
+    "telecom": 35,
+    "travel_transport": 43,
+    "workplace_scheduling": 42
+  },
+  "source_collection": "scen-v2 with real media brands made generic (media 001-020) plus 3 new domains of 40 hand-written cards (personal_services, investments_tax, events_entertainment); every scen-v2 card read on 31 Oct 2026 (docs/card_review_2026-10-31.csv); 2026-11-06 audit: 33 near-duplicate cards removed, 57 cards corrected, and 67 new cards added (diversity batches 1-5) - see HANDOFF.md",
+  "source_archive_sha256": null,
+  "imported_at": "2026-11-06T01:48:51.842722Z",
+  "source_provenance": [
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scenarios/PROMPT.md v1",
+      "date": "2026-10-20",
+      "count": 38
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scenarios/PROMPT.md v2",
+      "date": "2026-10-20",
+      "count": 435
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scene-bank diversity batch 1 (owner-approved briefs)",
+      "date": "2026-11-06",
+      "count": 13
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scene-bank diversity batch 2 (owner-approved briefs)",
+      "date": "2026-11-06",
+      "count": 13
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scene-bank diversity batch 3 (owner-approved briefs)",
+      "date": "2026-11-06",
+      "count": 16
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scene-bank diversity batch 4 (owner-approved briefs)",
+      "date": "2026-11-06",
+      "count": 12
+    },
+    {
+      "model": "claude-opus-5-5",
+      "prompt": "scene-bank diversity batch 5 (owner-approved briefs)",
+      "date": "2026-11-06",
+      "count": 13
+    },
+    {
+      "model": "claude-opus-5.5 (written in session, reviewed by the owner)",
+      "prompt": "owner request 31 Oct 2026: add 2-3 thin domains; data/scenarios/new_domains_src",
+      "date": "2026-10-31",
+      "count": 111
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, agriculture_livestock trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, automotive trial",
+      "date": "2026-10-20",
+      "count": 18
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, culture_religion_festivals trial",
+      "date": "2026-10-20",
+      "count": 19
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, education trial",
+      "date": "2026-10-20",
+      "count": 17
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, financial_services trial",
+      "date": "2026-10-20",
+      "count": 18
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, food_dining trial",
+      "date": "2026-10-20",
+      "count": 17
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, government_services trial",
+      "date": "2026-10-20",
+      "count": 19
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, healthcare trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, home_utilities_housing trial",
+      "date": "2026-10-20",
+      "count": 15
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, insurance_claims trial",
+      "date": "2026-10-20",
+      "count": 18
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, legal_documents trial",
+      "date": "2026-10-20",
+      "count": 14
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, local_commerce_trade trial",
+      "date": "2026-10-20",
+      "count": 19
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, logistics_courier trial",
+      "date": "2026-10-20",
+      "count": 18
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, media_news_information trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, shopping_delivery trial",
+      "date": "2026-10-20",
+      "count": 19
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, social_family trial",
+      "date": "2026-10-20",
+      "count": 13
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, sports_hobbies trial",
+      "date": "2026-10-20",
+      "count": 19
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, technology_internet trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, telecom trial",
+      "date": "2026-10-20",
+      "count": 20
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, travel_transport trial",
+      "date": "2026-10-20",
+      "count": 18
+    },
+    {
+      "model": "grok-4.7",
+      "prompt": "docs/healthcare.jsonl schema, workplace_scheduling trial",
+      "date": "2026-10-20",
+      "count": 17
+    }
+  ],
+  "curation_counts": {
+    "accepted_automated_screen; human_reviewed=false": 66
+  },
+  "human_review_recorded": false,
+  "files": {
+    "agriculture_livestock.jsonl": "5fd5ba4a67f26622ab4658b20b9677facf5c7525ee1c03d8c3c8c8ea3d403183",
+    "automotive.jsonl": "d65bf6115d6c39954d79422f4c213d21e34006135538537dc61a74f28c2de3bf",
+    "culture_religion_festivals.jsonl": "54d249ffb6ddee86c2e38a815438dab74ea9dab876373e779ad44a1555d9a971",
+    "education.jsonl": "368b7293375a191ac69b1b0a0100b58e708e825b2a678c8043e77ce0f0136d0f",
+    "events_entertainment.jsonl": "265282a1fd3175edbae9c45a18a2e5601b00dece70296d317090ce9925c053e5",
+    "financial_services.jsonl": "8fa31ec82d40775427b57bdd2b30d0db34cce4d4b0584818a8ee8a4a6fa0c219",
+    "food_dining.jsonl": "32fcdd9080ec39a69f83aacd0c18fe8a91e90a907b39f1a1afc5befedf8d2e9c",
+    "government_services.jsonl": "13e58c6b4bc0bd1575fd1ac2cd96d28f5fcbb41c7b4c89706c1bf1f17a2e91ec",
+    "healthcare.jsonl": "a556f60a2a5103982991a287fe43afbebb7292d51ed2d278585301326d2ec855",
+    "home_utilities_housing.jsonl": "ae3c105faa1d46e92e7a413b418f7b9918398fe2d9cf6970fe220c4bf776ad60",
+    "insurance_claims.jsonl": "0b19cf152a68ecf016a32bc65fbe7a0d2c402a85a6a1c7e40f05fb8b90c8198d",
+    "investments_tax.jsonl": "e3a09b200531a41c8f72037db376dcd24e5f70da292d1e62f393765718bd170d",
+    "legal_documents.jsonl": "f61dc36387acf41c26c93e355cc5ec8bc6def9d27bef28dd223909dc2c877b78",
+    "local_commerce_trade.jsonl": "499c8a5cbca3fdbcf3300a8c3eb24c425c9744ece7bc10f09bfbd4e54483e58c",
+    "logistics_courier.jsonl": "94c368b2fad9f2171c57da26e70892ef150ec2512b7293215226682110fc0c4a",
+    "media_news_information.jsonl": "6d22d98fb5b88ba6cb361767454e23fdb4141eb85ff5ba7b33e9b6e1bd0c05da",
+    "personal_services.jsonl": "499454c120c23dfc5daf93fb69b4b67e653b6e3b18434f6883e5a099f463cee0",
+    "shopping_delivery.jsonl": "e77a4c5b01b39fdddef79344e68d2bbb1030dd6468b4ebe0580d0f0209114ace",
+    "social_family.jsonl": "38c949c80be2d43cfb57363b748599866ddaf52a6baef426dbb66e7de81914f0",
+    "sports_hobbies.jsonl": "b004749a2a56ee1fffae8d201e97654360cc34685ed53c3d3e0a285a9a17e91f",
+    "technology_internet.jsonl": "a00dc7835ecd95108e4a85e98d7cebe8af82fa214d1fe6e378bc50d498fb2e68",
+    "telecom.jsonl": "7e85625775a161b0cc9056f6a8362372c0eaab89ec6b51c9237d2ab928876fb6",
+    "travel_transport.jsonl": "23db421c31b2b8aef903467d09897b5bf85f03b6b1ba0fc75fa5dd1eee564aa1",
+    "workplace_scheduling.jsonl": "ce99096f54e4f9bd83b838e1703dd5c2ab4700e119debb746b2da82ecdbd6826"
+  },
+  "content_fingerprint": "5557f89c376d5951df89da90e6deb3ecad6375d0cec3376edf4d211eff8a01c7"
+}

@@ -1,0 +1,113 @@
+# Real brands and companies that must NOT appear inside an invented company name (a substring check; Devanagari and Latin forms).
+# Distinctive tokens only (no common words). Government bodies are allowed by design and are not listed. Extend freely; never shorten.
+एसबीआई
+स्टेट बैंक
+एचडीएफसी
+आईसीआईसीआई
+एक्सिस बैंक
+कोटक
+पंजाब नेशनल
+बैंक ऑफ बड़ौदा
+केनरा बैंक
+यूनियन बैंक
+इंडियन बैंक
+येस बैंक
+इंडसइंड
+पेटीएम
+फोनपे
+गूगल
+अमेज़न
+फ्लिपकार्ट
+मीशो
+मिंत्रा
+बिगबास्केट
+ब्लिंकिट
+ज़ेप्टो
+स्विगी
+ज़ोमैटो
+रैपिडो
+आईआरसीटीसी
+एलआईसी
+बजाज
+टाटा
+महिंद्रा
+मारुति
+होंडा
+टीवीएस
+रिलायंस
+जियो
+एयरटेल
+वोडाफोन
+बीएसएनएल
+एमटीएनएल
+एप्पल
+सैमसंग
+शाओमी
+रियलमी
+वनप्लस
+नेटफ्लिक्स
+हॉटस्टार
+यूट्यूब
+फेसबुक
+व्हाट्सऐप
+इंस्टाग्राम
+डीमार्ट
+अपोलो
+फोर्टिस
+अमूल
+मदर डेयरी
+पतंजलि
+नेस्ले
+इंफोसिस
+विप्रो
+टीसीएस
+सहारा
+मुथूट
+मणप्पुरम
+पॉलिसीबाज़ार
+टाटा प्ले
+डिश टीवी
+मेकमाईट्रिप
+ओयो
+उड़ान
+sbi
+hdfc
+icici
+axis
+kotak
+paytm
+phonepe
+google
+amazon
+flipkart
+meesho
+myntra
+swiggy
+zomato
+irctc
+lic
+bajaj
+tata
+mahindra
+maruti
+honda
+reliance
+jio
+airtel
+vodafone
+bsnl
+apple
+samsung
+xiaomi
+netflix
+youtube
+facebook
+whatsapp
+instagram
+amul
+patanjali
+nestle
+infosys
+wipro
+udaan
+oyo

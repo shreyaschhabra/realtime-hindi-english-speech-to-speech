@@ -1,0 +1,235 @@
+{
+ "version": "channel-aug-v3.1",
+ "files": {
+  "chain.py": "a56d60e6ce8bad0723ad787d0e989c704b8ab9340fdc6da54b41e3f762d742f4",
+  "profiles.py": "294fd87eaa62543abd26f18372f3a17d1c8fa0d4c24ad11041072dcd6e84891c",
+  "augment.py": "569c5730c5318f7a79d143eb73698216259a7a11324f29a3ec7b765f5c0006d9"
+ },
+ "default_seed": 20261203,
+ "sample_rate": 24000,
+ "locked_set": [
+  [
+   "nb_matched",
+   "medium",
+   null
+  ],
+  [
+   "pstn_g711",
+   "mild",
+   null
+  ],
+  [
+   "pstn_g711",
+   "severe",
+   null
+  ],
+  [
+   "mobile_amr",
+   "medium",
+   null
+  ],
+  [
+   "mobile_amr",
+   "severe",
+   null
+  ],
+  [
+   "noisy_wideband",
+   "mild",
+   null
+  ],
+  [
+   "noisy_wideband",
+   "medium",
+   null
+  ],
+  [
+   "noisy_wideband",
+   "severe",
+   null
+  ],
+  [
+   "noisy_phone",
+   "medium",
+   [
+    "synthetic"
+   ]
+  ],
+  [
+   "reverb_farfield",
+   "medium",
+   null
+  ]
+ ],
+ "mix": {
+  "synthetic": [
+   [
+    "clean",
+    null,
+    0.2
+   ],
+   [
+    "nb_matched",
+    "medium",
+    0.14
+   ],
+   [
+    "pstn_g711",
+    "mild",
+    0.12
+   ],
+   [
+    "pstn_g711",
+    "severe",
+    0.04
+   ],
+   [
+    "mobile_amr",
+    "medium",
+    0.1
+   ],
+   [
+    "mobile_amr",
+    "severe",
+    0.04
+   ],
+   [
+    "noisy_wideband",
+    "mild",
+    0.12
+   ],
+   [
+    "noisy_wideband",
+    "medium",
+    0.06
+   ],
+   [
+    "noisy_wideband",
+    "severe",
+    0.02
+   ],
+   [
+    "noisy_phone",
+    "medium",
+    0.08
+   ],
+   [
+    "reverb_farfield",
+    "medium",
+    0.08
+   ]
+  ],
+  "real": [
+   [
+    "clean",
+    null,
+    0.3
+   ],
+   [
+    "nb_matched",
+    "medium",
+    0.15
+   ],
+   [
+    "pstn_g711",
+    "mild",
+    0.11
+   ],
+   [
+    "pstn_g711",
+    "severe",
+    0.03
+   ],
+   [
+    "mobile_amr",
+    "medium",
+    0.09
+   ],
+   [
+    "mobile_amr",
+    "severe",
+    0.03
+   ],
+   [
+    "noisy_wideband",
+    "mild",
+    0.12
+   ],
+   [
+    "noisy_wideband",
+    "medium",
+    0.06
+   ],
+   [
+    "noisy_wideband",
+    "severe",
+    0.02
+   ],
+   [
+    "reverb_farfield",
+    "medium",
+    0.09
+   ]
+  ]
+ },
+ "eq_db": [
+  -1.3,
+  -1.1,
+  0.2,
+  2.3,
+  3.9,
+  4.7,
+  4.8,
+  2.8,
+  0.4,
+  -1.4,
+  -1.8,
+  -2.8,
+  -4.3,
+  -5.7,
+  -6.9,
+  -7.8,
+  -8.7,
+  -9.1,
+  -11.4,
+  -14.6,
+  -21.7,
+  -12.6,
+  -2.4
+ ],
+ "codecs": [
+  "amr-10.2",
+  "amr-12.2",
+  "amr-4.75",
+  "amr-5.15",
+  "amr-5.9",
+  "amr-6.7",
+  "amr-7.4",
+  "amr-7.95",
+  "g711a",
+  "g711u",
+  "g726-16",
+  "g726-24",
+  "g726-32",
+  "g726-40",
+  "gsm",
+  "opus-12",
+  "opus-6",
+  "opus-8"
+ ],
+ "noise_kinds": [
+  "white",
+  "pink",
+  "brown",
+  "hum",
+  "street",
+  "ar1"
+ ],
+ "rules": [
+  "no background voices (babble) anywhere",
+  "stress sets are evaluation artifacts, never part of the Part A dataset",
+  "noisy_phone/medium only on synthetic-corpus clips",
+  "mix mode: untouched 20% for synthetic clips and 30% for IndicVoices/real clips; noisy_wideband/medium 6%; severe cells 2-4% each",
+  "output 24 kHz mono 16-bit, same length as the source"
+ ]
+}

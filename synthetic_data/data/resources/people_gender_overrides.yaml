@@ -1,0 +1,20 @@
+# Human corrections to the people gender tags (sdg.people.PeopleTagger). They win over the word lists.
+# Shape: <scenario_id>: {<role exactly as in the scenario>: female | male | neutral}
+# Fill from `sdg scenarios people --warnings` after reading the scenario. No native-speaker review recorded yet.
+version: people-gender-overrides-v1
+overrides:
+  legal_documents-025:
+    injured_man_relative: neutral   # a relative of the injured man, not the man himself
+  # 1 Nov 2026 (140 h run): roles whose description names a man (a female voice was given "helper: Salim" and said "मेरी पत्नी")
+  media_news_information-003:
+    shopkeeper: male      # Ramswaroop
+  media_news_information-014:
+    sarpanch: male        # Basant Yadav
+  workplace_scheduling-001:
+    guard: male           # Raju
+  workplace_scheduling-002:
+    helper: male          # Salim
+  workplace_scheduling-003:
+    mason: male           # Irfan
+  workplace_scheduling-007:
+    worker: male          # Kannan

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-data"
+version = "0.1.0"
+description = "Synthetic Hindi/Hinglish transcript generation pipeline (Step 0 foundation)"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.5,<3", "pyyaml>=6"]
+
+[project.optional-dependencies]
+# SimilarityFilter stores accepted items in a Chroma collection; it is imported only when a filter is created.
+similarity = ["chromadb>=1.0", "numpy>=1.26", "sentence-transformers>=3"]
+# a sentence-embedding model for the similarity gate.
+live = ["chromadb>=1.0", "numpy>=1.26", "sentence-transformers>=3"]
+report = ["matplotlib>=3.8"]
+dev = ["pytest>=8", "chromadb>=1.0", "numpy>=1.26", "mypy>=1.10", "ruff>=0.5", "types-PyYAML"]
+
+[project.scripts]
+sdg = "sdg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+# Real mistakes only: pyflakes, pycodestyle errors, bugbear, and lambda assignments. Style rules are not enforced.
+select = ["E", "F", "B", "E731"]
+ignore = ["E741", "E501", "B905", "B007", "B017"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]

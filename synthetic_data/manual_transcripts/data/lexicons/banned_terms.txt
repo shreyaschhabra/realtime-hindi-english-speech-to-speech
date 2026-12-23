@@ -1,0 +1,4 @@
+# Words that must never appear in a transcript (abuse, slurs, sexual or hateful terms). Whole words, Devanagari.
+# THIS LIST IS EMPTY ON PURPOSE: it must be filled in by a native-speaking reviewer. The check and its tests work with any content
+# (see tests/test_lexicon.py and tests/test_checks.py); until the list is filled, the safety check protects nothing, and the review
+# table in REVIEW.md says so.

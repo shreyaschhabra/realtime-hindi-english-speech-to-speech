@@ -1,0 +1,52 @@
+{
+ "_basis": "Blind labels by the project owner, second pass, 30 voices (voice_age_labels.csv, 5 Nov 2026): gender and perceived age band; every voice sits in exactly one pool. The first pass (evidence/voice_age_labels_pass1.csv) agreed on gender for 27 of 30 and on age for 11 of 30 and is kept as evidence only. Hindi accent and casual/formal feel were labelled but are NOT used to pick (four voices are marked 'slight' accent: Aoede, Autonoe, Despina, Vindemiatrix; they stay in their pools by decision). Not checked against a second listener.",
+ "default": "Kore",
+ "pools": {
+  "female": {
+   "age_18_30": [
+    "Autonoe",
+    "Despina",
+    "Erinome",
+    "Leda"
+   ],
+   "age_31_50": [
+    "Achernar",
+    "Aoede",
+    "Callirrhoe",
+    "Kore",
+    "Laomedeia",
+    "Vindemiatrix"
+   ],
+   "age_51_plus": [
+    "Gacrux",
+    "Pulcherrima",
+    "Sulafat",
+    "Zephyr"
+   ]
+  },
+  "male": {
+   "age_18_30": [
+    "Achird",
+    "Fenrir",
+    "Puck",
+    "Rasalgethi"
+   ],
+   "age_31_50": [
+    "Algenib",
+    "Alnilam",
+    "Charon",
+    "Orus",
+    "Sadachbia",
+    "Schedar",
+    "Zubenelgenubi"
+   ],
+   "age_51_plus": [
+    "Algieba",
+    "Enceladus",
+    "Iapetus",
+    "Sadaltager",
+    "Umbriel"
+   ]
+  }
+ }
+}

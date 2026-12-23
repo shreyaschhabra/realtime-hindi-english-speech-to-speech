@@ -1,0 +1,11 @@
+{
+ "config_version": "pipeline-v18-2026-11-01",
+ "config_fingerprint": "7701d5ddc477dce2ed671fe94edcfffcb98375758df91ed71aea1c4b16d86286",
+ "template_sha256": "4ae86751e91649e62037ce064eb3f51345da558782254293d820b9671d1429ce",
+ "bank": "data\\scenarios\\v3",
+ "bank_fingerprint": "9c8854fa3e1574965873fce17b7c15c54b58f63d8af460c7c85d2f658fc2c834",
+ "resources_fingerprint": "47c60d635402989484ec89a4848f628bf95f36881d692b710a74bf1db47b480e",
+ "scenarios": "",
+ "only": "media_news_information-002-09,technology_internet-004-09,technology_internet-004-10,agriculture_livestock-044-03,culture_religion_festivals-003-17,travel_transport-021-15,healthcare-030-03,government_services-021-07,local_commerce_trade-040-01,logistics_courier-040-02,financial_services-016-07,automotive-021-08,events_entertainment-030-16,events_entertainment-030-17,telecom-005-06,home_utilities_housing-023-03,food_dining-005-04,shopping_delivery-003-18,sports_hobbies-020-12,sports_hobbies-020-13,insurance_claims-021-02,education-005-13",
+ "limit": 0
+}

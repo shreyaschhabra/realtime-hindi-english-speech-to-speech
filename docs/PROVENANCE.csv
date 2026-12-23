@@ -1,0 +1,411 @@
+file,source,authors (by commits)
+audio_augmentation/docs/CHANNEL_REALISM_RESEARCH.md,PartB_Model_Driven@pipeline/submission-v1:pipeline/CHANNEL_REALISM_RESEARCH.md,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/LOCK.json,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/LOCK.json,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/README.md,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/README.md,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/RUNBOOK.md,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/RUNBOOK.md,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/TRACEABILITY.md,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/TRACEABILITY.md,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/__init__.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/__init__.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/augment.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/augment.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/chain.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/chain.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/lock.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/lock.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/profiles.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/profiles.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/test_channel_aug.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/test_channel_aug.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/validate_real.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/validate_real.py,Shreyas Chhabra
+audio_augmentation/tools/channel_aug/verify.py,PartB_Model_Driven@shreyas/mnd-quality:tools/channel_aug/verify.py,Shreyas Chhabra
+grpo/analysis/README.md,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/README.md,Shreyas Chhabra
+grpo/analysis/check_ids.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/check_ids.py,Shreyas Chhabra
+grpo/analysis/check_split.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/check_split.py,Shreyas Chhabra
+grpo/analysis/final_split_bench.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/final_split_bench.py,Shreyas Chhabra
+grpo/analysis/final_split_overlap.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/final_split_overlap.py,Shreyas Chhabra
+grpo/analysis/fourier_digits.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/fourier_digits.py,Shreyas Chhabra
+grpo/analysis/fourier_run.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/fourier_run.py,Shreyas Chhabra
+grpo/analysis/ruler_chain.sh,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/ruler_chain.sh,Shreyas Chhabra
+grpo/analysis/ruler_table.py,PartB_Model_Driven@pipeline/submission-v1:pipeline/report_ruler/ruler_table.py,Shreyas Chhabra
+grpo/docs/GRPO_PIPELINE.md,PartB_Model_Driven@pipeline/submission-v1:pipeline/GRPO_PIPELINE.md,Shreyas Chhabra
+grpo/eval/compare.py,PartB_Model_Driven@pipeline/submission-v1:eval/compare.py,Shreyas Chhabra
+grpo/eval/ref_triage.py,PartB_Model_Driven@pipeline/submission-v1:eval/ref_triage.py,Shreyas Chhabra
+grpo/grpo/__init__.py,PartB_Model_Driven@pipeline/submission-v1:grpo/__init__.py,Shreyas Chhabra
+grpo/grpo/losses.py,PartB_Model_Driven@pipeline/submission-v1:grpo/losses.py,Shreyas Chhabra
+grpo/grpo/reward.py,PartB_Model_Driven@pipeline/submission-v1:grpo/reward.py,Shreyas Chhabra
+grpo/grpo/reward_v11.py,PartB_Model_Driven@pipeline/submission-v1:grpo/reward_v11.py,Shreyas Chhabra
+grpo/tests/losses/README.md,PartB_Model_Driven@pipeline/submission-v1:tests/losses/README.md,Shreyas Chhabra
+grpo/tests/losses/run_checks.py,PartB_Model_Driven@pipeline/submission-v1:tests/losses/run_checks.py,Shreyas Chhabra
+grpo/tests/reward_gaming/run_suite.py,PartB_Model_Driven@pipeline/submission-v1:tests/reward_gaming/run_suite.py,Shreyas Chhabra
+grpo/tests/reward_gaming/run_v11.py,PartB_Model_Driven@pipeline/submission-v1:tests/reward_gaming/run_v11.py,Shreyas Chhabra
+grpo/tools/mnd_sft/CAPTURE.md,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/CAPTURE.md,Shreyas Chhabra
+grpo/tools/mnd_sft/README.md,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/README.md,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/__init__.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/__init__.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/ab_judge.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/ab_judge.py,Shreyas Chhabra
+grpo/tools/mnd_sft/adapter_blend.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/adapter_blend.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/adapters.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/adapters.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/aligned.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/aligned.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/audio_gate.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/audio_gate.py,Shreyas Chhabra
+grpo/tools/mnd_sft/audit_arm.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/audit_arm.py,Shreyas Chhabra
+grpo/tools/mnd_sft/audit_targets.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/audit_targets.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/batch_gate.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/batch_gate.py,Shreyas Chhabra
+grpo/tools/mnd_sft/blend_ckpt.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/blend_ckpt.py,Shreyas Chhabra
+grpo/tools/mnd_sft/cache_own_audio.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/cache_own_audio.py,Shreyas Chhabra
+grpo/tools/mnd_sft/campaign.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/campaign.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/capture.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/capture.py,Shreyas Chhabra
+grpo/tools/mnd_sft/constrained_mapping.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/constrained_mapping.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/convert_r11a.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/convert_r11a.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/core.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/core.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/decision.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/decision.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/decode_capture.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/decode_capture.py,Shreyas Chhabra
+grpo/tools/mnd_sft/decode_quality.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/decode_quality.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/diagnostics.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/diagnostics.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/diff_words.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/diff_words.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/digit_reward.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/digit_reward.py,Shreyas Chhabra
+grpo/tools/mnd_sft/eval_ckpt.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/eval_ckpt.py,Shreyas Chhabra
+grpo/tools/mnd_sft/evaluate.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/evaluate.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/gate_policy.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/gate_policy.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/graphs_check.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/graphs_check.py,Shreyas Chhabra
+grpo/tools/mnd_sft/grpo_train.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/grpo_train.py,Shreyas Chhabra
+grpo/tools/mnd_sft/input_controls.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/input_controls.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/isolate.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/isolate.py,Shreyas Chhabra
+grpo/tools/mnd_sft/judge_reward.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/judge_reward.py,Shreyas Chhabra
+grpo/tools/mnd_sft/lag_blind.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/lag_blind.py,Shreyas Chhabra
+grpo/tools/mnd_sft/launch.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/launch.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/nll_checkpoints.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/nll_checkpoints.py,Shreyas Chhabra
+grpo/tools/mnd_sft/p0_report.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/p0_report.py,Shreyas Chhabra
+grpo/tools/mnd_sft/p0_run.sh,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/p0_run.sh,Shreyas Chhabra
+grpo/tools/mnd_sft/populations.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/populations.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/positive_control.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/positive_control.py,Shreyas Chhabra
+grpo/tools/mnd_sft/prepare_aligned.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/prepare_aligned.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/prepare_pilot_a.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/prepare_pilot_a.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/prepare_r11a.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/prepare_r11a.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/quality.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/quality.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/redraw_r11a.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/redraw_r11a.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/replay.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/replay.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/replay_controls.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/replay_controls.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/replay_ids.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/replay_ids.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/retention.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/retention.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/reward_v1.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/reward_v1.py,Shreyas Chhabra
+grpo/tools/mnd_sft/rollout.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/rollout.py,Shreyas Chhabra
+grpo/tools/mnd_sft/rollout_recheck.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/rollout_recheck.py,Shreyas Chhabra
+grpo/tools/mnd_sft/run_pilot.sh,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/run_pilot.sh,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/runtime.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/runtime.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/safety.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/safety.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/sarvam_judge.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/sarvam_judge.py,Shreyas Chhabra
+grpo/tools/mnd_sft/sequence.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/sequence.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/sft_data_check.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/sft_data_check.py,Shreyas Chhabra
+grpo/tools/mnd_sft/stub_judge_server.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/stub_judge_server.py,Shreyas Chhabra
+grpo/tools/mnd_sft/target_judge.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/target_judge.py,Shreyas Chhabra
+grpo/tools/mnd_sft/targets.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/targets.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_adapter_loader.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_adapter_loader.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_aligned.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_aligned.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_audio_gate.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_audio_gate.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_cache_moshi.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_cache_moshi.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_campaign.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_campaign.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_capture_moshi.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_capture_moshi.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_capture_stage.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_capture_stage.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_constrained_mapping.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_constrained_mapping.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_core.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_core.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_decode_quality.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_decode_quality.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_diagnostics.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_diagnostics.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_digit_reward.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_digit_reward.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_evaluate.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_evaluate.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_gate_policy.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_gate_policy.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_grpo_helpers.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_grpo_helpers.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_grpo_moshi.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_grpo_moshi.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_input_controls.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_input_controls.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_isolate_moshi.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_isolate_moshi.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_judge_reward.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_judge_reward.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_launch.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_launch.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_launch_guards.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_launch_guards.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_moshi.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_moshi.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_policy_v2.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_policy_v2.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_populations.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_populations.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_quality.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_quality.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_r11a.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_r11a.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_replay_ids.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_replay_ids.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_rollout_moshi.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_rollout_moshi.py,Shreyas Chhabra
+grpo/tools/mnd_sft/test_sequence.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_sequence.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/test_targets.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/test_targets.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/train.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/train.py,Mayookh Ghosh Chowdhury
+grpo/tools/mnd_sft/trainer.py,PartB_Model_Driven@shreyas/mnd-quality:tools/mnd_sft/trainer.py,Mayookh Ghosh Chowdhury
+serving/server/README.md,PartB_Model_Driven@pipeline/submission-v1:service/README.md,Shreyas Chhabra
+serving/server/client_check.py,PartB_Model_Driven@pipeline/submission-v1:service/client_check.py,Shreyas Chhabra
+serving/server/engines.py,PartB_Model_Driven@pipeline/submission-v1:service/engines.py,Shreyas Chhabra
+serving/server/grpo_lora_apply.py,PartB_Model_Driven@pipeline/submission-v1:service/grpo_lora_apply.py,Shreyas Chhabra
+serving/server/guards.py,PartB_Model_Driven@pipeline/submission-v1:service/guards.py,Shreyas Chhabra
+serving/server/parity_check.py,PartB_Model_Driven@pipeline/submission-v1:service/parity_check.py,Shreyas Chhabra
+serving/server/parity_ruler.py,PartB_Model_Driven@pipeline/submission-v1:service/parity_ruler.py,Shreyas Chhabra
+serving/server/server.py,PartB_Model_Driven@pipeline/submission-v1:service/server.py,Shreyas Chhabra
+serving/tests/run_checks.py,PartB_Model_Driven@pipeline/submission-v1:tests/service/run_checks.py,Shreyas Chhabra
+serving/tests/test_guards.py,PartB_Model_Driven@pipeline/submission-v1:tests/service/test_guards.py,Shreyas Chhabra
+sft/tests/training/test_channel_aug_v31.py,PartB_Model_Driven@codex/sft-channel-aug-v31:tests/training/test_channel_aug_v31.py,Shreyas Chhabra
+sft/tests/training/test_sft.py,PartB_Model_Driven@codex/sft-channel-aug-v31:tests/training/test_sft.py,Shreyas Chhabra
+sft/training/README.md,PartB_Model_Driven@codex/sft-channel-aug-v31:training/README.md,Shreyas Chhabra
+sft/training/a100/README.md,PartB_Model_Driven@codex/sft-channel-aug-v31:training/a100/README.md,Shreyas Chhabra
+sft/training/a100/decode.sh,PartB_Model_Driven@codex/sft-channel-aug-v31:training/a100/decode.sh,Shreyas Chhabra
+sft/training/a100/stage.py,PartB_Model_Driven@codex/sft-channel-aug-v31:training/a100/stage.py,Shreyas Chhabra
+sft/training/a100/train.sh,PartB_Model_Driven@codex/sft-channel-aug-v31:training/a100/train.sh,Shreyas Chhabra
+sft/training/channel_aug_v31.py,PartB_Model_Driven@codex/sft-channel-aug-v31:training/channel_aug_v31.py,Shreyas Chhabra
+sft/training/h100_train_r2.py,PartB_Model_Driven@codex/sft-channel-aug-v31:training/h100_train_r2.py,Shreyas Chhabra
+sft/training/joint_audio_r2.py,PartB_Model_Driven@codex/sft-channel-aug-v31:training/joint_audio_r2.py,Shreyas Chhabra
+sft/training/parameter_scope.py,PartB_Model_Driven@codex/sft-channel-aug-v31:training/parameter_scope.py,Shreyas Chhabra
+sft/training/preflight.py,PartB_Model_Driven@codex/sft-channel-aug-v31:training/preflight.py,Shreyas Chhabra
+synthetic_data/.gitignore,Synthetic-Data-Generation@main:.gitignore,Shreyas Chhabra
+synthetic_data/config/domains.yaml,Synthetic-Data-Generation@main:config/domains.yaml,Shreyas Chhabra
+synthetic_data/config/pipeline.yaml,Synthetic-Data-Generation@main:config/pipeline.yaml,Shreyas Chhabra; Ayaan Mustafa; Saad Manda; Nakshatra Kanchan
+synthetic_data/config/prompts/entities_v2.md,Synthetic-Data-Generation@main:config/prompts/entities_v2.md,Saad Manda
+synthetic_data/config/prompts/writer_single_v15.md,Synthetic-Data-Generation@main:config/prompts/writer_single_v15.md,Shreyas Chhabra
+synthetic_data/config/prompts/writer_single_v17.md,Synthetic-Data-Generation@main:config/prompts/writer_single_v17.md,Nakshatra Kanchan; Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/README.md,Synthetic-Data-Generation@main:data/audio/voice-mapping/README.md,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/age_labeler.html,Synthetic-Data-Generation@main:data/audio/voice-mapping/age_labeler.html,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/e2e_10min/README.md,Synthetic-Data-Generation@main:data/audio/voice-mapping/e2e_10min/README.md,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/e2e_10min/speech/index.html,Synthetic-Data-Generation@main:data/audio/voice-mapping/e2e_10min/speech/index.html,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/e2e_10min/speech/results.json,Synthetic-Data-Generation@main:data/audio/voice-mapping/e2e_10min/speech/results.json,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/e2e_10min/speech/voices.json,Synthetic-Data-Generation@main:data/audio/voice-mapping/e2e_10min/speech/voices.json,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/e2e_10min/text/run_report.json,Synthetic-Data-Generation@main:data/audio/voice-mapping/e2e_10min/text/run_report.json,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/e2e_10min/text/run_settings.json,Synthetic-Data-Generation@main:data/audio/voice-mapping/e2e_10min/text/run_settings.json,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/pilot2/index.html,Synthetic-Data-Generation@main:data/audio/voice-mapping/pilot2/index.html,Ayaan Mustafa
+synthetic_data/data/audio/voice-mapping/voices_probe/probe_voices.json,Synthetic-Data-Generation@main:data/audio/voice-mapping/voices_probe/probe_voices.json,Ayaan Mustafa
+synthetic_data/data/resources/.gitkeep,Synthetic-Data-Generation@main:data/resources/.gitkeep,Shreyas Chhabra
+synthetic_data/data/resources/lexicon.yaml,Synthetic-Data-Generation@main:data/resources/lexicon.yaml,Shreyas Chhabra
+synthetic_data/data/resources/loanwords.yaml,Synthetic-Data-Generation@main:data/resources/loanwords.yaml,Shreyas Chhabra
+synthetic_data/data/resources/names.yaml,Synthetic-Data-Generation@main:data/resources/names.yaml,Shreyas Chhabra
+synthetic_data/data/resources/numerics.yaml,Synthetic-Data-Generation@main:data/resources/numerics.yaml,Shreyas Chhabra; Saad Manda
+synthetic_data/data/resources/people_age.yaml,Synthetic-Data-Generation@main:data/resources/people_age.yaml,Shreyas Chhabra
+synthetic_data/data/resources/people_gender.yaml,Synthetic-Data-Generation@main:data/resources/people_gender.yaml,Shreyas Chhabra; Saad Manda
+synthetic_data/data/resources/people_gender_overrides.yaml,Synthetic-Data-Generation@main:data/resources/people_gender_overrides.yaml,Shreyas Chhabra; Saad Manda
+synthetic_data/data/resources/places.yaml,Synthetic-Data-Generation@main:data/resources/places.yaml,Shreyas Chhabra
+synthetic_data/data/resources/voice_map.json,Synthetic-Data-Generation@main:data/resources/voice_map.json,Ayaan Mustafa
+synthetic_data/data/scenarios/v1/.gitkeep,Synthetic-Data-Generation@main:data/scenarios/v1/.gitkeep,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/agriculture_livestock.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/agriculture_livestock.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/automotive.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/automotive.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/culture_religion_festivals.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/culture_religion_festivals.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/education.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/education.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/financial_services.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/financial_services.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/food_dining.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/food_dining.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/government_services.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/government_services.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/healthcare.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/healthcare.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/home_utilities_housing.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/home_utilities_housing.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/insurance_claims.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/insurance_claims.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/legal_documents.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/legal_documents.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/local_commerce_trade.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/local_commerce_trade.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/logistics_courier.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/logistics_courier.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/manifest.json,Synthetic-Data-Generation@main:data/scenarios/v1/manifest.json,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/media_news_information.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/media_news_information.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/shopping_delivery.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/shopping_delivery.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/social_family.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/social_family.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/sports_hobbies.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/sports_hobbies.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/technology_internet.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/technology_internet.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/telecom.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/telecom.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/travel_transport.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/travel_transport.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v1/workplace_scheduling.jsonl,Synthetic-Data-Generation@main:data/scenarios/v1/workplace_scheduling.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/agriculture_livestock.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/agriculture_livestock.jsonl,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/automotive.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/automotive.jsonl,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/culture_religion_festivals.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/culture_religion_festivals.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/education.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/education.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/events_entertainment.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/events_entertainment.jsonl,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/financial_services.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/financial_services.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/food_dining.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/food_dining.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/government_services.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/government_services.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/healthcare.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/healthcare.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/home_utilities_housing.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/home_utilities_housing.jsonl,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/insurance_claims.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/insurance_claims.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/investments_tax.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/investments_tax.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/legal_documents.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/legal_documents.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/local_commerce_trade.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/local_commerce_trade.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/logistics_courier.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/logistics_courier.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/manifest.json,Synthetic-Data-Generation@main:data/scenarios/v3/manifest.json,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/media_news_information.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/media_news_information.jsonl,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/personal_services.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/personal_services.jsonl,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/data/scenarios/v3/shopping_delivery.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/shopping_delivery.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/social_family.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/social_family.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/sports_hobbies.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/sports_hobbies.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/technology_internet.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/technology_internet.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/telecom.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/telecom.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v3/travel_transport.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/travel_transport.jsonl,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/data/scenarios/v3/workplace_scheduling.jsonl,Synthetic-Data-Generation@main:data/scenarios/v3/workplace_scheduling.jsonl,Shreyas Chhabra
+synthetic_data/data/scenarios/v4_staging/README.md,Synthetic-Data-Generation@main:data/scenarios/v4_staging/README.md,Shreyas Chhabra
+synthetic_data/docs/TRANSCRIPT_PIPELINE_ARCHITECTURE.md,Synthetic-Data-Generation@main:docs/TRANSCRIPT_PIPELINE_ARCHITECTURE.md,Shreyas Chhabra
+synthetic_data/docs/entity_profiles.md,Synthetic-Data-Generation@main:docs/entity_profiles.md,Saad Manda
+synthetic_data/docs/planner.md,Synthetic-Data-Generation@main:docs/planner.md,Shreyas Chhabra; Saad Manda
+synthetic_data/manual_transcripts/config/fingerprints.json,Synthetic-Data-Generation@main:manual_transcripts/config/fingerprints.json,Shreyas Chhabra
+synthetic_data/manual_transcripts/config/lexicon_fingerprints.json,Synthetic-Data-Generation@main:manual_transcripts/config/lexicon_fingerprints.json,Shreyas Chhabra
+synthetic_data/manual_transcripts/config/pipeline.yaml,Synthetic-Data-Generation@main:manual_transcripts/config/pipeline.yaml,Shreyas Chhabra
+synthetic_data/manual_transcripts/config/prompts/writer_single_v2.md,Synthetic-Data-Generation@main:manual_transcripts/config/prompts/writer_single_v2.md,Shreyas Chhabra
+synthetic_data/manual_transcripts/config/taxonomy.yaml,Synthetic-Data-Generation@main:manual_transcripts/config/taxonomy.yaml,Shreyas Chhabra
+synthetic_data/manual_transcripts/config/taxonomy_fingerprints.json,Synthetic-Data-Generation@main:manual_transcripts/config/taxonomy_fingerprints.json,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/REVIEW.md,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/REVIEW.md,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/VERSION,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/VERSION,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/banned_terms.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/banned_terms.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/decisive_verb_pairs.yaml,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/decisive_verb_pairs.yaml,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/english_words.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/english_words.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/names_first.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/names_first.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/names_surname.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/names_surname.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/orgs.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/orgs.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/other_language_markers.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/other_language_markers.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/places.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/places.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/products.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/products.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/data/lexicons/real_brand_blocklist.txt,Synthetic-Data-Generation@main:manual_transcripts/data/lexicons/real_brand_blocklist.txt,Shreyas Chhabra
+synthetic_data/manual_transcripts/pyproject.toml,Synthetic-Data-Generation@main:manual_transcripts/pyproject.toml,Shreyas Chhabra
+synthetic_data/manual_transcripts/scripts/dns_fallback/sitecustomize.py,Synthetic-Data-Generation@main:manual_transcripts/scripts/dns_fallback/sitecustomize.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/scripts/make_figures.py,Synthetic-Data-Generation@main:manual_transcripts/scripts/make_figures.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/scripts/make_sheets.py,Synthetic-Data-Generation@main:manual_transcripts/scripts/make_sheets.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/__init__.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/__init__.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/callcache.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/callcache.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/checks.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/checks.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/cli.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/cli.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/config.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/config.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/lexicon.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/lexicon.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/live.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/live.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/overlap.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/overlap.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/planner.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/planner.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/prompting.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/prompting.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/providers.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/providers.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/reading.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/reading.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/rounding.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/rounding.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/runs.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/runs.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/single.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/single.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/sizing.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/sizing.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/spelling.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/spelling.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/taxonomy.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/taxonomy.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/src/recpipe/values.py,Synthetic-Data-Generation@main:manual_transcripts/src/recpipe/values.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/fakes.py,Synthetic-Data-Generation@main:manual_transcripts/tests/fakes.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/fixtures/pipeline_5clip.yaml,Synthetic-Data-Generation@main:manual_transcripts/tests/fixtures/pipeline_5clip.yaml,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_callcache.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_callcache.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_checks.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_checks.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_cli.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_cli.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_config.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_config.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_lexicon.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_lexicon.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_overlap.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_overlap.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_planner.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_planner.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_providers.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_providers.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_reading.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_reading.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_rounding.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_rounding.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_single.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_single.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_sizing.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_sizing.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_spelling.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_spelling.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_taxonomy.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_taxonomy.py,Shreyas Chhabra
+synthetic_data/manual_transcripts/tests/test_values.py,Synthetic-Data-Generation@main:manual_transcripts/tests/test_values.py,Shreyas Chhabra
+synthetic_data/pyproject.toml,Synthetic-Data-Generation@main:pyproject.toml,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/requirements_nlp.txt,Synthetic-Data-Generation@main:requirements_nlp.txt,Ayaan Mustafa
+synthetic_data/scripts/audio_build/README.md,Synthetic-Data-Generation@main:scripts/audio_build/README.md,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/build_listen.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/build_listen.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/build_run7.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/build_run7.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/build_run8.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/build_run8.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/chunk.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/chunk.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/corpus_stats.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/corpus_stats.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/corpus_stats2.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/corpus_stats2.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/corpus_stats3.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/corpus_stats3.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/gap_tiers.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/gap_tiers.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/gate_new_transcripts.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/gate_new_transcripts.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/gate_test.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/gate_test.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/minpair_test.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/minpair_test.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/multi_slot.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/multi_slot.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/musebad_test.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/musebad_test.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/save.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/save.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/sim_real.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/sim_real.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/slots_left.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/slots_left.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/target_slots.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/target_slots.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/upload.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/upload.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/upload_run3.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/upload_run3.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/upload_run7.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/upload_run7.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/upload_run9.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/upload_run9.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/analysis/writer_funnel.py,Synthetic-Data-Generation@main:scripts/audio_build/analysis/writer_funnel.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/capped_provider_haiku.py,Synthetic-Data-Generation@main:scripts/audio_build/capped_provider_haiku.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/capped_provider_muse.py,Synthetic-Data-Generation@main:scripts/audio_build/capped_provider_muse.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/merge_submission.py,Synthetic-Data-Generation@main:scripts/audio_build/merge_submission.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/prepare_tts_run3.py,Synthetic-Data-Generation@main:scripts/audio_build/prepare_tts_run3.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/prepare_tts_run4.py,Synthetic-Data-Generation@main:scripts/audio_build/prepare_tts_run4.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/prepare_tts_run5.py,Synthetic-Data-Generation@main:scripts/audio_build/prepare_tts_run5.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/prepare_tts_run6.py,Synthetic-Data-Generation@main:scripts/audio_build/prepare_tts_run6.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/prepare_tts_run9.py,Synthetic-Data-Generation@main:scripts/audio_build/prepare_tts_run9.py,Shreyas Chhabra
+synthetic_data/scripts/audio_build/tts_vertex.py,Synthetic-Data-Generation@main:scripts/audio_build/tts_vertex.py,Shreyas Chhabra
+synthetic_data/scripts/call_marks.py,Synthetic-Data-Generation@main:scripts/call_marks.py,Ayaan Mustafa
+synthetic_data/scripts/check_new_hard_parts.py,Synthetic-Data-Generation@main:scripts/check_new_hard_parts.py,Shreyas Chhabra
+synthetic_data/scripts/check_plan_exactness.py,Synthetic-Data-Generation@main:scripts/check_plan_exactness.py,Shreyas Chhabra
+synthetic_data/scripts/check_values_distinct_from_manual.py,Synthetic-Data-Generation@main:scripts/check_values_distinct_from_manual.py,Shreyas Chhabra
+synthetic_data/scripts/compare_with_manual_taxonomy.py,Synthetic-Data-Generation@main:scripts/compare_with_manual_taxonomy.py,Shreyas Chhabra
+synthetic_data/scripts/hosted_writer.py,Synthetic-Data-Generation@main:scripts/hosted_writer.py,Nakshatra Kanchan
+synthetic_data/scripts/llm_provider.py,Synthetic-Data-Generation@main:scripts/llm_provider.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/scripts/single_model/README.md,Synthetic-Data-Generation@main:scripts/single_model/README.md,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/scripts/single_model/analyze_pilot.py,Synthetic-Data-Generation@main:scripts/single_model/analyze_pilot.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/bplus_checks.py,Synthetic-Data-Generation@main:scripts/single_model/bplus_checks.py,Shreyas Chhabra; Ayaan Mustafa; Nakshatra Kanchan
+synthetic_data/scripts/single_model/bplus_run.py,Synthetic-Data-Generation@main:scripts/single_model/bplus_run.py,Shreyas Chhabra; Ayaan Mustafa; Nakshatra Kanchan
+synthetic_data/scripts/single_model/build_report_artifact.py,Synthetic-Data-Generation@main:scripts/single_model/build_report_artifact.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/code_mix.py,Synthetic-Data-Generation@main:scripts/single_model/code_mix.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/compare_arms.py,Synthetic-Data-Generation@main:scripts/single_model/compare_arms.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/compile_results.py,Synthetic-Data-Generation@main:scripts/single_model/compile_results.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/enrich_rows.py,Synthetic-Data-Generation@main:scripts/single_model/enrich_rows.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/export_variants.py,Synthetic-Data-Generation@main:scripts/single_model/export_variants.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/fake_provider.py,Synthetic-Data-Generation@main:scripts/single_model/fake_provider.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/fake_provider_v10.py,Synthetic-Data-Generation@main:scripts/single_model/fake_provider_v10.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/fake_provider_v13.py,Synthetic-Data-Generation@main:scripts/single_model/fake_provider_v13.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/gate_audit.py,Synthetic-Data-Generation@main:scripts/single_model/gate_audit.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/gemini_tags.py,Synthetic-Data-Generation@main:scripts/single_model/gemini_tags.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/grammar_nlp.py,Synthetic-Data-Generation@main:scripts/single_model/grammar_nlp.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/hard_case_nlp.py,Synthetic-Data-Generation@main:scripts/single_model/hard_case_nlp.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/hindi_punct.py,Synthetic-Data-Generation@main:scripts/single_model/hindi_punct.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/judge_clip.py,Synthetic-Data-Generation@main:scripts/single_model/judge_clip.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/md_reply.py,Synthetic-Data-Generation@main:scripts/single_model/md_reply.py,Shreyas Chhabra; Ayaan Mustafa; Nakshatra Kanchan
+synthetic_data/scripts/single_model/pick_pilot.py,Synthetic-Data-Generation@main:scripts/single_model/pick_pilot.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/prepare_v17_luna.py,Synthetic-Data-Generation@main:scripts/single_model/prepare_v17_luna.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/report_template.html,Synthetic-Data-Generation@main:scripts/single_model/report_template.html,Ayaan Mustafa
+synthetic_data/scripts/single_model/similarity_record.py,Synthetic-Data-Generation@main:scripts/single_model/similarity_record.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/similarity_tuning.py,Synthetic-Data-Generation@main:scripts/single_model/similarity_tuning.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/subagent_provider.py,Synthetic-Data-Generation@main:scripts/single_model/subagent_provider.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/summarize_v17_luna.py,Synthetic-Data-Generation@main:scripts/single_model/summarize_v17_luna.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/transcript_viewer.py,Synthetic-Data-Generation@main:scripts/single_model/transcript_viewer.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/tts_batch.py,Synthetic-Data-Generation@main:scripts/single_model/tts_batch.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/tts_probe.py,Synthetic-Data-Generation@main:scripts/single_model/tts_probe.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/tts_run.py,Synthetic-Data-Generation@main:scripts/single_model/tts_run.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/scripts/single_model/v10_brief.py,Synthetic-Data-Generation@main:scripts/single_model/v10_brief.py,Nakshatra Kanchan; Ayaan Mustafa
+synthetic_data/scripts/single_model/v11_consistency.py,Synthetic-Data-Generation@main:scripts/single_model/v11_consistency.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/v11_consistency_replay.py,Synthetic-Data-Generation@main:scripts/single_model/v11_consistency_replay.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/v11_picker_audit.py,Synthetic-Data-Generation@main:scripts/single_model/v11_picker_audit.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/v11_prompt.py,Synthetic-Data-Generation@main:scripts/single_model/v11_prompt.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/v11_values.py,Synthetic-Data-Generation@main:scripts/single_model/v11_values.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/v12_gates.py,Synthetic-Data-Generation@main:scripts/single_model/v12_gates.py,Shreyas Chhabra
+synthetic_data/scripts/single_model/v17_review.py,Synthetic-Data-Generation@main:scripts/single_model/v17_review.py,Ayaan Mustafa
+synthetic_data/scripts/single_model/v17_review_template.html,Synthetic-Data-Generation@main:scripts/single_model/v17_review_template.html,Ayaan Mustafa
+synthetic_data/scripts/single_model/v9_features.py,Synthetic-Data-Generation@main:scripts/single_model/v9_features.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/scripts/single_model/v9_offline_checks.py,Synthetic-Data-Generation@main:scripts/single_model/v9_offline_checks.py,Ayaan Mustafa
+synthetic_data/scripts/tts_openrouter.py,Synthetic-Data-Generation@main:scripts/tts_openrouter.py,Ayaan Mustafa; Shreyas Chhabra; Mayookh Ghosh Chowdhury
+synthetic_data/src/sdg/__init__.py,Synthetic-Data-Generation@main:src/sdg/__init__.py,Shreyas Chhabra
+synthetic_data/src/sdg/cards.py,Synthetic-Data-Generation@main:src/sdg/cards.py,Shreyas Chhabra
+synthetic_data/src/sdg/cli.py,Synthetic-Data-Generation@main:src/sdg/cli.py,Shreyas Chhabra; Saad Manda; Ayaan Mustafa
+synthetic_data/src/sdg/config.py,Synthetic-Data-Generation@main:src/sdg/config.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/src/sdg/entities.py,Synthetic-Data-Generation@main:src/sdg/entities.py,Shreyas Chhabra; Saad Manda; Ayaan Mustafa
+synthetic_data/src/sdg/loanwords.py,Synthetic-Data-Generation@main:src/sdg/loanwords.py,Shreyas Chhabra
+synthetic_data/src/sdg/models.py,Synthetic-Data-Generation@main:src/sdg/models.py,Shreyas Chhabra; Saad Manda; Ayaan Mustafa
+synthetic_data/src/sdg/people.py,Synthetic-Data-Generation@main:src/sdg/people.py,Saad Manda; Shreyas Chhabra
+synthetic_data/src/sdg/plan_check.py,Synthetic-Data-Generation@main:src/sdg/plan_check.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/src/sdg/planner.py,Synthetic-Data-Generation@main:src/sdg/planner.py,Shreyas Chhabra; Saad Manda; Ayaan Mustafa
+synthetic_data/src/sdg/prompts.py,Synthetic-Data-Generation@main:src/sdg/prompts.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/src/sdg/providers.py,Synthetic-Data-Generation@main:src/sdg/providers.py,Ayaan Mustafa
+synthetic_data/src/sdg/spoken_numbers.py,Synthetic-Data-Generation@main:src/sdg/spoken_numbers.py,Shreyas Chhabra
+synthetic_data/src/sdg/storage.py,Synthetic-Data-Generation@main:src/sdg/storage.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/src/sdg/tts_queue.py,Synthetic-Data-Generation@main:src/sdg/tts_queue.py,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/src/sdg/validation.py,Synthetic-Data-Generation@main:src/sdg/validation.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda; Nakshatra Kanchan
+synthetic_data/src/sdg/views.py,Synthetic-Data-Generation@main:src/sdg/views.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/src/sdg/voices.py,Synthetic-Data-Generation@main:src/sdg/voices.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/tests/config_fingerprints.json,Synthetic-Data-Generation@main:tests/config_fingerprints.json,Shreyas Chhabra; Ayaan Mustafa; Nakshatra Kanchan
+synthetic_data/tests/conftest.py,Synthetic-Data-Generation@main:tests/conftest.py,Shreyas Chhabra
+synthetic_data/tests/test_call_marks.py,Synthetic-Data-Generation@main:tests/test_call_marks.py,Ayaan Mustafa
+synthetic_data/tests/test_cards.py,Synthetic-Data-Generation@main:tests/test_cards.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/tests/test_code_mix.py,Synthetic-Data-Generation@main:tests/test_code_mix.py,Shreyas Chhabra
+synthetic_data/tests/test_config.py,Synthetic-Data-Generation@main:tests/test_config.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda; Nakshatra Kanchan
+synthetic_data/tests/test_entities.py,Synthetic-Data-Generation@main:tests/test_entities.py,Saad Manda; Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/tests/test_entities_in_pipeline.py,Synthetic-Data-Generation@main:tests/test_entities_in_pipeline.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/tests/test_grammar_nlp.py,Synthetic-Data-Generation@main:tests/test_grammar_nlp.py,Ayaan Mustafa
+synthetic_data/tests/test_llm_provider.py,Synthetic-Data-Generation@main:tests/test_llm_provider.py,Ayaan Mustafa
+synthetic_data/tests/test_md_reply.py,Synthetic-Data-Generation@main:tests/test_md_reply.py,Ayaan Mustafa; Shreyas Chhabra
+synthetic_data/tests/test_models.py,Synthetic-Data-Generation@main:tests/test_models.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/tests/test_people.py,Synthetic-Data-Generation@main:tests/test_people.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/tests/test_planner.py,Synthetic-Data-Generation@main:tests/test_planner.py,Shreyas Chhabra; Saad Manda; Ayaan Mustafa
+synthetic_data/tests/test_similarity.py,Synthetic-Data-Generation@main:tests/test_similarity.py,Shreyas Chhabra; Ayaan Mustafa; Saad Manda
+synthetic_data/tests/test_single_model.py,Synthetic-Data-Generation@main:tests/test_single_model.py,Shreyas Chhabra; Ayaan Mustafa
+synthetic_data/tests/test_spoken_numbers.py,Synthetic-Data-Generation@main:tests/test_spoken_numbers.py,Shreyas Chhabra
+synthetic_data/tests/test_v11_picker.py,Synthetic-Data-Generation@main:tests/test_v11_picker.py,Ayaan Mustafa
+synthetic_data/tests/test_v11_prompt_consistency.py,Synthetic-Data-Generation@main:tests/test_v11_prompt_consistency.py,Ayaan Mustafa
+synthetic_data/tests/test_v12_gates.py,Synthetic-Data-Generation@main:tests/test_v12_gates.py,Shreyas Chhabra
+synthetic_data/tests/test_v17_gates.py,Synthetic-Data-Generation@main:tests/test_v17_gates.py,Nakshatra Kanchan; Ayaan Mustafa
+synthetic_data/tests/test_v17_prompt.py,Synthetic-Data-Generation@main:tests/test_v17_prompt.py,Ayaan Mustafa
+synthetic_data/tests/test_v9_features.py,Synthetic-Data-Generation@main:tests/test_v9_features.py,Ayaan Mustafa
+synthetic_data/tests/test_views.py,Synthetic-Data-Generation@main:tests/test_views.py,Ayaan Mustafa; Saad Manda
+synthetic_data/tests/test_voices.py,Synthetic-Data-Generation@main:tests/test_voices.py,Ayaan Mustafa

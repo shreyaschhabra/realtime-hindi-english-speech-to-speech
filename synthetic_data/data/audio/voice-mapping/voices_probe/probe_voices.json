@@ -1,0 +1,242 @@
+[
+ {
+  "voice": "Zephyr",
+  "duration_s": 4.04,
+  "median_f0_hz": 200.0,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Puck",
+  "duration_s": 3.6,
+  "median_f0_hz": 156.4,
+  "f0_guess": "unclear",
+  "repo_draft": "male",
+  "agrees": null
+ },
+ {
+  "voice": "Charon",
+  "duration_s": 3.52,
+  "median_f0_hz": 131.5,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Kore",
+  "duration_s": 3.16,
+  "median_f0_hz": 189.0,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Fenrir",
+  "duration_s": 3.72,
+  "median_f0_hz": 155.3,
+  "f0_guess": "unclear",
+  "repo_draft": "male",
+  "agrees": null
+ },
+ {
+  "voice": "Leda",
+  "duration_s": 3.8,
+  "median_f0_hz": 196.7,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Orus",
+  "duration_s": 3.68,
+  "median_f0_hz": 146.8,
+  "f0_guess": "unclear",
+  "repo_draft": "male",
+  "agrees": null
+ },
+ {
+  "voice": "Aoede",
+  "duration_s": 3.72,
+  "median_f0_hz": 198.4,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Callirrhoe",
+  "duration_s": 3.88,
+  "median_f0_hz": 206.9,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Autonoe",
+  "duration_s": 3.8,
+  "median_f0_hz": 187.5,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Enceladus",
+  "duration_s": 3.76,
+  "median_f0_hz": 137.1,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Iapetus",
+  "duration_s": 3.52,
+  "median_f0_hz": 130.8,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Umbriel",
+  "duration_s": 3.4,
+  "median_f0_hz": 129.0,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Algieba",
+  "duration_s": 3.16,
+  "median_f0_hz": 117.7,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Despina",
+  "duration_s": 3.6,
+  "median_f0_hz": 228.6,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Erinome",
+  "duration_s": 3.84,
+  "median_f0_hz": 208.7,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Algenib",
+  "duration_s": 3.16,
+  "median_f0_hz": 126.6,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Rasalgethi",
+  "duration_s": 4.12,
+  "median_f0_hz": 151.4,
+  "f0_guess": "unclear",
+  "repo_draft": "male",
+  "agrees": null
+ },
+ {
+  "voice": "Laomedeia",
+  "duration_s": 3.8,
+  "median_f0_hz": 176.5,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Achernar",
+  "duration_s": 3.36,
+  "median_f0_hz": 198.3,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Alnilam",
+  "duration_s": 3.16,
+  "median_f0_hz": 171.4,
+  "f0_guess": "female",
+  "repo_draft": "male",
+  "agrees": false
+ },
+ {
+  "voice": "Schedar",
+  "duration_s": 3.68,
+  "median_f0_hz": 124.4,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Gacrux",
+  "duration_s": 3.2,
+  "median_f0_hz": 147.7,
+  "f0_guess": "unclear",
+  "repo_draft": "female",
+  "agrees": null
+ },
+ {
+  "voice": "Pulcherrima",
+  "duration_s": 4.32,
+  "median_f0_hz": 184.6,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Achird",
+  "duration_s": 3.4,
+  "median_f0_hz": 161.6,
+  "f0_guess": "female",
+  "repo_draft": "male",
+  "agrees": false
+ },
+ {
+  "voice": "Zubenelgenubi",
+  "duration_s": 4.04,
+  "median_f0_hz": 147.2,
+  "f0_guess": "unclear",
+  "repo_draft": "male",
+  "agrees": null
+ },
+ {
+  "voice": "Vindemiatrix",
+  "duration_s": 3.28,
+  "median_f0_hz": 181.8,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ },
+ {
+  "voice": "Sadachbia",
+  "duration_s": 4.0,
+  "median_f0_hz": 136.4,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Sadaltager",
+  "duration_s": 3.76,
+  "median_f0_hz": 137.1,
+  "f0_guess": "male",
+  "repo_draft": "male",
+  "agrees": true
+ },
+ {
+  "voice": "Sulafat",
+  "duration_s": 3.76,
+  "median_f0_hz": 210.5,
+  "f0_guess": "female",
+  "repo_draft": "female",
+  "agrees": true
+ }
+]

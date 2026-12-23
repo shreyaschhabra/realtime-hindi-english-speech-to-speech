@@ -1,0 +1,9 @@
+pytest>=8
+numpy>=1.26
+scipy
+soundfile
+pydantic>=2.5,<3
+pyyaml>=6
+torch
+aiohttp
+chromadb

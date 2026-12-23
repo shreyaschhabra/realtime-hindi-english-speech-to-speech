@@ -1,0 +1,112 @@
+# Pipeline R taxonomy. Written fresh for this pipeline; nothing is copied from the synthetic pipeline's taxonomy.
+# Every list and weight is PROVISIONAL (owner confirmed the lists on 30 Oct 2026; the weights are a placeholder until the
+# organisers or the data show the hidden-test domains). Change anything only together with taxonomy_version and
+# config/taxonomy_fingerprints.json.
+taxonomy_version: rec-tax-v1-2026-10-30
+status: provisional
+
+# ---------------------------------------------------------------- domains (plan 4.1; the PS names none)
+# tier A: service and transactional talk (where speech translation is used); tier B: breadth.
+# entity_focus: the entity classes this domain naturally produces most (a hint to the seed writer, not a quota).
+domains:
+  - {id: banking_payments,       tier: A, weight: 0.08, label: Banking and payments,        topics: "accounts, UPI, cards, KYC, disputes",                      entity_focus: [account_id, amount, org, phone]}
+  - {id: loans_credit,           tier: A, weight: 0.05, label: Loans and credit,            topics: "EMI, collections, offers, gold loan",                      entity_focus: [amount, date, account_id, org]}
+  - {id: insurance,              tier: A, weight: 0.05, label: Insurance,                   topics: "policy, claims, renewal, health and vehicle",              entity_focus: [account_id, amount, date, org]}
+  - {id: investments_tax,        tier: A, weight: 0.03, label: "Investments, tax and GST",    topics: "mutual funds, SIP, ITR, GST",                              entity_focus: [amount, number, date, org]}
+  - {id: telecom_broadband,      tier: A, weight: 0.06, label: Telecom and broadband,       topics: "recharge, SIM, plan, outage",                              entity_focus: [phone, amount, product, date]}
+  - {id: ecommerce_delivery,     tier: A, weight: 0.06, label: E-commerce and delivery,     topics: "orders, returns, refunds, cash on delivery",               entity_focus: [product, amount, account_id, date]}
+  - {id: courier_logistics,      tier: A, weight: 0.03, label: Courier and logistics,       topics: "parcel, pickup, freight",                                  entity_focus: [account_id, place, date, number]}
+  - {id: healthcare_appointments, tier: A, weight: 0.06, label: Healthcare and appointments, topics: "doctor, lab, pharmacy, hospital bills",                    entity_focus: [person, date, time, amount]}
+  - {id: government_services,    tier: A, weight: 0.06, label: Government services and documents, topics: "Aadhaar, ration, pension, scholarships, certificates, passport", entity_focus: [account_id, org, date, place]}
+  - {id: utilities_bills,        tier: A, weight: 0.03, label: Utilities and bills,         topics: "electricity, water, gas, DTH, property tax",               entity_focus: [account_id, amount, date, number]}
+  - {id: travel_transport,       tier: A, weight: 0.04, label: Travel and transport,        topics: "rail, bus, flights, cabs, hotels",                         entity_focus: [place, date, time, account_id]}
+  - {id: real_estate_rentals,    tier: A, weight: 0.03, label: Real estate and rentals,     topics: "rent, deposit, brokers, registry, possession",             entity_focus: [amount, date, place, person]}
+  - {id: education_fees,         tier: A, weight: 0.02, label: Education and fees,          topics: "admission, fees, exams, scholarships, coaching",           entity_focus: [amount, date, person, org]}
+  - {id: employment_gig,         tier: A, weight: 0.02, label: Employment and gig work,     topics: "jobs, salary, provident fund, delivery partners",          entity_focus: [amount, date, org, number]}
+  - {id: agri_livestock,         tier: A, weight: 0.02, label: Agriculture and livestock,   topics: "mandi, inputs, farm credit, PM-Kisan, vet",                entity_focus: [number, amount, place, product]}
+  - {id: legal_police_fraud,     tier: A, weight: 0.03, label: "Legal, police and fraud complaints", topics: "FIR, cyber fraud, consumer court",                  entity_focus: [account_id, amount, date, person]}
+  - {id: automotive,             tier: B, weight: 0.03, label: Automotive,                  topics: "service, registration, challan, insurance",                entity_focus: [account_id, amount, date, product]}
+  - {id: home_services,          tier: B, weight: 0.03, label: Home services and repair,    topics: "plumber, electrician, appliance warranty",                 entity_focus: [amount, date, time, product]}
+  - {id: food_dining,            tier: B, weight: 0.03, label: Food and dining,             topics: "orders, bookings, catering",                               entity_focus: [product, amount, number, time]}
+  - {id: events_entertainment,   tier: B, weight: 0.03, label: "Events, entertainment and tickets", topics: "movies, shows, tickets, bookings",                   entity_focus: [date, time, number, amount]}
+  - {id: weddings_family,        tier: B, weight: 0.03, label: Weddings and family functions, topics: "venues, caterers, shopping, guests",                  entity_focus: [number, amount, date, place]}
+  - {id: local_trade,            tier: B, weight: 0.03, label: Local trade and small business, topics: "wholesale, billing, stock, credit",                  entity_focus: [amount, number, product, person]}
+  - {id: tech_devices,           tier: B, weight: 0.03, label: Technology and devices,      topics: "phone repair, apps, internet",                             entity_focus: [product, account_id, date, amount]}
+  - {id: religion_pilgrimage,    tier: B, weight: 0.02, label: "Religion, pilgrimage and festivals", topics: "bookings, donations, festivals",                     entity_focus: [place, date, amount, number]}
+  - {id: sports_fitness,         tier: B, weight: 0.02, label: "Sports, fitness and hobbies", topics: "memberships, matches, equipment",                          entity_focus: [date, amount, place, number]}
+  - {id: personal_services,      tier: B, weight: 0.02, label: Personal services,           topics: "salon, tailoring, appointments",                           entity_focus: [time, amount, date, person]}
+  - {id: immigration_remittance, tier: B, weight: 0.02, label: "Immigration, abroad and remittance", topics: "visa, money transfer, work abroad",                   entity_focus: [amount, date, account_id, place]}
+  - {id: media_information,      tier: B, weight: 0.02, label: Media and information,       topics: "subscriptions, news, channels, helplines",                 entity_focus: [product, amount, date, org]}
+  - {id: civic_community,        tier: B, weight: 0.02, label: Civic and community,         topics: "municipal complaints, NGOs, neighbourhood issues",         entity_focus: [place, date, person, number]}
+
+# ---------------------------------------------------------------- what the speaker is doing (one per scenario)
+situation_types:
+  - {id: report_problem,   label: Report a problem or service failure}
+  - {id: request_or_book,  label: "Request, book or enquire"}
+  - {id: dispute_charge,   label: "Dispute a charge, ask for a refund"}
+  - {id: follow_up,        label: Follow up on an earlier request}
+  - {id: give_details,     label: Give details for verification}
+  - {id: negotiate,        label: "Negotiate price, terms or time"}
+  - {id: correct_mistake,  label: Explain a mistake and ask for a correction}
+  - {id: cancel_or_change, label: "Cancel, change or reschedule"}
+  - {id: inform,           label: Inform or announce something to someone}
+  - {id: ask_eligibility,  label: Ask about eligibility or conditions}
+  - {id: accept_or_refuse, label: Accept or refuse an offer}
+  - {id: urgent_request,   label: Urgent or emergency request}
+
+# ---------------------------------------------------------------- the moment a clip captures (5 distinct per scenario)
+moment_types:
+  - {id: opening_report,      label: Opening report}
+  - {id: dictate_details,     label: Dictating details for verification}
+  - {id: status_follow_up,    label: Status follow-up}
+  - {id: escalation,          label: Escalation or dispute}
+  - {id: correction,          label: Correction of an earlier statement}
+  - {id: cancel_or_change,    label: Cancellation or change}
+  - {id: accept_or_refuse,    label: Accepting or refusing an offer}
+  - {id: relay_for_someone,   label: Relaying on behalf of someone}
+  - {id: ask_conditions,      label: Asking about conditions}
+  - {id: urgent_request,      label: Urgent request}
+  - {id: thank_and_confirm,   label: Thanking and confirming}
+  - {id: explain_background,  label: Explaining the background}
+
+# ---------------------------------------------------------------- speaker occupations / life situations
+occupations: [salaried, shop_or_small_business, farmer_or_farm_worker, student, homemaker, retired, gig_or_daily_wage, professional, migrant_or_abroad_worker]
+
+# ---------------------------------------------------------------- phenomena (ids must equal config quotas.phenomenon keys)
+phenomena:
+  - {id: none,                    label: Plain,                       definition: "No hard case; entity-dense plain speech."}
+  - {id: negation,                label: Negation,                    definition: "A negation that changes an entity or an action."}
+  - {id: condition,               label: Condition,                   definition: "A condition with a consequence; an entity sits inside the condition."}
+  - {id: self_correction,         label: Self-correction,             definition: "The speaker corrects a value; the corrected value is final; the abandoned value must not stand as fact; the repair is typed as spoken."}
+  - {id: refusal_or_confirmation, label: Refusal or confirmation,     definition: "The speaker refuses, accepts, confirms or rejects something specific."}
+  - {id: role_swap,               label: Role swap,                   definition: "Who did what to whom matters; swapping subject and object changes the meaning."}
+  - {id: decisive_final_verb,     label: Decisive final verb,         definition: "A long sentence whose meaning is fixed only by its last verb (opened or closed, sent or received, approved or rejected)."}
+  - {id: approximate_or_relative, label: Approximate or relative value, definition: "An approximate value, a range, or a relative date or time."}
+  - {id: dictation,               label: Dictation,                   definition: "The speaker reads out a number or code digit by digit or letter by letter."}
+  - {id: question_vs_statement,   label: Question versus statement,   definition: "A question form changes what is being said or asked."}
+
+# ---------------------------------------------------------------- entity classes (PS list, section 4)
+# numeric: carries a number; digit_string: spoken digit by digit; repairable: a self-correction or condition can target it.
+entity_classes:
+  - {id: person,     label: Person name,           numeric: false, digit_string: false, repairable: false}
+  - {id: place,      label: Place,                 numeric: false, digit_string: false, repairable: false}
+  - {id: org,        label: Organisation,          numeric: false, digit_string: false, repairable: false}
+  - {id: product,    label: "Product, plan or service", numeric: false, digit_string: false, repairable: false}
+  - {id: amount,     label: Amount,                numeric: true,  digit_string: false, repairable: true,  subforms: [rupees, lakh_crore, paise, fraction]}
+  - {id: number,     label: Number,                numeric: true,  digit_string: false, repairable: true,  subforms: [count, quantity_unit, percentage, ordinal]}
+  - {id: date,       label: Date,                  numeric: true,  digit_string: false, repairable: true,  subforms: [absolute, relative]}
+  - {id: time,       label: Time,                  numeric: true,  digit_string: false, repairable: true,  subforms: [clock, duration, deadline]}
+  - {id: phone,      label: Phone number,          numeric: true,  digit_string: true,  repairable: true,  subforms: [mobile_10_digit]}
+  - {id: account_id, label: "Account, reference or ID", numeric: true, digit_string: true, repairable: true,  subforms: [bank_account, reference, policy, order, ticket, pnr, vehicle, aadhaar_like, pan_like, ifsc_like, otp, pin], rare_subforms: [otp, pin]}
+
+# otp and pin together may be at most this share of all entities in the set (config coverage.otp_pin_entity_share_max repeats it for the checker)
+otp_pin_entity_share_max: 0.03
+
+# ---------------------------------------------------------------- value forms beyond plain numbers (plan 4.7a)
+value_forms:
+  - {id: approximation,       applies_to: [amount, number, time], example_kind: "range or about-value, for example two or three thousand"}
+  - {id: relative_date,       applies_to: [date],                 example_kind: "next Wednesday, the fifteenth of next month"}
+  - {id: relative_time,       applies_to: [time],                 example_kind: "after five in the evening"}
+  - {id: dictation_digits,    applies_to: [phone, account_id],    example_kind: "digits read one by one or in pairs"}
+  - {id: dictation_letters,   applies_to: [person, account_id],   example_kind: "letters read one by one"}
+  - {id: decimal_percentage,  applies_to: [number],               example_kind: "seven and a half percent"}

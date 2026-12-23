@@ -1,0 +1,678 @@
+# Curated lexicon for non-numeric entity types. Organization and media names are FICTIONAL.
+# `roman` is the canonical value, `dev` the spoken surface, `tags` drive hint/domain matching.
+# DRAFT curation, not reviewed by a native speaker.
+resources_version: lexicon-v3-draft-2026-11-01
+
+domain_tags:              # domain -> tags preferred for organization / item / event / document / media
+  agriculture_livestock: [agri, cooperative, grocery]
+  automotive: [auto, transport, shop]
+  culture_religion_festivals: [festival, community, family]
+  education: [school, college, education]
+  financial_services: [bank, finance]
+  food_dining: [food, grocery, shop]
+  government_services: [govt, utility]
+  healthcare: [hospital, health]
+  home_utilities_housing: [utility, home]
+  insurance_claims: [insurance, hospital]
+  legal_documents: [legal, govt]
+  local_commerce_trade: [shop, grocery]
+  logistics_courier: [courier, transport]
+  media_news_information: [news, media]
+  shopping_delivery: [ecommerce, shop, courier]
+  social_family: [family, community]
+  sports_hobbies: [sports, community]
+  technology_internet: [telecom, electronics]
+  telecom: [telecom, electronics]
+  travel_transport: [transport]
+  workplace_scheduling: [office]
+  personal_services: [shop, home, health]   # added 31 Oct 2026
+  investments_tax: [bank, finance, insurance]   # added 31 Oct 2026
+  events_entertainment: [community, festival, media]   # added 31 Oct 2026
+
+organization:
+  - {dev: भारत जन बैंक, roman: Bharat Jan Bank, tags: [bank, finance], keywords: [bank]}
+  - {dev: ग्रामीण सहकारी बैंक, roman: Gramin Sahakari Bank, tags: [bank, cooperative], keywords: [bank, cooperative]}
+  - {dev: सुरक्षा फ़ाइनेंस, roman: Suraksha Finance, tags: [finance], keywords: [finance, loan, nbfc]}
+  - {dev: नवजीवन माइक्रोफ़ाइनेंस, roman: Navjeevan Microfinance, tags: [finance], keywords: [microfinance, loan]}
+  - {dev: तेज़नेट टेलीकॉम, roman: TejNet Telecom, tags: [telecom], keywords: [telecom, operator, network, sim, mobile]}
+  - {dev: संचार मोबाइल, roman: Sanchar Mobile, tags: [telecom], keywords: [telecom, operator, mobile, sim]}
+  - {dev: अपना ब्रॉडबैंड, roman: Apna Broadband, tags: [telecom], keywords: [broadband, internet, wifi, isp]}
+  - {dev: जीवन सुरक्षा बीमा, roman: Jeevan Suraksha Bima, tags: [insurance], keywords: [insurer, insurance, policy]}
+  - {dev: सुरक्षित भारत जनरल इंश्योरेंस, roman: Surakshit Bharat General Insurance, tags: [insurance], keywords: [insurer, insurance]}
+  - {dev: जनसेवा अस्पताल, roman: Janseva Hospital, tags: [hospital, health], keywords: [hospital]}
+  - {dev: लाइफ़केयर अस्पताल, roman: Lifecare Hospital, tags: [hospital, health], keywords: [hospital, clinic]}
+  - {dev: श्री साईं क्लिनिक, roman: Shri Sai Clinic, tags: [hospital, health], keywords: [clinic, doctor]}
+  - {dev: आदर्श विद्या मंदिर, roman: Adarsh Vidya Mandir, tags: [school, education], keywords: [school]}
+  - {dev: ज्ञानदीप पब्लिक स्कूल, roman: Gyandeep Public School, tags: [school, education], keywords: [school]}
+  - {dev: नवयुग कॉलेज, roman: Navyug College, tags: [college, education], keywords: [college, university, institute]}
+  - {dev: तेज़ कूरियर, roman: Tez Courier, tags: [courier], keywords: [courier, delivery, parcel]}
+  - {dev: सही समय लॉजिस्टिक्स, roman: Sahi Samay Logistics, tags: [courier, transport], keywords: [logistics, cargo, transport]}
+  - {dev: घर-घर बाज़ार, roman: Ghar-Ghar Bazaar, tags: [ecommerce], keywords: [app, online, platform, seller, marketplace]}
+  - {dev: सस्ता मार्ट, roman: Sasta Mart, tags: [shop, grocery], keywords: [store, mart, shop, retailer]}
+  - {dev: अपनी दुकान, roman: Apni Dukaan, tags: [shop], keywords: [shop, store]}
+  - {dev: नगर निगम कार्यालय, roman: Nagar Nigam office, tags: [govt], keywords: [municipal, corporation, civic]}
+  - {dev: ग्राम पंचायत कार्यालय, roman: Gram Panchayat office, tags: [govt], keywords: [panchayat]}
+  - {dev: तहसील कार्यालय, roman: Tehsil office, tags: [govt], keywords: [tehsil, revenue]}
+  - {dev: परिवहन कार्यालय, roman: Transport office, tags: [govt, auto], keywords: [rto, transport office, licence]}
+  - {dev: बिजली वितरण निगम, roman: Bijli Vitaran Nigam, tags: [utility, govt], keywords: [electricity, power, discom]}
+  - {dev: जल बोर्ड, roman: Jal Board, tags: [utility, govt], keywords: [water board, water supply]}
+  - {dev: शहर गैस एजेंसी, roman: Shahar Gas Agency, tags: [utility, home], keywords: [gas agency, gas, lpg]}
+  - {dev: राजपथ बस सेवा, roman: Rajpath Bus Seva, tags: [transport], keywords: [bus]}
+  - {dev: सफ़र ट्रैवल्स, roman: Safar Travels, tags: [transport], keywords: [travel, tours, cab]}
+  - {dev: किसान सहकारी समिति, roman: Kisan Sahakari Samiti, tags: [agri, cooperative], keywords: [cooperative, society, farmers]}
+  - {dev: कृषि सेवा केंद्र, roman: Krishi Seva Kendra, tags: [agri], keywords: [agri*, seed, fertiliser, fertilizer]}
+  - {dev: उपभोक्ता आयोग, roman: Consumer Commission, tags: [legal, govt], keywords: [consumer, commission, forum]}
+  - {dev: ऑटो सर्विस सेंटर, roman: Auto Service Centre, tags: [auto], keywords: [service centre, garage, dealer, workshop]}
+  - {dev: मित्र मंडल क्लब, roman: Mitra Mandal Club, tags: [sports, community], keywords: [club, team, society, mandal]}
+  # added 31 Oct 2026: new values, none shared with the manual-transcripts lexicons (docs/taxonomy_gap_vs_manual_transcripts.md); DRAFT, not reviewed by a native speaker
+  - {dev: जनसेवा सहकारी बैंक, roman: Janseva Sahakari Bank, tags: [bank, cooperative], keywords: [bank, cooperative]}
+  - {dev: विकास ग्रामीण बैंक, roman: Vikas Gramin Bank, tags: [bank], keywords: [bank, rural]}
+  - {dev: अर्थसेतु शहरी बैंक, roman: Arthsetu Shehri Bank, tags: [bank], keywords: [bank, urban]}
+  - {dev: मित्र नगर बैंक, roman: Mitra Nagar Bank, tags: [bank], keywords: [bank]}
+  - {dev: प्रगति पेमेंट्स बैंक, roman: Pragati Payments Bank, tags: [bank, finance], keywords: [bank, payments, wallet]}
+  - {dev: धनवर्षा फ़ाइनेंस, roman: Dhanvarsha Finance, tags: [finance], keywords: [finance, loan, nbfc]}
+  - {dev: अर्थदीप कैपिटल, roman: Arthdeep Capital, tags: [finance], keywords: [finance, loan, capital]}
+  - {dev: सुमंगल क्रेडिट सोसाइटी, roman: Sumangal Credit Society, tags: [finance, cooperative], keywords: [credit, society, loan]}
+  - {dev: नवकिरण लोन्स, roman: Navkiran Loans, tags: [finance], keywords: [loan, instalment]}
+  - {dev: स्वावलंबन माइक्रोफ़ाइनेंस, roman: Swavalamban Microfinance, tags: [finance], keywords: [microfinance, loan]}
+  - {dev: दूरसंवाद नेटवर्क, roman: Doorsamvad Network, tags: [telecom], keywords: [telecom, network, sim]}
+  - {dev: तरंग कनेक्ट, roman: Tarang Connect, tags: [telecom], keywords: [telecom, broadband, wifi]}
+  - {dev: स्वरलोक टेलीकॉम, roman: Swarlok Telecom, tags: [telecom], keywords: [telecom, mobile, recharge]}
+  - {dev: गगन फ़ाइबर, roman: Gagan Fibre, tags: [telecom], keywords: [broadband, fibre, internet]}
+  - {dev: सिग्नल मित्र, roman: Signal Mitra, tags: [telecom], keywords: [network, tower, signal]}
+  - {dev: जीवनधारा अस्पताल, roman: Jeevandhara Hospital, tags: [hospital, health], keywords: [hospital, doctor]}
+  - {dev: आरोग्यम क्लिनिक, roman: Arogyam Clinic, tags: [health], keywords: [clinic, doctor]}
+  - {dev: सेवासदन अस्पताल, roman: Sevasadan Hospital, tags: [hospital], keywords: [hospital]}
+  - {dev: संजीवन डायग्नोस्टिक्स, roman: Sanjeevan Diagnostics, tags: [health], keywords: [lab, test, diagnostic]}
+  - {dev: कृपा नर्सिंग होम, roman: Kripa Nursing Home, tags: [hospital, health], keywords: [nursing home, maternity]}
+  - {dev: शांति फ़ार्मेसी, roman: Shanti Pharmacy, tags: [health], keywords: [pharmacy, medicine]}
+  - {dev: जनहित चिकित्सालय, roman: Janhit Chikitsalaya, tags: [hospital, health], keywords: [hospital, dispensary]}
+  - {dev: सुरक्षा कवच बीमा, roman: Suraksha Kavach Bima, tags: [insurance], keywords: [insurance, policy, claim]}
+  - {dev: भरोसा लाइफ़ इंश्योरेंस, roman: Bharosa Life Insurance, tags: [insurance], keywords: [insurance, life, policy]}
+  - {dev: किसान सुरक्षा बीमा, roman: Kisan Suraksha Bima, tags: [insurance, agri], keywords: [crop insurance, policy]}
+  - {dev: वाहन रक्षा बीमा, roman: Vahan Raksha Bima, tags: [insurance, auto], keywords: [vehicle insurance, motor]}
+  - {dev: ज्ञानदीप विद्यालय, roman: Gyandeep Vidyalaya, tags: [school, education], keywords: [school]}
+  - {dev: आदर्श महाविद्यालय, roman: Adarsh Mahavidyalaya, tags: [college, education], keywords: [college, degree]}
+  - {dev: सरस्वती कोचिंग सेंटर, roman: Saraswati Coaching Centre, tags: [education], keywords: [coaching, exam]}
+  - {dev: उन्नति आईटीआई, roman: Unnati ITI, tags: [education, college], keywords: [iti, training, course]}
+  - {dev: तेज़ धावक कूरियर, roman: Tez Dhavak Courier, tags: [courier], keywords: [courier, parcel]}
+  - {dev: सफ़र एक्सप्रेस कार्गो, roman: Safar Express Cargo, tags: [courier, transport], keywords: [cargo, freight, parcel]}
+  - {dev: राहगीर बस सेवा, roman: Rahgir Bus Seva, tags: [transport], keywords: [bus, ticket]}
+  - {dev: पथिक ट्रैवल्स, roman: Pathik Travels, tags: [transport], keywords: [travel, booking, cab]}
+  - {dev: गतिमान ट्रांसपोर्ट, roman: Gatiman Transport, tags: [transport], keywords: [lorry, transport]}
+  - {dev: ज़िला उपभोक्ता आयोग, roman: Zila Upbhokta Aayog, tags: [govt, legal], keywords: [consumer, complaint]}
+  - {dev: नगर निगम ज़ोन कार्यालय, roman: Nagar Nigam Zone Karyalaya, tags: [govt, utility], keywords: [municipal, garbage, drain]}
+  - {dev: ज़िला रोज़गार कार्यालय, roman: Zila Rozgar Karyalaya, tags: [govt], keywords: [employment, job]}
+  - {dev: खाद्य एवं आपूर्ति कार्यालय, roman: Khadya Evam Apurti Karyalaya, tags: [govt], keywords: [ration, food supply]}
+  - {dev: श्रम कल्याण कार्यालय, roman: Shram Kalyan Karyalaya, tags: [govt], keywords: [labour, welfare]}
+  - {dev: उजास बिजली वितरण, roman: Ujas Bijli Vitran, tags: [utility], keywords: [electricity, power, meter]}
+  - {dev: जलधारा पेयजल विभाग, roman: Jaldhara Peyjal Vibhag, tags: [utility], keywords: [water, supply]}
+  - {dev: हरित गैस एजेंसी, roman: Harit Gas Agency, tags: [utility], keywords: [gas, cylinder, lpg]}
+  - {dev: ज्योति केबल नेटवर्क, roman: Jyoti Cable Network, tags: [utility, media], keywords: [cable, dth]}
+  - {dev: लक्ष्मी जनरल स्टोर, roman: Lakshmi General Store, tags: [shop, grocery], keywords: [store, kirana]}
+  - {dev: अन्नपूर्णा किराना, roman: Annapurna Kirana, tags: [grocery, shop], keywords: [kirana, grocery]}
+  - {dev: सब्ज़ी मंडी विक्रेता संघ, roman: Sabzi Mandi Vikreta Sangh, tags: [shop, community], keywords: [vendor, market]}
+  - {dev: शुभ मोबाइल गैलरी, roman: Shubh Mobile Gallery, tags: [shop, electronics], keywords: [mobile, repair]}
+  - {dev: नया सवेरा इलेक्ट्रॉनिक्स, roman: Naya Savera Electronics, tags: [shop, electronics], keywords: [electronics, appliance]}
+  - {dev: मारुत ऑटो वर्कशॉप, roman: Marut Auto Workshop, tags: [auto], keywords: [workshop, service, garage]}
+  - {dev: धरती ट्रैक्टर एजेंसी, roman: Dharti Tractor Agency, tags: [auto, agri], keywords: [tractor, dealer]}
+  - {dev: पहिया टायर हाउस, roman: Pahiya Tyre House, tags: [auto, shop], keywords: [tyre, puncture]}
+  - {dev: हरियाली बीज भंडार, roman: Hariyali Beej Bhandar, tags: [agri, shop], keywords: [seed, fertiliser]}
+  - {dev: किसान सेवा केंद्र, roman: Kisan Seva Kendra, tags: [agri, cooperative], keywords: [farm, inputs]}
+  - {dev: दुग्ध उत्पादक सहकारी समिति, roman: Dugdh Utpadak Sahkari Samiti, tags: [agri, cooperative], keywords: [milk, dairy]}
+  - {dev: बाज़ार बास्केट, roman: Bazaar Basket, tags: [ecommerce], keywords: [online order, delivery]}
+  - {dev: घर तक ऑनलाइन, roman: Ghar Tak Online, tags: [ecommerce], keywords: [online shopping, return]}
+  - {dev: खरीद घर, roman: Kharid Ghar, tags: [ecommerce, shop], keywords: [marketplace]}
+  - {dev: जोश स्पोर्ट्स क्लब, roman: Josh Sports Club, tags: [sports, community], keywords: [club, membership, match]}
+  - {dev: विजय व्यायामशाला, roman: Vijay Vyayamshala, tags: [sports], keywords: [gym, fitness]}
+  - {dev: गृहसेवा रिपेयर, roman: Grihseva Repair, tags: [home], keywords: [plumber, electrician, repair]}
+  - {dev: सजावट इंटीरियर्स, roman: Sajavat Interiors, tags: [home], keywords: [interior, furniture]}
+  - {dev: नव युवक मंडल, roman: Nav Yuvak Mandal, tags: [community], keywords: [club, youth]}
+  - {dev: महिला बचत समूह, roman: Mahila Bachat Samuh, tags: [community, cooperative], keywords: [self help group, savings]}
+  - {dev: आदर्श नागरिक मंच, roman: Adarsh Nagrik Manch, tags: [community], keywords: [resident, welfare]}
+  - {dev: न्याय मार्ग विधिक सहायता, roman: Nyay Marg Vidhik Sahayata, tags: [legal], keywords: [legal aid, lawyer]}
+  - {dev: सत्य नोटरी सेवा, roman: Satya Notary Seva, tags: [legal], keywords: [notary, affidavit]}
+  - {dev: कार्यसिद्धि सर्विसेज़, roman: Karyasiddhi Services, tags: [office], keywords: [hr firm, staffing]}
+  - {dev: प्रबंध सलाहकार, roman: Prabandh Salahkar, tags: [office], keywords: [consulting, admin]}
+  - {dev: श्रमिक ठेकेदार संघ, roman: Shramik Thekedar Sangh, tags: [office, community], keywords: [contractor, labour]}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: उत्कर्ष ग्रामीण सहकारी बैंक, roman: Utkarsh Gramin Sahkari Bank, tags: [bank, cooperative], keywords: [cooperative bank, gramin]}
+  - {dev: धरोहर लघु वित्त बैंक, roman: Dharohar Small Finance Bank, tags: [bank, finance], keywords: [small finance bank]}
+  - {dev: सहयोग स्वयं सहायता समूह, roman: Sahyog Self Help Group, tags: [community, cooperative], keywords: [self help group, shg]}
+  - {dev: जीवनरेखा ज़िला अस्पताल, roman: Jeevanrekha District Hospital, tags: [hospital, health], keywords: [district hospital]}
+  - {dev: आशादीप प्राथमिक स्वास्थ्य केंद्र, roman: Ashadeep Primary Health Centre, tags: [health, govt], keywords: [phc, health centre]}
+  - {dev: उड़ान परिवहन निगम, roman: Udaan Transport Corporation, tags: [transport], keywords: [bus, transport corporation]}
+  - {dev: सुगम कूरियर सेवा, roman: Sugam Courier Seva, tags: [courier], keywords: [courier]}
+  - {dev: नवोदय कोचिंग संस्थान, roman: Navoday Coaching Sansthan, tags: [education], keywords: [coaching institute]}
+  - {dev: विद्यासागर पॉलिटेक्निक, roman: Vidyasagar Polytechnic, tags: [college, education], keywords: [polytechnic]}
+  - {dev: अन्नदाता किसान उत्पादक संगठन, roman: Annadata Farmer Producer Organisation, tags: [agri, cooperative], keywords: [fpo, producer organisation]}
+  - {dev: पशुधन डेयरी सहकारी, roman: Pashudhan Dairy Cooperative, tags: [agri, cooperative], keywords: [dairy, milk society]}
+  - {dev: सरल बीमा सेवा, roman: Saral Bima Seva, tags: [insurance], keywords: [insurance agency]}
+  - {dev: दिशा सेवा केंद्र, roman: Disha Seva Kendra, tags: [govt, office], keywords: [csc, service centre]}
+  - {dev: रोशनी बिजली वितरण निगम, roman: Roshni Bijli Vitran Nigam, tags: [utility], keywords: [electricity board, discom]}
+  - {dev: निर्मल जल बोर्ड, roman: Nirmal Jal Board, tags: [utility], keywords: [water board]}
+  - {dev: सुविधा गैस एजेंसी, roman: Suvidha Gas Agency, tags: [utility], keywords: [gas agency, lpg]}
+  - {dev: संवाद मोबाइल नेटवर्क, roman: Samvad Mobile Network, tags: [telecom], keywords: [mobile network, operator]}
+  - {dev: झटपट डिलीवरी, roman: Jhatpat Delivery, tags: [ecommerce, courier], keywords: [quick delivery, app]}
+  - {dev: बाज़ार मित्र ऑनलाइन, roman: Bazaar Mitra Online, tags: [ecommerce], keywords: [online store]}
+  - {dev: किफ़ायत किराना, roman: Kifayat Kirana, tags: [grocery, shop], keywords: [kirana]}
+  - {dev: शिल्पी ब्यूटी पार्लर, roman: Shilpi Beauty Parlour, tags: [shop], keywords: [beauty parlour, salon]}
+  - {dev: सितारा टेलर्स, roman: Sitara Tailors, tags: [shop, clothes], keywords: [tailor]}
+  - {dev: चमक ड्राई क्लीनर्स, roman: Chamak Dry Cleaners, tags: [shop, clothes], keywords: [dry cleaner, laundry]}
+  - {dev: उमंग इवेंट्स, roman: Umang Events, tags: [community, festival], keywords: [event management]}
+  - {dev: रंगमंच टिकट घर, roman: Rangmanch Ticket Ghar, tags: [media, community], keywords: [tickets, booking]}
+  - {dev: सुरक्षित निवेश सलाहकार, roman: Surakshit Nivesh Advisers, tags: [finance], keywords: [investment adviser]}
+  - {dev: मितव्ययी चिट फ़ंड, roman: Mitavyayi Chit Fund, tags: [finance], keywords: [chit fund]}
+  - {dev: न्यायमित्र विधिक सहायता केंद्र, roman: Nyaymitra Legal Aid Centre, tags: [legal], keywords: [legal aid]}
+  - {dev: नगर पालिका कार्यालय, roman: municipal council office, tags: [govt, utility], keywords: [nagar palika, municipality]}
+  # added 1 Nov 2026: English-named entities as spoken in Hinglish (fictional firms, common products, office and health documents, diseases, English events); none shared with the manual-recording lexicons; DRAFT
+  - {dev: सनराइज़ मल्टीस्पेशियलिटी हॉस्पिटल, roman: "Sunrise Multispeciality Hospital", tags: [hospital, health], keywords: [hospital, multispeciality]}
+  - {dev: ग्रीनवैली पब्लिक स्कूल, roman: "Greenvalley Public School", tags: [school, education], keywords: [school, public school]}
+  - {dev: क्विकशिप लॉजिस्टिक्स, roman: "Quickship Logistics", tags: [courier, transport], keywords: [logistics, courier, shipment]}
+  - {dev: स्टारलाइट मॉल, roman: "Starlight Mall", tags: [shop], keywords: [mall, shopping]}
+  - {dev: सिटीकेयर डायग्नोस्टिक्स, roman: "Citycare Diagnostics", tags: [health], keywords: [lab, diagnostics, test]}
+  - {dev: ब्राइटफ़्यूचर कोचिंग, roman: "Brightfuture Coaching", tags: [education], keywords: [coaching, classes]}
+  - {dev: सेफ़हैंड्स इंश्योरेंस, roman: "Safehands Insurance", tags: [insurance], keywords: [insurance, policy]}
+  - {dev: मेट्रो फ़ाइबरनेट, roman: "Metro Fibernet", tags: [telecom], keywords: [broadband, fibre, wifi]}
+  - {dev: फ़्रेशकार्ट, roman: "Freshcart", tags: [ecommerce, grocery], keywords: [grocery app, delivery]}
+  - {dev: ईज़ीपे वॉलेट, roman: "Easypay Wallet", tags: [finance], keywords: [wallet, upi app]}
+  - {dev: हैप्पीहोम्स रियल्टी, roman: "Happyhomes Realty", tags: [home], keywords: [real estate, broker, builder]}
+  - {dev: अर्बन फ़िट जिम, roman: "Urban Fit Gym", tags: [sports], keywords: [gym, fitness]}
+  - {dev: ग्लैमर यूनिसेक्स सैलून, roman: "Glamour Unisex Salon", tags: [shop], keywords: [salon, parlour]}
+  - {dev: टेकज़ोन सर्विस सेंटर, roman: "Techzone Service Centre", tags: [electronics], keywords: [service centre, repair]}
+  - {dev: रॉयल बैंक्वेट हॉल, roman: "Royal Banquet Hall", tags: [community, festival], keywords: [banquet hall, venue]}
+  - {dev: ड्रीमलैंड वॉटर पार्क, roman: "Dreamland Water Park", tags: [community], keywords: [water park, amusement]}
+  - {dev: ग्लोबल एडवाइज़र्स, roman: "Global Advisers", tags: [finance], keywords: [tax consultant, ca firm]}
+  - {dev: प्राइम मोटर्स, roman: "Prime Motors", tags: [auto], keywords: [car dealer, showroom]}
+  - {dev: स्पीडी कैब्स, roman: "Speedy Cabs", tags: [transport], keywords: [cab, taxi app]}
+  - {dev: ब्लूस्टार ट्रैवल्स, roman: "Bluestar Travels", tags: [transport], keywords: [travel agency, tour]}
+  - {dev: कंफ़र्ट स्टे होटल, roman: "Comfort Stay Hotel", tags: [transport], keywords: [hotel, stay]}
+  - {dev: होमशेफ़ टिफ़िन सर्विस, roman: "Homechef Tiffin Service", tags: [food], keywords: [tiffin service]}
+  - {dev: पिज़्ज़ा कॉर्नर, roman: "Pizza Corner", tags: [food], keywords: [restaurant, pizza]}
+  - {dev: सुपरमार्ट, roman: "Supermart", tags: [grocery, shop], keywords: [supermarket]}
+  - {dev: किड्ज़ प्ले स्कूल, roman: "Kidz Play School", tags: [school, education], keywords: [play school, nursery]}
+  - {dev: लाइफ़लाइन एम्बुलेंस सर्विस, roman: "Lifeline Ambulance Service", tags: [health, transport], keywords: [ambulance]}
+  - {dev: क्लियरवॉटर आरओ सर्विस, roman: "Clearwater RO Service", tags: [home], keywords: [water purifier service]}
+  - {dev: पावरप्लस इन्वर्टर्स, roman: "Powerplus Inverters", tags: [electronics, home], keywords: [inverter, battery]}
+  - {dev: स्मार्ट सॉल्यूशंस प्राइवेट लिमिटेड, roman: "Smart Solutions Private Limited", tags: [office], keywords: [private limited firm, vendor firm]}
+  - {dev: नेक्स्टजेन सॉफ़्टवेयर, roman: "Nextgen Software", tags: [office], keywords: [software firm, it services]}
+
+item_product:
+  - {dev: मोबाइल फ़ोन, roman: mobile phone, tags: [electronics], keywords: [phone, mobile, handset]}
+  - {dev: चार्जर, roman: charger, tags: [electronics], keywords: [charger]}
+  - {dev: इयरफ़ोन, roman: earphones, tags: [electronics], keywords: [earphone, headphone]}
+  - {dev: लैपटॉप, roman: laptop, tags: [electronics, office, education], keywords: [laptop, computer]}
+  - {dev: टीवी, roman: television, tags: [electronics, home], keywords: [tv, television]}
+  - {dev: फ्रिज, roman: refrigerator, tags: [electronics, home], keywords: [fridge, refrigerator]}
+  - {dev: वाशिंग मशीन, roman: washing machine, tags: [electronics, home], keywords: [washing machine]}
+  - {dev: पंखा, roman: fan, tags: [electronics, home], keywords: [fan]}
+  - {dev: गैस सिलेंडर, roman: gas cylinder, tags: [home, utility], keywords: [cylinder, gas]}
+  - {dev: प्रेशर कुकर, roman: pressure cooker, tags: [home, food], keywords: [cooker]}
+  - {dev: साड़ी, roman: saree, tags: [clothes, shop], keywords: [saree, sari]}
+  - {dev: कुर्ता, roman: kurta, tags: [clothes, shop], keywords: [kurta, clothes, dress]}
+  - {dev: जूते, roman: shoes, tags: [clothes, shop], keywords: [shoes, footwear]}
+  - {dev: स्कूल बैग, roman: school bag, tags: [education], keywords: [bag, school bag]}
+  - {dev: किताबें, roman: books, tags: [education], keywords: [book, textbook]}
+  - {dev: साइकिल, roman: bicycle, tags: [auto, transport], keywords: [cycle, bicycle]}
+  - {dev: मोटरसाइकिल, roman: motorcycle, tags: [auto], keywords: [bike, motorcycle, scooter]}
+  - {dev: हेलमेट, roman: helmet, tags: [auto], keywords: [helmet]}
+  - {dev: गाड़ी की बैटरी, roman: vehicle battery, tags: [auto], keywords: [battery]}
+  - {dev: टायर, roman: tyre, tags: [auto], keywords: [tyre, tire]}
+  - {dev: दवाइयाँ, roman: medicines, tags: [health], keywords: [medicine, tablet, drug]}
+  - {dev: चावल का बोरा, roman: sack of rice, tags: [grocery, food, agri], keywords: [rice, sack]}
+  - {dev: गेहूँ का आटा, roman: wheat flour, tags: [grocery, food], keywords: [flour, atta, wheat]}
+  - {dev: दाल, roman: lentils, tags: [grocery, food], keywords: [dal, lentil, pulses]}
+  - {dev: खाद, roman: fertiliser, tags: [agri], keywords: [fertiliser, fertilizer, manure]}
+  - {dev: बीज, roman: seeds, tags: [agri], keywords: [seed]}
+  - {dev: पानी की मोटर, roman: water pump, tags: [agri, home], keywords: [pump, motor]}
+  - {dev: ट्रैक्टर का पुर्ज़ा, roman: tractor part, tags: [agri, auto], keywords: [tractor, spare part, part]}
+  - {dev: सिलाई मशीन, roman: sewing machine, tags: [home, shop], keywords: [sewing]}
+  - {dev: गद्दा, roman: mattress, tags: [home, shop], keywords: [mattress, bed]}
+  - {dev: अलमारी, roman: cupboard, tags: [home], keywords: [cupboard, almirah, furniture]}
+  - {dev: सोने की चेन, roman: gold chain, tags: [shop, family], keywords: [gold, jewellery, chain]}
+  - {dev: मिठाई का डिब्बा, roman: box of sweets, tags: [food, festival, shop], keywords: [sweets, mithai]}
+  - {dev: केक, roman: cake, tags: [food, family], keywords: [cake]}
+  - {dev: पूजा का सामान, roman: puja items, tags: [festival], keywords: [puja, pooja, prasad]}
+  - {dev: सोफ़ा, roman: sofa, tags: [home, shop], keywords: [sofa, couch]}
+  # added 31 Oct 2026: new values, none shared with the manual-transcripts lexicons (docs/taxonomy_gap_vs_manual_transcripts.md); DRAFT, not reviewed by a native speaker
+  - {dev: मिक्सर ग्राइंडर, roman: mixer grinder, tags: [home, electronics], keywords: [mixer, grinder]}
+  - {dev: गैस चूल्हा, roman: gas stove, tags: [home], keywords: [stove, burner]}
+  - {dev: रोटी मेकर, roman: roti maker, tags: [home], keywords: [roti, kitchen]}
+  - {dev: इन्वर्टर बैटरी, roman: inverter battery, tags: [home, electronics], keywords: [inverter, battery]}
+  - {dev: गीज़र, roman: geyser, tags: [home], keywords: [water heater]}
+  - {dev: कूलर, roman: cooler, tags: [home, electronics], keywords: [cooler]}
+  - {dev: आरओ फ़िल्टर, roman: RO water filter, tags: [home], keywords: [purifier, filter]}
+  - {dev: एलईडी बल्ब, roman: LED bulb, tags: [electronics, home], keywords: [bulb, light]}
+  - {dev: पावर बैंक, roman: power bank, tags: [electronics], keywords: [charger, power bank]}
+  - {dev: ब्लूटूथ स्पीकर, roman: Bluetooth speaker, tags: [electronics], keywords: [speaker, audio]}
+  - {dev: स्मार्ट टीवी, roman: smart TV, tags: [electronics], keywords: [tv, television]}
+  - {dev: टैबलेट, roman: tablet, tags: [electronics], keywords: [tablet]}
+  - {dev: वाई-फ़ाई डोंगल, roman: Wi-Fi dongle, tags: [electronics], keywords: [dongle, internet]}
+  - {dev: मेमोरी कार्ड, roman: memory card, tags: [electronics], keywords: [memory, sd card]}
+  - {dev: आटा, roman: flour, tags: [food, grocery], keywords: [atta, wheat flour]}
+  - {dev: सरसों का तेल, roman: mustard oil, tags: [food, grocery], keywords: [oil, cooking]}
+  - {dev: चना दाल, roman: chana dal, tags: [food, grocery], keywords: [dal, pulses]}
+  - {dev: बासमती चावल, roman: basmati rice, tags: [food, grocery], keywords: [rice]}
+  - {dev: गुड़, roman: jaggery, tags: [food, grocery], keywords: [jaggery, gur]}
+  - {dev: चाय पत्ती, roman: tea leaves, tags: [food, grocery], keywords: [tea]}
+  - {dev: मसाला पैकेट, roman: masala packet, tags: [food, grocery], keywords: [spice, masala]}
+  - {dev: दूध का पैकेट, roman: milk packet, tags: [food, grocery], keywords: [milk]}
+  - {dev: इंजन ऑयल, roman: engine oil, tags: [auto], keywords: [oil, lubricant]}
+  - {dev: ब्रेक पैड, roman: brake pads, tags: [auto], keywords: [brake]}
+  - {dev: कार की बैटरी, roman: car battery, tags: [auto], keywords: [battery]}
+  - {dev: ट्यूबलेस टायर, roman: tubeless tyre, tags: [auto], keywords: [tyre, tube]}
+  - {dev: क्लच प्लेट, roman: clutch plate, tags: [auto], keywords: [clutch]}
+  - {dev: धान का बीज, roman: paddy seed, tags: [agri], keywords: [seed, paddy]}
+  - {dev: ड्रिप सिंचाई पाइप, roman: drip irrigation pipe, tags: [agri], keywords: [drip, pipe]}
+  - {dev: कीटनाशक स्प्रे, roman: pesticide spray, tags: [agri], keywords: [pesticide, spray]}
+  - {dev: सोलर पंप, roman: solar pump, tags: [agri], keywords: [solar, pump]}
+  - {dev: स्कूल की किताबें, roman: school books, tags: [education], keywords: [books, syllabus]}
+  - {dev: ज्यामिति बॉक्स, roman: geometry box, tags: [education], keywords: [geometry, stationery]}
+  - {dev: स्कूल यूनिफ़ॉर्म, roman: school uniform, tags: [education, clothes], keywords: [uniform]}
+  - {dev: बच्चों की जैकेट, roman: kids jacket, tags: [clothes], keywords: [jacket, winter]}
+  - {dev: सूती साड़ी, roman: cotton saree, tags: [clothes], keywords: [saree]}
+  - {dev: कुर्ता पायजामा, roman: kurta pyjama, tags: [clothes], keywords: [kurta]}
+  - {dev: ऊनी शॉल, roman: woollen shawl, tags: [clothes], keywords: [shawl, woollen]}
+  - {dev: पूजा की थाली, roman: puja thali, tags: [festival, family], keywords: [puja, thali]}
+  - {dev: दीये, roman: diyas, tags: [festival], keywords: [diya, lamp]}
+  - {dev: रंगोली रंग, roman: rangoli colours, tags: [festival], keywords: [rangoli]}
+  - {dev: राखी, roman: rakhi, tags: [festival, family], keywords: [rakhi]}
+  - {dev: दवाई की पर्ची, roman: prescription, tags: [health], keywords: [prescription]}
+  - {dev: बीपी मशीन, roman: BP monitor, tags: [health, home], keywords: [bp, monitor]}
+  - {dev: थर्मामीटर, roman: thermometer, tags: [health], keywords: [thermometer]}
+  - {dev: ऑफ़िस कुर्सी, roman: office chair, tags: [office], keywords: [chair]}
+  - {dev: प्रिंटर कार्ट्रिज, roman: printer cartridge, tags: [office, electronics], keywords: [printer, ink]}
+  - {dev: बिजली का मीटर, roman: electricity meter, tags: [utility, home], keywords: [meter]}
+  - {dev: रेल का टिकट, roman: train ticket, tags: [transport], keywords: [train, ticket]}
+  - {dev: बस पास, roman: bus pass, tags: [transport], keywords: [bus, pass]}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: टिफ़िन बॉक्स, roman: tiffin box, tags: [home, food], keywords: [tiffin]}
+  - {dev: स्टील की अलमारी, roman: steel almirah, tags: [home], keywords: [almirah]}
+  - {dev: इंडक्शन चूल्हा, roman: induction cooktop, tags: [home, electronics], keywords: [induction]}
+  - {dev: तवा, roman: tawa, tags: [home], keywords: [tawa, griddle]}
+  - {dev: कड़ाही, roman: kadhai, tags: [home], keywords: [kadhai]}
+  - {dev: मटका, roman: clay water pot, tags: [home], keywords: [matka]}
+  - {dev: चारपाई, roman: charpai, tags: [home], keywords: [charpai, cot]}
+  - {dev: मच्छरदानी, roman: mosquito net, tags: [home], keywords: [mosquito net]}
+  - {dev: अगरबत्ती, roman: incense sticks, tags: [festival], keywords: [agarbatti]}
+  - {dev: देसी घी, roman: desi ghee, tags: [food, grocery], keywords: [ghee]}
+  - {dev: पनीर, roman: paneer, tags: [food, grocery], keywords: [paneer]}
+  - {dev: पापड़, roman: papad, tags: [food, grocery], keywords: [papad]}
+  - {dev: अचार, roman: pickle jar, tags: [food, grocery], keywords: [achaar, pickle]}
+  - {dev: दुपट्टा, roman: dupatta, tags: [clothes], keywords: [dupatta]}
+  - {dev: मंगलसूत्र, roman: mangalsutra, tags: [family, shop], keywords: [mangalsutra]}
+  - {dev: पायल, roman: anklets, tags: [family, shop], keywords: [payal, anklet]}
+  - {dev: चूड़ियाँ, roman: bangles, tags: [family, shop], keywords: [bangles]}
+  - {dev: ई-रिक्शा, roman: e-rickshaw, tags: [transport, auto], keywords: [e-rickshaw, toto]}
+  - {dev: चारा काटने की मशीन, roman: chaff cutter, tags: [agri], keywords: [chaff cutter]}
+  - {dev: दूध की कैन, roman: milk can, tags: [agri], keywords: [milk can]}
+  - {dev: कीपैड फ़ोन, roman: keypad phone, tags: [telecom, electronics], keywords: [keypad phone, feature phone]}
+  - {dev: सेट टॉप बॉक्स, roman: set-top box, tags: [electronics, media], keywords: [set top box, stb]}
+  - {dev: डीटीएच डिश, roman: DTH dish, tags: [electronics, media], keywords: [dth dish]}
+  - {dev: गैस रेगुलेटर, roman: gas regulator, tags: [home, utility], keywords: [regulator]}
+  - {dev: सोलर लालटेन, roman: solar lantern, tags: [home, electronics], keywords: [solar lantern]}
+  - {dev: ट्रैक्टर ट्रॉली, roman: tractor trolley, tags: [agri, transport], keywords: [trolley]}
+  - {dev: स्प्रे पंप, roman: knapsack sprayer, tags: [agri], keywords: [sprayer]}
+  - {dev: बीज की थैली, roman: seed packet, tags: [agri], keywords: [seed packet]}
+  - {dev: स्कूटी, roman: scooty, tags: [auto], keywords: [scooty]}
+  - {dev: हेल्थ ड्रिंक का डिब्बा, roman: health drink box, tags: [food, grocery], keywords: [health drink]}
+  - {dev: सत्तू, roman: sattu, tags: [food, grocery], keywords: [sattu]}
+  - {dev: मखाना, roman: makhana, tags: [food, grocery], keywords: [makhana]}
+  - {dev: नारियल तेल, roman: coconut oil, tags: [food, grocery], keywords: [coconut oil]}
+  - {dev: रेडियो, roman: radio set, tags: [electronics, media], keywords: [radio]}
+  # added 1 Nov 2026: English-named entities as spoken in Hinglish (fictional firms, common products, office and health documents, diseases, English events); none shared with the manual-recording lexicons; DRAFT
+  - {dev: स्मार्टवॉच, roman: "smartwatch", tags: [electronics], keywords: [smartwatch]}
+  - {dev: एयर कंडीशनर, roman: "air conditioner", tags: [home, electronics], keywords: [ac, air conditioner]}
+  - {dev: माइक्रोवेव, roman: "microwave oven", tags: [home, electronics], keywords: [microwave]}
+  - {dev: हेडफ़ोन, roman: "headphones", tags: [electronics], keywords: [headphones]}
+  - {dev: चार्जिंग केबल, roman: "charging cable", tags: [electronics], keywords: [cable, charger]}
+  - {dev: एक्सटेंशन बोर्ड, roman: "extension board", tags: [electronics, home], keywords: [extension board]}
+  - {dev: हार्ड डिस्क, roman: "hard disk", tags: [electronics, office], keywords: [hard disk]}
+  - {dev: पेन ड्राइव, roman: "pen drive", tags: [electronics, office], keywords: [pen drive]}
+  - {dev: प्रिंटर, roman: "printer", tags: [office, electronics], keywords: [printer]}
+  - {dev: सीसीटीवी कैमरा, roman: "CCTV camera", tags: [electronics, home], keywords: [cctv]}
+  - {dev: वाई-फ़ाई राउटर, roman: "Wi-Fi router", tags: [telecom, electronics], keywords: [router, wifi]}
+  - {dev: ट्रेडमिल, roman: "treadmill", tags: [sports], keywords: [treadmill]}
+  - {dev: क्रिकेट बैट, roman: "cricket bat", tags: [sports], keywords: [bat]}
+  - {dev: योगा मैट, roman: "yoga mat", tags: [sports], keywords: [yoga mat]}
+  - {dev: सनस्क्रीन, roman: "sunscreen", tags: [health, shop], keywords: [sunscreen]}
+  - {dev: फ़ेस वॉश, roman: "face wash", tags: [shop], keywords: [face wash]}
+  - {dev: हेयर ड्रायर, roman: "hair dryer", tags: [shop, electronics], keywords: [hair dryer]}
+  - {dev: ब्लड शुगर मशीन, roman: "glucometer", tags: [health], keywords: [glucometer, sugar machine]}
+  - {dev: इनहेलर, roman: "inhaler", tags: [health], keywords: [inhaler]}
+  - {dev: सैनिटरी पैड, roman: "sanitary pads", tags: [health, shop], keywords: [sanitary pads]}
+  - {dev: बेबी डायपर, roman: "baby diapers", tags: [family, shop], keywords: [diapers]}
+  - {dev: डिनर सेट, roman: "dinner set", tags: [home], keywords: [dinner set]}
+  - {dev: सोफ़ा कम बेड, roman: "sofa cum bed", tags: [home], keywords: [sofa bed]}
+  - {dev: पैरासिटामोल, roman: "paracetamol", tags: [health], keywords: [paracetamol, fever tablet]}
+  - {dev: एंटीबायोटिक, roman: "antibiotic", tags: [health], keywords: [antibiotic]}
+  - {dev: ओआरएस का पैकेट, roman: "ORS packet", tags: [health], keywords: [ors]}
+  - {dev: आयरन की गोली, roman: "iron tablet", tags: [health], keywords: [iron tablet]}
+  - {dev: इंसुलिन पेन, roman: "insulin pen", tags: [health], keywords: [insulin pen]}
+
+event:
+  - {dev: दिवाली, roman: Diwali, tags: [festival, family], keywords: [diwali, festival of lights]}
+  - {dev: होली, roman: Holi, tags: [festival, family], keywords: [holi]}
+  - {dev: ईद, roman: Eid, tags: [festival, family], keywords: [eid]}
+  - {dev: रक्षाबंधन, roman: Raksha Bandhan, tags: [festival, family], keywords: [rakhi, raksha]}
+  - {dev: नवरात्रि, roman: Navratri, tags: [festival, community], keywords: [navratri, garba]}
+  - {dev: दशहरा, roman: Dussehra, tags: [festival, community], keywords: [dussehra, dasara]}
+  - {dev: छठ पूजा, roman: Chhath Puja, tags: [festival, community], keywords: [chhath]}
+  - {dev: गणेश चतुर्थी, roman: Ganesh Chaturthi, tags: [festival, community], keywords: [ganesh, chaturthi]}
+  - {dev: करवा चौथ, roman: Karva Chauth, tags: [festival, family], keywords: [karva]}
+  - {dev: बैसाखी, roman: Baisakhi, tags: [festival, agri], keywords: [baisakhi]}
+  - {dev: शादी, roman: wedding, tags: [family, community], keywords: [wedding, marriage, shaadi, baraat]}
+  - {dev: जन्मदिन की पार्टी, roman: birthday party, tags: [family, food], keywords: [birthday]}
+  - {dev: सालगिरह, roman: anniversary, tags: [family], keywords: [anniversary]}
+  - {dev: गृह प्रवेश, roman: housewarming, tags: [family, home], keywords: [housewarming, griha pravesh]}
+  - {dev: सत्यनारायण पूजा, roman: Satyanarayan puja, tags: [festival, family], keywords: [puja, pooja, ritual, havan]}
+  - {dev: भंडारा, roman: community feast, tags: [community, festival, food], keywords: [bhandara, feast, langar]}
+  - {dev: कीर्तन, roman: kirtan, tags: [community, festival], keywords: [kirtan, bhajan, satsang]}
+  - {dev: मेला, roman: fair, tags: [community, festival], keywords: [fair, mela, festival]}
+  - {dev: क्रिकेट टूर्नामेंट, roman: cricket tournament, tags: [sports, community], keywords: [cricket, tournament, championship, match]}
+  - {dev: कुश्ती दंगल, roman: wrestling dangal, tags: [sports, community], keywords: [dangal, wrestling]}
+  - {dev: कबड्डी मुकाबला, roman: kabaddi match, tags: [sports], keywords: [kabaddi]}
+  - {dev: बोर्ड परीक्षा, roman: board exam, tags: [education, school], keywords: [exam, board, test]}
+  - {dev: अभिभावक बैठक, roman: parent meeting, tags: [education, school], keywords: [parent, pta]}
+  - {dev: वार्षिक उत्सव, roman: annual day, tags: [education, school, community], keywords: [annual day, function]}
+  - {dev: ग्राम सभा की बैठक, roman: gram sabha meeting, tags: [community, agri], keywords: [gram sabha, village meeting, gathering]}
+  - {dev: बाढ़, roman: flood, tags: [insurance, home], keywords: [flood, rain]}
+  - {dev: आग लगने की घटना, roman: fire incident, tags: [insurance, home], keywords: [fire]}
+  # added 31 Oct 2026: new values, none shared with the manual-transcripts lexicons (docs/taxonomy_gap_vs_manual_transcripts.md); DRAFT, not reviewed by a native speaker
+  - {dev: सगाई, roman: engagement ceremony, tags: [family, community], keywords: [engagement, ceremony]}
+  - {dev: मुंडन, roman: mundan ceremony, tags: [family, festival], keywords: [mundan, tonsure]}
+  - {dev: नामकरण, roman: naming ceremony, tags: [family], keywords: [naming]}
+  - {dev: सत्यनारायण कथा, roman: Satyanarayan katha, tags: [festival, family], keywords: [katha, puja]}
+  - {dev: विदाई समारोह, roman: farewell function, tags: [community, school], keywords: [farewell]}
+  - {dev: खेल दिवस, roman: sports day, tags: [school, sports], keywords: [sports day]}
+  - {dev: कृषि मेला, roman: agriculture fair, tags: [agri, community], keywords: [krishi mela]}
+  - {dev: पशु मेला, roman: cattle fair, tags: [agri, community], keywords: [cattle fair]}
+  - {dev: रक्तदान शिविर, roman: blood donation camp, tags: [community, health], keywords: [blood donation]}
+  - {dev: स्वास्थ्य शिविर, roman: health camp, tags: [community, health], keywords: [health camp]}
+  - {dev: नेत्र जाँच शिविर, roman: eye check-up camp, tags: [community, health], keywords: [eye camp]}
+  - {dev: रामलीला, roman: Ramlila, tags: [festival, community], keywords: [ramlila]}
+  - {dev: होली मिलन, roman: Holi Milan, tags: [festival, community], keywords: [holi]}
+  - {dev: ईद मिलन, roman: Eid Milan, tags: [festival, community], keywords: [eid]}
+  - {dev: क्रिसमस उत्सव, roman: Christmas celebration, tags: [festival, community], keywords: [christmas]}
+  - {dev: गुरुपर्व, roman: Gurpurab, tags: [festival, community], keywords: [gurpurab]}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: पोंगल, roman: Pongal, tags: [festival, family], keywords: [pongal]}
+  - {dev: ओणम, roman: Onam, tags: [festival, family], keywords: [onam]}
+  - {dev: बिहू, roman: Bihu, tags: [festival, community], keywords: [bihu]}
+  - {dev: मकर संक्रांति, roman: Makar Sankranti, tags: [festival], keywords: [sankranti, makar sankranti]}
+  - {dev: लोहड़ी, roman: Lohri, tags: [festival, community], keywords: [lohri]}
+  - {dev: जन्माष्टमी, roman: Janmashtami, tags: [festival], keywords: [janmashtami]}
+  - {dev: महाशिवरात्रि, roman: Mahashivratri, tags: [festival], keywords: [shivratri]}
+  - {dev: राम नवमी, roman: Ram Navami, tags: [festival], keywords: [ram navami]}
+  - {dev: मुहर्रम, roman: Muharram, tags: [festival, community], keywords: [muharram]}
+  - {dev: बकरीद, roman: Bakrid, tags: [festival, family], keywords: [bakrid, eid al adha]}
+  - {dev: गुड फ़्राइडे, roman: Good Friday, tags: [festival, community], keywords: [good friday]}
+  - {dev: बुद्ध पूर्णिमा, roman: Buddha Purnima, tags: [festival], keywords: [buddha purnima]}
+  - {dev: महावीर जयंती, roman: Mahavir Jayanti, tags: [festival], keywords: [mahavir jayanti]}
+  - {dev: उगादि, roman: Ugadi, tags: [festival, family], keywords: [ugadi]}
+  - {dev: गुड़ी पड़वा, roman: Gudi Padwa, tags: [festival, family], keywords: [gudi padwa]}
+  - {dev: विषु, roman: Vishu, tags: [festival, family], keywords: [vishu]}
+  - {dev: दुर्गा पूजा, roman: Durga Puja, tags: [festival, community], keywords: [durga puja]}
+  - {dev: काली पूजा, roman: Kali Puja, tags: [festival, community], keywords: [kali puja]}
+  - {dev: तीज, roman: Teej, tags: [festival, family], keywords: [teej]}
+  - {dev: नवरोज़, roman: Navroz, tags: [festival, family], keywords: [navroz]}
+  - {dev: स्वतंत्रता दिवस, roman: Independence Day, tags: [community, school], keywords: [independence day]}
+  - {dev: गणतंत्र दिवस, roman: Republic Day, tags: [community, school], keywords: [republic day]}
+  - {dev: गोद भराई, roman: baby shower, tags: [family], keywords: [godh bharai, baby shower]}
+  - {dev: अन्नप्राशन, roman: first-rice ceremony, tags: [family], keywords: [annaprashan]}
+  - {dev: तिलक समारोह, roman: tilak ceremony, tags: [family], keywords: [tilak]}
+  - {dev: रोका, roman: roka ceremony, tags: [family], keywords: [roka]}
+  - {dev: संगीत, roman: sangeet night, tags: [family], keywords: [sangeet]}
+  - {dev: हल्दी, roman: haldi ceremony, tags: [family], keywords: [haldi]}
+  - {dev: तेरहवीं, roman: terahvi rites, tags: [family], keywords: [terahvi]}
+  - {dev: बरसी, roman: death anniversary rites, tags: [family], keywords: [barsi]}
+  - {dev: जनेऊ संस्कार, roman: thread ceremony, tags: [family], keywords: [janeu, upanayana]}
+  - {dev: मतदान का दिन, roman: polling day, tags: [community, govt], keywords: [polling day, election day]}
+  - {dev: पल्स पोलियो अभियान, roman: pulse polio drive, tags: [health, community], keywords: [pulse polio]}
+  - {dev: रोज़गार मेला, roman: job fair, tags: [govt, community], keywords: [rozgar mela, job fair]}
+  - {dev: लोक अदालत, roman: Lok Adalat, tags: [legal, govt], keywords: [lok adalat]}
+  - {dev: स्वच्छता अभियान, roman: cleanliness drive, tags: [community, govt], keywords: [swachhta, cleanliness drive]}
+  # added 1 Nov 2026: English-named entities as spoken in Hinglish (fictional firms, common products, office and health documents, diseases, English events); none shared with the manual-recording lexicons; DRAFT
+  - {dev: फ़्रेशर्स पार्टी, roman: "freshers' party", tags: [college, community], keywords: [freshers party]}
+  - {dev: ऑफ़िस पार्टी, roman: "office party", tags: [office], keywords: [office party]}
+  - {dev: एनुअल मीट, roman: "annual meet", tags: [office, community], keywords: [annual meet]}
+  - {dev: वेबिनार, roman: "webinar", tags: [office, education], keywords: [webinar]}
+  - {dev: जॉब इंटरव्यू, roman: "job interview", tags: [office], keywords: [interview]}
+  - {dev: कैंपस प्लेसमेंट, roman: "campus placement", tags: [college, office], keywords: [placement]}
+  - {dev: म्यूज़िक कॉन्सर्ट, roman: "music concert", tags: [community, media], keywords: [concert]}
+  - {dev: स्टैंडअप कॉमेडी शो, roman: "stand-up comedy show", tags: [media, community], keywords: [comedy show]}
+  - {dev: फ़ैशन शो, roman: "fashion show", tags: [community], keywords: [fashion show]}
+  - {dev: सेल, roman: "sale", tags: [shop, ecommerce], keywords: [sale, festive sale]}
+  - {dev: मैराथन, roman: "marathon", tags: [sports, community], keywords: [marathon]}
+  - {dev: ट्रेकिंग ट्रिप, roman: "trekking trip", tags: [sports], keywords: [trek]}
+  - {dev: पिकनिक, roman: "picnic", tags: [family, community], keywords: [picnic]}
+  - {dev: किटी पार्टी, roman: "kitty party", tags: [community, family], keywords: [kitty party]}
+  - {dev: बेबी शावर, roman: "baby shower party", tags: [family], keywords: [baby shower]}
+  - {dev: रिसेप्शन, roman: "wedding reception", tags: [family], keywords: [reception]}
+  - {dev: प्रेस कॉन्फ़्रेंस, roman: "press conference", tags: [media, news], keywords: [press conference]}
+  - {dev: डेंगू, roman: "dengue", tags: [health], keywords: [dengue]}
+  - {dev: टाइफ़ाइड, roman: "typhoid", tags: [health], keywords: [typhoid]}
+  - {dev: मलेरिया, roman: "malaria", tags: [health], keywords: [malaria]}
+  - {dev: शुगर की बीमारी, roman: "diabetes", tags: [health], keywords: [diabetes, sugar]}
+  - {dev: हाई बीपी, roman: "high blood pressure", tags: [health], keywords: [bp, hypertension]}
+  - {dev: पीलिया, roman: "jaundice", tags: [health], keywords: [jaundice]}
+  - {dev: वायरल बुखार, roman: "viral fever", tags: [health], keywords: [viral fever]}
+
+document_or_scheme:
+  - {dev: आधार कार्ड, roman: Aadhaar card, tags: [govt], keywords: [aadhaar, aadhar]}
+  - {dev: राशन कार्ड, roman: ration card, tags: [govt], keywords: [ration]}
+  - {dev: पैन कार्ड, roman: PAN card, tags: [govt, finance], keywords: [pan]}
+  - {dev: वोटर आईडी कार्ड, roman: voter ID card, tags: [govt], keywords: [voter]}
+  - {dev: ड्राइविंग लाइसेंस, roman: driving licence, tags: [govt, auto], keywords: [licence, license, driving]}
+  - {dev: जन्म प्रमाण पत्र, roman: birth certificate, tags: [govt, school], keywords: [birth certificate]}
+  - {dev: आय प्रमाण पत्र, roman: income certificate, tags: [govt, school], keywords: [income certificate]}
+  - {dev: जाति प्रमाण पत्र, roman: caste certificate, tags: [govt, school], keywords: [caste certificate]}
+  - {dev: निवास प्रमाण पत्र, roman: domicile certificate, tags: [govt], keywords: [domicile, residence certificate]}
+  - {dev: बैंक पासबुक, roman: bank passbook, tags: [bank, finance], keywords: [passbook]}
+  - {dev: बीमा पॉलिसी, roman: insurance policy, tags: [insurance], keywords: [policy, insurance]}
+  - {dev: रजिस्ट्री के कागज़, roman: registry papers, tags: [legal, home], keywords: [registry, sale deed, deed, property papers]}
+  - {dev: बिजली का बिल, roman: electricity bill, tags: [utility, home], keywords: [electricity bill, power bill]}
+  - {dev: मार्कशीट, roman: marksheet, tags: [school, college, education], keywords: [marksheet, mark sheet, result]}
+  - {dev: प्रवेश पत्र, roman: admit card, tags: [school, college, education], keywords: [admit card, hall ticket]}
+  - {dev: किसान क्रेडिट कार्ड, roman: Kisan Credit Card, tags: [agri, bank], keywords: [kisan credit, kcc]}
+  - {dev: आयुष्मान कार्ड, roman: Ayushman card, tags: [health, govt], keywords: [ayushman]}
+  - {dev: पेंशन कार्ड, roman: pension card, tags: [govt], keywords: [pension]}
+  - {dev: प्रधानमंत्री किसान सम्मान निधि, roman: PM-Kisan Samman Nidhi, tags: [agri, govt], keywords: [pm-kisan, pm kisan, kisan samman]}
+  - {dev: आयुष्मान भारत योजना, roman: Ayushman Bharat scheme, tags: [health, govt], keywords: [ayushman bharat, health scheme]}
+  - {dev: वसीयतनामा, roman: will, tags: [legal], keywords: [will, testament]}
+  - {dev: किराये का करार, roman: rent agreement, tags: [legal, home], keywords: [rent agreement, lease, tenancy]}
+  - {dev: हलफ़नामा, roman: affidavit, tags: [legal, govt], keywords: [affidavit]}
+  - {dev: नोटिस, roman: notice, tags: [legal, govt, utility], keywords: [notice]}
+  # added 31 Oct 2026: new values, none shared with the manual-transcripts lexicons (docs/taxonomy_gap_vs_manual_transcripts.md); DRAFT, not reviewed by a native speaker
+  - {dev: मृत्यु प्रमाणपत्र, roman: death certificate, tags: [govt], keywords: [death certificate]}
+  - {dev: विवाह प्रमाणपत्र, roman: marriage certificate, tags: [govt], keywords: [marriage certificate]}
+  - {dev: श्रमिक कार्ड, roman: labour card, tags: [govt], keywords: [labour card, shramik]}
+  - {dev: उज्ज्वला योजना, roman: Ujjwala scheme, tags: [govt], keywords: [ujjwala, lpg]}
+  - {dev: शौचालय अनुदान योजना, roman: toilet subsidy scheme, tags: [govt], keywords: [toilet, subsidy]}
+  - {dev: आवास योजना, roman: housing scheme, tags: [govt, home], keywords: [awas, housing]}
+  - {dev: मुद्रा लोन, roman: Mudra loan, tags: [govt, finance], keywords: [mudra, loan]}
+  - {dev: फसल बीमा पर्ची, roman: crop insurance slip, tags: [agri, insurance], keywords: [crop, insurance slip]}
+  - {dev: खतौनी नक़ल, roman: khatauni copy, tags: [govt, legal], keywords: [land record, khatauni]}
+  - {dev: बिजली बिल रसीद, roman: electricity bill receipt, tags: [utility], keywords: [bill, receipt]}
+  - {dev: संपत्ति कर रसीद, roman: property tax receipt, tags: [govt, home], keywords: [property tax]}
+  - {dev: प्रवेश शुल्क रसीद, roman: admission fee receipt, tags: [school, education], keywords: [fee receipt]}
+  - {dev: स्कूल छोड़ने का प्रमाणपत्र, roman: school leaving certificate, tags: [school, education], keywords: [slc, tc]}
+  - {dev: छात्रवृत्ति फ़ॉर्म, roman: scholarship form, tags: [education, govt], keywords: [scholarship]}
+  - {dev: रोज़गार पंजीकरण कार्ड, roman: employment registration card, tags: [govt], keywords: [employment, registration]}
+  - {dev: पुलिस सत्यापन पत्र, roman: police verification letter, tags: [legal, govt], keywords: [police verification]}
+  - {dev: वाहन पंजीकरण प्रमाणपत्र, roman: vehicle registration certificate, tags: [auto, govt], keywords: [rc, registration]}
+  - {dev: बीमा पॉलिसी दस्तावेज़, roman: insurance policy document, tags: [insurance], keywords: [policy]}
+  - {dev: चिकित्सा रिपोर्ट, roman: medical report, tags: [health], keywords: [report, test]}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: ई-श्रम कार्ड, roman: e-Shram card, tags: [govt], keywords: [e-shram, labour card]}
+  - {dev: मनरेगा जॉब कार्ड, roman: MGNREGA job card, tags: [govt, agri], keywords: [job card, mgnrega, narega]}
+  - {dev: आभा कार्ड, roman: ABHA health card, tags: [govt, health], keywords: [abha, health id]}
+  - {dev: जन धन खाता, roman: Jan Dhan account, tags: [bank, govt], keywords: [jan dhan, zero balance account]}
+  - {dev: सुकन्या समृद्धि खाता, roman: Sukanya Samriddhi account, tags: [bank, govt], keywords: [sukanya, girl child savings]}
+  - {dev: अटल पेंशन योजना, roman: Atal Pension Yojana, tags: [govt, finance], keywords: [atal pension, pension scheme]}
+  - {dev: जीवन ज्योति बीमा, roman: life cover scheme of the bank, tags: [insurance, govt], keywords: [jeevan jyoti, life cover]}
+  - {dev: सुरक्षा बीमा योजना, roman: accident cover scheme, tags: [insurance, govt], keywords: [suraksha bima, accident cover]}
+  - {dev: यूडीआईडी कार्ड, roman: UDID disability card, tags: [govt, health], keywords: [udid, disability card]}
+  - {dev: पासपोर्ट, roman: passport, tags: [govt, transport], keywords: [passport]}
+  - {dev: फ़ॉर्म सोलह, roman: Form 16, tags: [office, finance], keywords: [form 16, salary tds certificate]}
+  - {dev: जीएसटी प्रमाणपत्र, roman: GST registration certificate, tags: [govt, shop], keywords: [gst certificate, gstin]}
+  - {dev: एफ़एसएसएआई लाइसेंस, roman: FSSAI licence, tags: [govt, food], keywords: [fssai, food licence]}
+  - {dev: उद्यम पंजीकरण, roman: Udyam registration, tags: [govt, shop], keywords: [udyam, msme registration]}
+  - {dev: अनापत्ति प्रमाणपत्र, roman: no-objection certificate, tags: [govt, legal], keywords: [noc, no objection]}
+  - {dev: भार प्रमाणपत्र, roman: encumbrance certificate, tags: [legal, home], keywords: [encumbrance certificate]}
+  - {dev: सात बारह उतारा, roman: 7/12 land extract, tags: [govt, agri], keywords: [7/12, satbara, land record]}
+  - {dev: पट्टा, roman: land patta, tags: [govt, agri], keywords: [patta, land title]}
+  - {dev: प्रदूषण प्रमाणपत्र, roman: PUC certificate, tags: [auto, govt], keywords: [puc, pollution certificate]}
+  - {dev: फ़िटनेस प्रमाणपत्र, roman: vehicle fitness certificate, tags: [auto, govt], keywords: [fitness certificate]}
+  - {dev: ई-वे बिल, roman: e-way bill, tags: [govt, transport], keywords: [e-way bill, eway bill]}
+  - {dev: गैस कनेक्शन की पासबुक, roman: LPG consumer passbook, tags: [utility, home], keywords: [lpg passbook, gas book]}
+  - {dev: बोनाफ़ाइड प्रमाणपत्र, roman: bonafide certificate, tags: [school, college, education], keywords: [bonafide]}
+  - {dev: चरित्र प्रमाणपत्र, roman: character certificate, tags: [school, college, legal], keywords: [character certificate]}
+  - {dev: ईडब्ल्यूएस प्रमाणपत्र, roman: EWS certificate, tags: [govt, education], keywords: [ews certificate]}
+  - {dev: माइग्रेशन प्रमाणपत्र, roman: migration certificate, tags: [college, education], keywords: [migration certificate]}
+  - {dev: डिग्री प्रमाणपत्र, roman: degree certificate, tags: [college, education], keywords: [degree certificate]}
+  - {dev: आयकर रिटर्न की पावती, roman: income tax return acknowledgement, tags: [finance, govt], keywords: [itr acknowledgement, itr-v]}
+  - {dev: दुकान और प्रतिष्ठान पंजीकरण, roman: shop and establishment registration, tags: [govt, shop], keywords: [shop licence, establishment registration]}
+  - {dev: आवास योजना की किस्त पर्ची, roman: housing scheme instalment slip, tags: [govt, home], keywords: [awas instalment]}
+  - {dev: फ़सल बीमा पॉलिसी, roman: crop insurance policy, tags: [insurance, agri], keywords: [crop insurance policy]}
+  - {dev: किसान पहचान पत्र, roman: farmer ID card, tags: [govt, agri], keywords: [farmer id]}
+  - {dev: वरिष्ठ नागरिक कार्ड, roman: senior citizen card, tags: [govt], keywords: [senior citizen card]}
+  - {dev: दिव्यांग पेंशन, roman: disability pension, tags: [govt], keywords: [disability pension]}
+  - {dev: विधवा पेंशन, roman: widow pension, tags: [govt], keywords: [widow pension]}
+  - {dev: छात्रवृत्ति पोर्टल पंजीकरण, roman: scholarship portal registration, tags: [education, govt], keywords: [scholarship portal]}
+  - {dev: आयुष्मान आभा पर्ची, roman: ABHA registration slip, tags: [health, govt], keywords: [abha slip]}
+  # added 1 Nov 2026: English-named entities as spoken in Hinglish (fictional firms, common products, office and health documents, diseases, English events); none shared with the manual-recording lexicons; DRAFT
+  - {dev: ऑफ़र लेटर, roman: "offer letter", tags: [office], keywords: [offer letter]}
+  - {dev: सैलरी स्लिप, roman: "salary slip", tags: [office, finance], keywords: [salary slip, payslip]}
+  - {dev: बैंक स्टेटमेंट, roman: "bank statement", tags: [bank], keywords: [bank statement]}
+  - {dev: एक्सपीरियंस लेटर, roman: "experience letter", tags: [office], keywords: [experience letter]}
+  - {dev: रिलीविंग लेटर, roman: "relieving letter", tags: [office], keywords: [relieving letter]}
+  - {dev: अपॉइंटमेंट लेटर, roman: "appointment letter", tags: [office], keywords: [appointment letter]}
+  - {dev: इनवॉइस, roman: "invoice", tags: [shop, office], keywords: [invoice, bill]}
+  - {dev: बोर्डिंग पास, roman: "boarding pass", tags: [transport], keywords: [boarding pass]}
+  - {dev: ई-टिकट, roman: "e-ticket", tags: [transport], keywords: [e-ticket]}
+  - {dev: लीज़ एग्रीमेंट, roman: "lease agreement", tags: [home, legal], keywords: [lease]}
+  - {dev: क्रेडिट कार्ड स्टेटमेंट, roman: "credit card statement", tags: [bank, finance], keywords: [card statement]}
+  - {dev: लोन सैंक्शन लेटर, roman: "loan sanction letter", tags: [bank, finance], keywords: [sanction letter]}
+  - {dev: फ़ीस रसीद, roman: "fee receipt", tags: [education], keywords: [fee receipt]}
+  - {dev: डिस्चार्ज समरी, roman: "discharge summary", tags: [hospital, health], keywords: [discharge summary]}
+  - {dev: प्रिस्क्रिप्शन, roman: "prescription", tags: [health], keywords: [prescription]}
+  - {dev: लैब रिपोर्ट, roman: "lab report", tags: [health], keywords: [lab report]}
+  - {dev: वैक्सीनेशन सर्टिफ़िकेट, roman: "vaccination certificate", tags: [health, govt], keywords: [vaccination certificate]}
+  - {dev: कैंसिल्ड चेक, roman: "cancelled cheque", tags: [bank], keywords: [cancelled cheque]}
+  - {dev: कोटेशन, roman: "quotation", tags: [shop, office], keywords: [quotation]}
+  - {dev: डिलीवरी चालान, roman: "delivery challan", tags: [courier, shop], keywords: [delivery challan]}
+  - {dev: जॉब कार्ड, roman: "job card (garage)", tags: [auto], keywords: [job card]}
+  - {dev: सर्विस बुक, roman: "service book", tags: [auto], keywords: [service book]}
+  - {dev: इंश्योरेंस क्लेम फ़ॉर्म, roman: "insurance claim form", tags: [insurance], keywords: [claim form]}
+
+media_entity:   # fictional programmes, channels and papers
+  - {dev: आज की ख़बर, roman: Aaj Ki Khabar, tags: [news, media], keywords: [news, bulletin, headline]}
+  - {dev: जनता न्यूज़, roman: Janta News, tags: [news, media], keywords: [news channel, channel]}
+  - {dev: रोज़ाना समाचार, roman: Rozana Samachar, tags: [news, media], keywords: [newspaper, edition, paper]}
+  - {dev: सुबह की सुर्ख़ियाँ, roman: Subah Ki Surkhiyan, tags: [news, media], keywords: [morning, headline]}
+  - {dev: खेत खलिहान, roman: Khet Khalihan, tags: [agri, media], keywords: [farm, krishi, agri*]}
+  - {dev: भक्ति सागर, roman: Bhakti Sagar, tags: [festival, media], keywords: [devotional, bhajan]}
+  - {dev: हँसी का तड़का, roman: Hansi Ka Tadka, tags: [media], keywords: [comedy, reality show, show]}
+  - {dev: संगीत महफ़िल, roman: Sangeet Mehfil, tags: [media], keywords: [music, singing]}
+  - {dev: घर आँगन, roman: Ghar Aangan, tags: [media, family], keywords: [serial, drama]}
+  - {dev: क्रिकेट कॉर्नर, roman: Cricket Corner, tags: [sports, media], keywords: [cricket, sports, match]}
+  - {dev: देश दर्शन, roman: Desh Darshan, tags: [media], keywords: [documentary, programme]}
+  - {dev: मनोरंजन प्लस, roman: Manoranjan Plus, tags: [media], keywords: [streaming, app, ott]}
+  # added 31 Oct 2026: new values, none shared with the manual-transcripts lexicons (docs/taxonomy_gap_vs_manual_transcripts.md); DRAFT, not reviewed by a native speaker
+  - {dev: खेल संसार, roman: Khel Sansar, tags: [media, sports], keywords: [sports, news]}
+  - {dev: हमारा शहर, roman: Hamara Shehar, tags: [news, media], keywords: [city, local]}
+  - {dev: गाँव की चौपाल, roman: Gaon Ki Chaupal, tags: [media, community], keywords: [village, programme]}
+  - {dev: सेहत सलाह, roman: Sehat Salah, tags: [media, health], keywords: [health, advice]}
+  - {dev: रसोई की बातें, roman: Rasoi Ki Baatein, tags: [media, family], keywords: [cooking, show]}
+  - {dev: बाल मंच, roman: Bal Manch, tags: [media, family], keywords: [kids, programme]}
+  - {dev: भक्ति धारा, roman: Bhakti Dhara, tags: [media, festival], keywords: [bhajan, devotional]}
+  - {dev: सिनेमा चर्चा, roman: Cinema Charcha, tags: [media], keywords: [film, review]}
+  - {dev: व्यापार जगत, roman: Vyapar Jagat, tags: [media, news], keywords: [business, market]}
+  - {dev: रात की ख़बरें, roman: Raat Ki Khabrein, tags: [news, media], keywords: [night news]}
+  - {dev: जनता की आवाज़, roman: Janta Ki Awaaz, tags: [news, media], keywords: [public, opinion]}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: धरती की आवाज़, roman: Dharti Ki Awaaz, tags: [media, agri], keywords: [farm radio]}
+  - {dev: शहर बुलेटिन, roman: Shehar Bulletin, tags: [news, media], keywords: [city bulletin]}
+  - {dev: सुर संगम, roman: Sur Sangam, tags: [media], keywords: [music show]}
+  - {dev: जन जागरण, roman: Jan Jagran, tags: [news, media], keywords: [public awareness]}
+  - {dev: बच्चों का कोना, roman: Bachchon Ka Kona, tags: [media, family], keywords: [children's programme]}
+  - {dev: खेल की दुनिया, roman: Khel Ki Duniya, tags: [media, sports], keywords: [sports show]}
+  - {dev: सेहत की बात, roman: Sehat Ki Baat, tags: [media, health], keywords: [health show]}
+  - {dev: मंडी भाव, roman: Mandi Bhav, tags: [media, agri], keywords: [market rates]}
+  - {dev: रसोई घर, roman: Rasoi Ghar, tags: [media, family], keywords: [cooking show]}
+  - {dev: रात का समाचार, roman: Raat Ka Samachar, tags: [news, media], keywords: [night news]}
+  # added 1 Nov 2026: English-named entities as spoken in Hinglish (fictional firms, common products, office and health documents, diseases, English events); none shared with the manual-recording lexicons; DRAFT
+  - {dev: मॉर्निंग एक्सप्रेस, roman: "Morning Express", tags: [news, media], keywords: [morning news]}
+  - {dev: सिटी टाइम्स, roman: "City Times", tags: [news, media], keywords: [city paper]}
+  - {dev: रेडियो सनशाइन, roman: "Radio Sunshine", tags: [media], keywords: [fm radio]}
+  - {dev: टेक टॉक, roman: "Tech Talk", tags: [media, electronics], keywords: [tech show]}
+  - {dev: फ़िटनेस फ़र्स्ट, roman: "Fitness First", tags: [media, sports, health], keywords: [fitness channel]}
+  - {dev: मनी मैटर्स, roman: "Money Matters", tags: [media, finance], keywords: [finance show]}
+  - {dev: किचन क्वीन, roman: "Kitchen Queen", tags: [media, family], keywords: [cooking channel]}
+  - {dev: ट्रैवल डायरीज़, roman: "Travel Diaries", tags: [media, transport], keywords: [travel vlog]}
+
+relation:
+  - {dev: पिताजी, roman: father, gender: male, keywords: [father, dad]}
+  - {dev: माँ, roman: mother, gender: female, keywords: [mother, mom]}
+  - {dev: बड़े भैया, roman: elder brother, gender: male, keywords: [elder brother, brother]}
+  - {dev: दीदी, roman: elder sister, gender: female, keywords: [elder sister, sister]}
+  - {dev: छोटा भाई, roman: younger brother, gender: male, keywords: [younger brother, brother]}
+  - {dev: छोटी बहन, roman: younger sister, gender: female, keywords: [younger sister, sister]}
+  - {dev: चाचा, roman: paternal uncle, gender: male, keywords: [uncle]}
+  - {dev: चाची, roman: paternal aunt, gender: female, keywords: [aunt]}
+  - {dev: मामा, roman: maternal uncle, gender: male, keywords: [uncle]}
+  - {dev: मामी, roman: maternal aunt, gender: female, keywords: [aunt]}
+  - {dev: बुआ, roman: father's sister, gender: female, keywords: [aunt]}
+  - {dev: मौसी, roman: mother's sister, gender: female, keywords: [aunt]}
+  - {dev: दादाजी, roman: paternal grandfather, gender: male, keywords: [grandfather]}
+  - {dev: दादी, roman: paternal grandmother, gender: female, keywords: [grandmother]}
+  - {dev: नानाजी, roman: maternal grandfather, gender: male, keywords: [grandfather]}
+  - {dev: नानी, roman: maternal grandmother, gender: female, keywords: [grandmother]}
+  - {dev: पति, roman: husband, gender: male, keywords: [husband]}
+  - {dev: पत्नी, roman: wife, gender: female, keywords: [wife]}
+  - {dev: बेटा, roman: son, gender: male, keywords: [son]}
+  - {dev: बेटी, roman: daughter, gender: female, keywords: [daughter]}
+  - {dev: बहू, roman: daughter-in-law, gender: female, keywords: [daughter-in-law]}
+  - {dev: दामाद, roman: son-in-law, gender: male, keywords: [son-in-law]}
+  - {dev: ससुर, roman: father-in-law, gender: male, keywords: [father-in-law]}
+  - {dev: सास, roman: mother-in-law, gender: female, keywords: [mother-in-law]}
+  - {dev: देवर, roman: husband's younger brother, gender: male, keywords: [brother-in-law]}
+  - {dev: भाभी, roman: brother's wife, gender: female, keywords: [sister-in-law]}
+  - {dev: भतीजा, roman: nephew, gender: male, keywords: [nephew]}
+  - {dev: भतीजी, roman: niece, gender: female, keywords: [niece]}
+  - {dev: चचेरा भाई, roman: cousin brother, gender: male, keywords: [cousin]}
+  - {dev: चचेरी बहन, roman: cousin sister, gender: female, keywords: [cousin]}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: ताऊजी, roman: "elder uncle (father's elder brother)", gender: male, keywords: [elder uncle]}
+  - {dev: ताईजी, roman: "aunt (wife of father's elder brother)", gender: female, keywords: [aunt]}
+  - {dev: फूफा, roman: "uncle (father's sister's husband)", gender: male, keywords: [uncle]}
+  - {dev: मौसा, roman: "uncle (mother's sister's husband)", gender: male, keywords: [uncle]}
+  - {dev: ननद, roman: "sister-in-law (husband's sister)", gender: female, keywords: [sister-in-law]}
+  - {dev: जेठ, roman: "brother-in-law (husband's elder brother)", gender: male, keywords: [brother-in-law]}
+  - {dev: जेठानी, roman: "sister-in-law (wife of husband's elder brother)", gender: female, keywords: [sister-in-law]}
+  - {dev: देवरानी, roman: "sister-in-law (wife of husband's younger brother)", gender: female, keywords: [sister-in-law]}
+  - {dev: जीजाजी, roman: "brother-in-law (sister's husband)", gender: male, keywords: [brother-in-law]}
+  - {dev: साला, roman: "brother-in-law (wife's brother)", gender: male, keywords: [brother-in-law]}
+  - {dev: साली, roman: "sister-in-law (wife's sister)", gender: female, keywords: [sister-in-law]}
+  - {dev: समधी, roman: "co-father-in-law", gender: male, keywords: [co-father-in-law]}
+  - {dev: समधन, roman: "co-mother-in-law", gender: female, keywords: [co-mother-in-law]}
+  - {dev: पोता, roman: "grandson (son's son)", gender: male, keywords: [grandson]}
+  - {dev: पोती, roman: "granddaughter (son's daughter)", gender: female, keywords: [granddaughter]}
+  - {dev: नाती, roman: "grandson (daughter's son)", gender: male, keywords: [grandson]}
+  - {dev: नातिन, roman: "granddaughter (daughter's daughter)", gender: female, keywords: [granddaughter]}
+  - {dev: भांजा, roman: "nephew (sister's son)", gender: male, keywords: [nephew]}
+  - {dev: भांजी, roman: "niece (sister's daughter)", gender: female, keywords: [niece]}
+  - {dev: ममेरा भाई, roman: "cousin (mother's brother's son)", gender: male, keywords: [cousin]}
+  - {dev: फुफेरी बहन, roman: "cousin (father's sister's daughter)", gender: female, keywords: [cousin]}
+  - {dev: सौतेली माँ, roman: "stepmother", gender: female, keywords: [stepmother]}
+
+edit_terms:     # editing terms for self-correction; weight is relative
+  - {dev: नहीं नहीं, weight: 3}
+  - {dev: मतलब, weight: 3}
+  - {dev: सॉरी, weight: 2}
+  - {dev: माफ़ कीजिए, weight: 1}
+  - {dev: अरे नहीं, weight: 1}
+  - {dev: मेरा मतलब, weight: 2}
+  - {dev: रुकिए, weight: 1}
+edit_term_none_weight: 2     # weight of "no editing term"

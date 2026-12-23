@@ -1,0 +1,256 @@
+# Curated places. `kind`: city | district | village | state | generic. Generic entries carry English `keywords`
+# matched against the hint. DRAFT curation, not reviewed by a native speaker.
+resources_version: places-v3-draft-2026-11-01
+entries:
+  - {dev: दिल्ली, roman: Delhi, kind: city, region: north}
+  - {dev: लखनऊ, roman: Lucknow, kind: city, region: north}
+  - {dev: जयपुर, roman: Jaipur, kind: city, region: north}
+  - {dev: चंडीगढ़, roman: Chandigarh, kind: city, region: north}
+  - {dev: अमृतसर, roman: Amritsar, kind: city, region: north}
+  - {dev: कानपुर, roman: Kanpur, kind: city, region: north}
+  - {dev: वाराणसी, roman: Varanasi, kind: city, region: north}
+  - {dev: मुंबई, roman: Mumbai, kind: city, region: west}
+  - {dev: पुणे, roman: Pune, kind: city, region: west}
+  - {dev: अहमदाबाद, roman: Ahmedabad, kind: city, region: west}
+  - {dev: सूरत, roman: Surat, kind: city, region: west}
+  - {dev: नाशिक, roman: Nashik, kind: city, region: west}
+  - {dev: चेन्नई, roman: Chennai, kind: city, region: south}
+  - {dev: बेंगलुरु, roman: Bengaluru, kind: city, region: south}
+  - {dev: हैदराबाद, roman: Hyderabad, kind: city, region: south}
+  - {dev: कोच्चि, roman: Kochi, kind: city, region: south}
+  - {dev: मदुरै, roman: Madurai, kind: city, region: south}
+  - {dev: कोयंबटूर, roman: Coimbatore, kind: city, region: south}
+  - {dev: कोलकाता, roman: Kolkata, kind: city, region: east}
+  - {dev: पटना, roman: Patna, kind: city, region: east}
+  - {dev: रांची, roman: Ranchi, kind: city, region: east}
+  - {dev: भुवनेश्वर, roman: Bhubaneswar, kind: city, region: east}
+  - {dev: गुवाहाटी, roman: Guwahati, kind: city, region: east}
+  - {dev: भोपाल, roman: Bhopal, kind: city, region: central}
+  - {dev: इंदौर, roman: Indore, kind: city, region: central}
+  - {dev: रायपुर, roman: Raipur, kind: city, region: central}
+  - {dev: नागपुर, roman: Nagpur, kind: city, region: central}
+  - {dev: जबलपुर, roman: Jabalpur, kind: city, region: central}
+  - {dev: सीतापुर, roman: Sitapur, kind: district, region: north}
+  - {dev: गोंडा, roman: Gonda, kind: district, region: north}
+  - {dev: सतारा, roman: Satara, kind: district, region: west}
+  - {dev: सोलापुर, roman: Solapur, kind: district, region: west}
+  - {dev: नालंदा, roman: Nalanda, kind: district, region: east}
+  - {dev: दुर्ग, roman: Durg, kind: district, region: central}
+  - {dev: तंजावुर, roman: Thanjavur, kind: district, region: south}
+  - {dev: रामपुर, roman: Rampur, kind: village, region: north}
+  - {dev: शिवपुर, roman: Shivpur, kind: village, region: north}
+  - {dev: सोनपुर, roman: Sonpur, kind: village, region: east}
+  - {dev: देवगढ़, roman: Devgarh, kind: village, region: west}
+  - {dev: हरिपुरा, roman: Haripura, kind: village, region: central}
+  - {dev: नयागाँव, roman: Nayagaon, kind: village, region: central}
+  - {dev: बड़ागाँव, roman: Badagaon, kind: village, region: north}
+  - {dev: कृष्णापुरम, roman: Krishnapuram, kind: village, region: south}
+  - {dev: उत्तर प्रदेश, roman: Uttar Pradesh, kind: state, region: north}
+  - {dev: महाराष्ट्र, roman: Maharashtra, kind: state, region: west}
+  - {dev: बिहार, roman: Bihar, kind: state, region: east}
+  - {dev: गुजरात, roman: Gujarat, kind: state, region: west}
+  - {dev: राजस्थान, roman: Rajasthan, kind: state, region: north}
+  - {dev: पंजाब, roman: Punjab, kind: state, region: north}
+  - {dev: तमिलनाडु, roman: Tamil Nadu, kind: state, region: south}
+  - {dev: कर्नाटक, roman: Karnataka, kind: state, region: south}
+  - {dev: केरल, roman: Kerala, kind: state, region: south}
+  - {dev: पश्चिम बंगाल, roman: West Bengal, kind: state, region: east}
+  - {dev: ओडिशा, roman: Odisha, kind: state, region: east}
+  - {dev: मध्य प्रदेश, roman: Madhya Pradesh, kind: state, region: central}
+  - {dev: हरियाणा, roman: Haryana, kind: state, region: north}
+  - {dev: झारखंड, roman: Jharkhand, kind: state, region: east}
+  - {dev: रेलवे स्टेशन, roman: railway station, kind: generic, keywords: [railway station, station, platform]}
+  - {dev: बस स्टैंड, roman: bus stand, kind: generic, keywords: [bus stand, bus stop, bus station]}
+  - {dev: सरकारी अस्पताल, roman: government hospital, kind: generic, keywords: [hospital, ward, clinic, dispensary]}
+  - {dev: बैंक की शाखा, roman: bank branch, kind: generic, keywords: [branch, bank, atm]}
+  - {dev: डाकघर, roman: post office, kind: generic, keywords: [post office, postal]}
+  - {dev: थाना, roman: police station, kind: generic, keywords: [police station, police, thana, chowki]}
+  - {dev: तहसील दफ़्तर, roman: tehsil office, kind: generic, keywords: [tehsil, block office, revenue office, claims office, commission, office]}
+  - {dev: बाज़ार, roman: market, kind: generic, keywords: [market, bazaar, stall, shop, mall, haat]}
+  - {dev: मंडी, roman: grain market, kind: generic, keywords: [mandi, grain market, procurement]}
+  - {dev: मंदिर, roman: temple, kind: generic, keywords: [temple, shrine]}
+  - {dev: गुरुद्वारा, roman: gurdwara, kind: generic, keywords: [gurdwara]}
+  - {dev: स्कूल, roman: school, kind: generic, keywords: [school, classroom, hostel, campus, college]}
+  - {dev: पंचायत भवन, roman: panchayat office, kind: generic, keywords: [panchayat, community hall, village hall, gram sabha]}
+  - {dev: पेट्रोल पंप, roman: petrol pump, kind: generic, keywords: [petrol pump, fuel station]}
+  - {dev: गोदाम, roman: warehouse, kind: generic, keywords: [warehouse, godown, depot, hub]}
+  - {dev: खेत, roman: field, kind: generic, keywords: [field, farm, plot of land]}
+  - {dev: कोर्ट, roman: court, kind: generic, keywords: [court, tribunal]}
+  - {dev: बिजली दफ़्तर, roman: electricity office, kind: generic, keywords: [electricity office, power office, discom]}
+  - {dev: मोहल्ला, roman: locality, kind: generic, keywords: [locality, neighbourhood, colony, lane]}
+  - {dev: चौराहा, roman: crossing, kind: generic, keywords: [crossing, junction, chowk, intersection]}
+  - {dev: हवाई अड्डा, roman: airport, kind: generic, keywords: [airport]}
+  - {dev: मैदान, roman: ground, kind: generic, keywords: [ground, stadium, court at, pitch, playground]}
+  # added 31 Oct 2026: new places, none in the manual-transcripts lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: पठानकोट, roman: Pathankot, kind: city, region: north}
+  - {dev: अकोला, roman: Akola, kind: city, region: west}
+  - {dev: जलगाँव, roman: Jalgaon, kind: city, region: west}
+  - {dev: धुले, roman: Dhule, kind: city, region: west}
+  - {dev: लातूर, roman: Latur, kind: city, region: west}
+  - {dev: मेहसाणा, roman: Mehsana, kind: city, region: west}
+  - {dev: आनंद, roman: Anand, kind: city, region: west}
+  - {dev: वलसाड, roman: Valsad, kind: city, region: west}
+  - {dev: पोरबंदर, roman: Porbandar, kind: city, region: west}
+  - {dev: मडगाँव, roman: Margao, kind: city, region: west}
+  - {dev: अनंतपुर, roman: Anantapur, kind: city, region: south}
+  - {dev: कडप्पा, roman: Kadapa, kind: city, region: south}
+  - {dev: गुंटूर, roman: Guntur, kind: city, region: south}
+  - {dev: नेल्लोर, roman: Nellore, kind: city, region: south}
+  - {dev: बेलगावी, roman: Belagavi, kind: city, region: south}
+  - {dev: मैसूरु, roman: Mysuru, kind: city, region: south}
+  - {dev: तुमकुरु, roman: Tumakuru, kind: city, region: south}
+  - {dev: शिवमोगा, roman: Shivamogga, kind: city, region: south}
+  - {dev: कन्नूर, roman: Kannur, kind: city, region: south}
+  - {dev: कोल्लम, roman: Kollam, kind: city, region: south}
+  - {dev: तिरुनेलवेली, roman: Tirunelveli, kind: city, region: south}
+  - {dev: सलेम, roman: Salem, kind: city, region: south}
+  - {dev: वेल्लोर, roman: Vellore, kind: city, region: south}
+  - {dev: होसुर, roman: Hosur, kind: city, region: south}
+  - {dev: बर्दवान, roman: Bardhaman, kind: city, region: east}
+  - {dev: बालासोर, roman: Balasore, kind: city, region: east}
+  - {dev: बेरहामपुर, roman: Berhampur, kind: city, region: east}
+  - {dev: जोरहाट, roman: Jorhat, kind: city, region: east}
+  - {dev: तेज़पुर, roman: Tezpur, kind: city, region: east}
+  - {dev: अगरतला, roman: Agartala, kind: city, region: east}
+  - {dev: ऐजॉल, roman: Aizawl, kind: city, region: east}
+  - {dev: दुमका, roman: Dumka, kind: city, region: east}
+  - {dev: रामनगर, roman: Ramnagar, kind: village, region: north}
+  - {dev: गोविंदपुर, roman: Govindpur, kind: village, region: north}
+  - {dev: हरिपुर, roman: Haripur, kind: village, region: north}
+  - {dev: सूरजपुर, roman: Surajpur, kind: village, region: north}
+  - {dev: लालपुर, roman: Lalpur, kind: village, region: north}
+  - {dev: मोहनपुर, roman: Mohanpur, kind: village, region: north}
+  - {dev: चंदनपुर, roman: Chandanpur, kind: village, region: north}
+  - {dev: वाडी, roman: Wadi, kind: village, region: west}
+  - {dev: भोईवाडा, roman: Bhoiwada, kind: village, region: west}
+  - {dev: शेलगाँव, roman: Shelgaon, kind: village, region: west}
+  - {dev: नवापुर, roman: Navapur, kind: village, region: west}
+  - {dev: धामणगाँव, roman: Dhamangaon, kind: village, region: west}
+  - {dev: कोथरूड, roman: Kothrud, kind: village, region: west}
+  - {dev: कोट्टूर, roman: Kottur, kind: village, region: south}
+  - {dev: अलंगुडी, roman: Alangudi, kind: village, region: south}
+  - {dev: पेरियकुलम, roman: Periyakulam, kind: village, region: south}
+  - {dev: मेलूर, roman: Melur, kind: village, region: south}
+  - {dev: चिन्नमनूर, roman: Chinnamanur, kind: village, region: south}
+  - {dev: वेल्लूर, roman: Vellur, kind: village, region: south}
+  - {dev: बलरामपुर, roman: Balrampur, kind: village, region: east}
+  - {dev: नंदीग्राम, roman: Nandigram, kind: village, region: east}
+  - {dev: गोपालपुर, roman: Gopalpur, kind: village, region: east}
+  - {dev: कृष्णनगर, roman: Krishnanagar, kind: village, region: east}
+  - {dev: बांकुरा, roman: Bankura, kind: village, region: east}
+  - {dev: हरिश्चंद्रपुर, roman: Harishchandrapur, kind: village, region: east}
+  - {dev: रोहतक ज़िला, roman: Rohtak district, kind: district, region: north}
+  - {dev: फ़तेहाबाद, roman: Fatehabad, kind: district, region: north}
+  - {dev: चित्रकूट, roman: Chitrakoot, kind: district, region: north}
+  - {dev: टोंक, roman: Tonk, kind: district, region: north}
+  - {dev: नागौर, roman: Nagaur, kind: district, region: north}
+  - {dev: नांदेड़, roman: Nanded, kind: district, region: west}
+  - {dev: पालघर, roman: Palghar, kind: district, region: west}
+  - {dev: सुरेंद्रनगर, roman: Surendranagar, kind: district, region: west}
+  - {dev: बनासकांठा, roman: Banaskantha, kind: district, region: west}
+  - {dev: चित्तूर, roman: Chittoor, kind: district, region: south}
+  - {dev: नलगोंडा, roman: Nalgonda, kind: district, region: south}
+  - {dev: कोडगु, roman: Kodagu, kind: district, region: south}
+  - {dev: पलक्कड़, roman: Palakkad, kind: district, region: south}
+  - {dev: पुरुलिया, roman: Purulia, kind: district, region: east}
+  - {dev: मयूरभंज, roman: Mayurbhanj, kind: district, region: east}
+  - {dev: गोलाघाट, roman: Golaghat, kind: district, region: east}
+  - {dev: सोनितपुर, roman: Sonitpur, kind: district, region: east}
+  - {dev: आंध्र प्रदेश, roman: Andhra Pradesh, kind: state, region: south}
+  - {dev: तेलंगाना, roman: Telangana, kind: state, region: south}
+  - {dev: असम, roman: Assam, kind: state, region: east}
+  - {dev: छत्तीसगढ़, roman: Chhattisgarh, kind: state, region: north}
+  - {dev: उत्तराखंड, roman: Uttarakhand, kind: state, region: north}
+  - {dev: हिमाचल प्रदेश, roman: Himachal Pradesh, kind: state, region: north}
+  - {dev: गोवा, roman: Goa, kind: state, region: west}
+  - {dev: त्रिपुरा, roman: Tripura, kind: state, region: east}
+  - {dev: मेघालय, roman: Meghalaya, kind: state, region: east}
+  # added 1 Nov 2026: Indian-scenario expansion (more regions, religions, the North-East, union territories, kinship terms, schemes, festivals); none shared with the manual-recording lexicons; DRAFT, not reviewed by a native speaker
+  - {dev: जम्मू-कश्मीर, roman: Jammu and Kashmir, kind: state, region: north}
+  - {dev: लद्दाख, roman: Ladakh, kind: state, region: north}
+  - {dev: मणिपुर, roman: Manipur, kind: state, region: east}
+  - {dev: मिज़ोरम, roman: Mizoram, kind: state, region: east}
+  - {dev: नागालैंड, roman: Nagaland, kind: state, region: east}
+  - {dev: अरुणाचल प्रदेश, roman: Arunachal Pradesh, kind: state, region: east}
+  - {dev: सिक्किम, roman: Sikkim, kind: state, region: east}
+  - {dev: पुदुच्चेरी, roman: Puducherry, kind: state, region: south}
+  - {dev: लक्षद्वीप, roman: Lakshadweep, kind: state, region: south}
+  - {dev: अंडमान और निकोबार, roman: Andaman and Nicobar, kind: state, region: south}
+  - {dev: दादरा और नगर हवेली, roman: Dadra and Nagar Haveli, kind: state, region: west}
+  - {dev: लेह, roman: Leh, kind: city, region: north}
+  - {dev: इंफाल, roman: Imphal, kind: city, region: east}
+  - {dev: आइज़ोल, roman: Aizawl, kind: city, region: east}
+  - {dev: कोहिमा, roman: Kohima, kind: city, region: east}
+  - {dev: ईटानगर, roman: Itanagar, kind: city, region: east}
+  - {dev: गंगटोक, roman: Gangtok, kind: city, region: east}
+  - {dev: देवघर, roman: Deoghar, kind: city, region: east}
+  - {dev: राउरकेला, roman: Rourkela, kind: city, region: east}
+  - {dev: पुदुच्चेरी शहर, roman: Puducherry town, kind: city, region: south}
+  - {dev: पोर्ट ब्लेयर, roman: Port Blair, kind: city, region: south}
+  - {dev: करीमनगर, roman: Karimnagar, kind: city, region: south}
+  - {dev: सिलवासा, roman: Silvassa, kind: city, region: west}
+  - {dev: दमन, roman: Daman, kind: city, region: west}
+  - {dev: जलगांव, roman: Jalgaon, kind: city, region: west}
+  - {dev: किश्तवाड़, roman: Kishtwar, kind: district, region: north}
+  - {dev: चंबा, roman: Chamba, kind: district, region: north}
+  - {dev: पिथौरागढ़, roman: Pithoragarh, kind: district, region: north}
+  - {dev: बहराइच, roman: Bahraich, kind: district, region: north}
+  - {dev: ललितपुर, roman: Lalitpur, kind: district, region: north}
+  - {dev: चूराचांदपुर, roman: Churachandpur, kind: district, region: east}
+  - {dev: लुंगलेई, roman: Lunglei, kind: district, region: east}
+  - {dev: मोन, roman: Mon, kind: district, region: east}
+  - {dev: तवांग, roman: Tawang, kind: district, region: east}
+  - {dev: नामची, roman: Namchi, kind: district, region: east}
+  - {dev: कोकराझार, roman: Kokrajhar, kind: district, region: east}
+  - {dev: कंधमाल, roman: Kandhamal, kind: district, region: east}
+  - {dev: किशनगंज, roman: Kishanganj, kind: district, region: east}
+  - {dev: वायनाड, roman: Wayanad, kind: district, region: south}
+  - {dev: इडुक्की, roman: Idukki, kind: district, region: south}
+  - {dev: रामनाथपुरम, roman: Ramanathapuram, kind: district, region: south}
+  - {dev: आदिलाबाद, roman: Adilabad, kind: district, region: south}
+  - {dev: नंदुरबार, roman: Nandurbar, kind: district, region: west}
+  - {dev: डांग, roman: Dang, kind: district, region: west}
+  - {dev: बस्तर, roman: Bastar, kind: district, region: west}
+  - {dev: झाबुआ, roman: Jhabua, kind: district, region: west}
+  - {dev: पहलगाम, roman: Pahalgam, kind: village, region: north}
+  - {dev: मलाणा, roman: Malana, kind: village, region: north}
+  - {dev: चोपता, roman: Chopta, kind: village, region: north}
+  - {dev: मावलिननोंग, roman: Mawlynnong, kind: village, region: east}
+  - {dev: ज़िरो, roman: Ziro, kind: village, region: east}
+  - {dev: खोनोमा, roman: Khonoma, kind: village, region: east}
+  - {dev: माजुली, roman: Majuli, kind: village, region: east}
+  - {dev: कुमारकोम, roman: Kumarakom, kind: village, region: south}
+  - {dev: चेट्टीनाड, roman: Chettinad, kind: village, region: south}
+  - {dev: अराकू, roman: Araku, kind: village, region: south}
+  - {dev: धोलावीरा, roman: Dholavira, kind: village, region: west}
+  - {dev: मांडवा, roman: Mandwa, kind: village, region: west}
+  - {dev: खिमसर, roman: Khimsar, kind: village, region: west}
+  - {dev: आँगनवाड़ी केंद्र, roman: anganwadi centre, kind: generic, keywords: [anganwadi,child centre]}
+  - {dev: कॉमन सर्विस सेंटर, roman: common service centre, kind: generic, keywords: [csc,common service centre,cyber]}
+  - {dev: राशन की दुकान, roman: ration shop, kind: generic, keywords: [ration shop,fair price shop,pds]}
+  - {dev: मस्जिद, roman: mosque, kind: generic, keywords: [mosque,masjid]}
+  - {dev: चर्च, roman: church, kind: generic, keywords: [church]}
+  - {dev: बस अड्डा, roman: bus stand, kind: generic, keywords: [bus stand,bus depot]}
+  - {dev: कोल्ड स्टोरेज, roman: cold storage, kind: generic, keywords: [cold storage,cold store]}
+  - {dev: ईंट भट्ठा, roman: brick kiln, kind: generic, keywords: [brick kiln,bhatta]}
+  - {dev: मेडिकल स्टोर, roman: medical store, kind: generic, keywords: [medical store,chemist,pharmacy]}
+  - {dev: साप्ताहिक हाट, roman: weekly haat, kind: generic, keywords: [haat,weekly market]}
+  # added 1 Nov 2026: English-named entities as spoken in Hinglish (fictional firms, common products, office and health documents, diseases, English events); none shared with the manual-recording lexicons; DRAFT
+  - {dev: मेट्रो स्टेशन, roman: metro station, kind: generic, keywords: [metro,metro station]}
+  - {dev: मॉल, roman: mall, kind: generic, keywords: [mall,shopping mall]}
+  - {dev: फ़ूड कोर्ट, roman: food court, kind: generic, keywords: [food court]}
+  - {dev: पार्किंग, roman: parking, kind: generic, keywords: [parking,parking lot]}
+  - {dev: हॉस्टल, roman: hostel, kind: generic, keywords: [hostel,pg]}
+  - {dev: एयरपोर्ट टर्मिनल, roman: airport terminal, kind: generic, keywords: [terminal,airport]}
+  - {dev: बैंक की ब्रांच, roman: bank branch, kind: generic, keywords: [branch,bank branch]}
+  - {dev: एटीएम, roman: ATM, kind: generic, keywords: [atm,cash machine]}
+  - {dev: सर्विस सेंटर, roman: service centre, kind: generic, keywords: [service centre,workshop]}
+  - {dev: शोरूम, roman: showroom, kind: generic, keywords: [showroom,dealer]}
+  - {dev: क्लिनिक, roman: clinic, kind: generic, keywords: [clinic,doctor's clinic]}
+  - {dev: डिपो, roman: depot, kind: generic, keywords: [depot,warehouse]}
+default_place_weights: {city: 0.4, village: 0.2, district: 0.1, generic: 0.3}
+place_kind_keywords:      # hint words that ask for a particular kind of named place
+  city: [city, town, destination, hometown]
+  village: [village, native place, hometown village, gaon]
+  district: [district]
+  state: [state, province]

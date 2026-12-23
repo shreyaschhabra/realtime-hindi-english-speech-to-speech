@@ -1,0 +1,18 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+# Run artifacts (raw LLM responses, specs, outputs) never go into Git.
+runs/*
+!runs/.gitkeep
+# Secrets: the live driver reads AICREDITS_API_KEY from .env. Never commit it.
+.env
+.env.*
+!.env.example
+
+# Audio and other data never go into Git; datasets are shared on Hugging Face (from the tts-pilot branch, 25 Oct 2026).
+*.wav
+*.pcm
+*.mp3
+*.flac
+scripts/report/_handover_work/

@@ -1,0 +1,30 @@
+# Domain families: the 21 of ARCHITECTURE.md 4.1 plus 3 added on 31 Oct 2026 (personal_services, investments_tax, events_entertainment; owner decision, cards in data/scenarios/new_domains_src).
+# Shares are each domain's fraction of the 995 scenarios of the frozen bank scen-v3 (scenario count / 995), so every scenario is re-told
+# about the same number of times at 140 h. On 31 Oct 2026 the owner stated on shared-docs PR #19 that the 140 h are shared
+# in proportion to the number of scenarios; max slots per domain = its scenarios x budget.max_scripts_per_scenario.
+domains_version: domains-v3-2026-10-31-scenario-weighted
+domains:
+  - {name: agriculture_livestock, share: 0.0442211055}  # 44 scenarios
+  - {name: automotive, share: 0.0422110553}  # 42 scenarios
+  - {name: culture_religion_festivals, share: 0.0442211055}  # 44 scenarios
+  - {name: education, share: 0.0412060302}  # 41 scenarios
+  - {name: events_entertainment, share: 0.0381909548}  # 38 scenarios
+  - {name: financial_services, share: 0.0442211055}  # 44 scenarios
+  - {name: food_dining, share: 0.0402010050}  # 40 scenarios
+  - {name: government_services, share: 0.0442211055}  # 44 scenarios
+  - {name: healthcare, share: 0.0432160804}  # 43 scenarios
+  - {name: home_utilities_housing, share: 0.0402010050}  # 40 scenarios
+  - {name: insurance_claims, share: 0.0422110553}  # 42 scenarios
+  - {name: investments_tax, share: 0.0371859296}  # 37 scenarios
+  - {name: legal_documents, share: 0.0381909548}  # 38 scenarios
+  - {name: local_commerce_trade, share: 0.0442211055}  # 44 scenarios
+  - {name: logistics_courier, share: 0.0432160804}  # 43 scenarios
+  - {name: media_news_information, share: 0.0452261307}  # 45 scenarios
+  - {name: personal_services, share: 0.0371859296}  # 37 scenarios
+  - {name: shopping_delivery, share: 0.0442211055}  # 44 scenarios
+  - {name: social_family, share: 0.0381909548}  # 38 scenarios
+  - {name: sports_hobbies, share: 0.0422110553}  # 42 scenarios
+  - {name: technology_internet, share: 0.0452261307}  # 45 scenarios
+  - {name: telecom, share: 0.0351758794}  # 35 scenarios
+  - {name: travel_transport, share: 0.0432160804}  # 43 scenarios
+  - {name: workplace_scheduling, share: 0.0422110553}  # 42 scenarios

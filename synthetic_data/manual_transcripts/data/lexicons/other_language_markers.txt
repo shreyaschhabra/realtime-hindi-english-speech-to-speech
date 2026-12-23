@@ -1,0 +1,9 @@
+# Whole words that mark Bhojpuri, Marathi, Rajasthani, Haryanvi or Punjabi speech written in Devanagari. A transcript containing any of
+# them fails the language-purity check (owner rule: standard Hindi or Hinglish only, no dialect, no other-language words; accent is
+# allowed and is never written). Matching is on whole words only. Written fresh for Pipeline R. STATUS: unreviewed; a native speaker
+# should extend it (this is a starter list, not complete) and remove any word that standard Hindi also uses.
+# Format: <language>: word word word ...
+bhojpuri: रउआ रउरा हमनी तोहनी तोहार बाटे बाड़े बानी बाड़ी ओकर केहू
+marathi: आहे आहेत नाही काय तुम्ही आम्ही मला तुला त्याला तिला झालं केलं
+rajasthani_haryanvi: म्हारो म्हारी म्हारा थारो थारी थारा कोनी मन्नै तन्नै
+punjabi: तुसी कित्थे सानू तैनू किवें हुण

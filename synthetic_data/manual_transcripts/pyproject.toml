@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recpipe"
+version = "0.1.0"
+description = "Pipeline R: Hindi transcripts written to be read aloud and recorded by people (manual-recording set for the Sarvam Inter-IIT Part A dataset)"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.5,<3", "pyyaml>=6", "numpy>=1.26"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "mypy>=1.10", "ruff>=0.5", "types-PyYAML"]
+
+[project.scripts]
+rec = "recpipe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "E731"]
+ignore = ["E741", "E501", "B905", "B007", "B017"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]

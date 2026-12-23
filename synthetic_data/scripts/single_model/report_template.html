@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Single LLM vs Current</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a report page on top (numbers, charts, projection), then a two-column transcript browser where each slot shows arm A beside arm B+. */
+:root{
+  --bg:#f5f6f4; --card:#ffffff; --ink:#1b2321; --muted:#5e6a66; --line:#d9dedc; --accent:#1f5f8b;
+  --a:#2a78d6; --b:#eb6834;
+  --good:#1a7f45; --bad:#b3261e; --warn:#a66300;
+  --ent:#fff1c9; --tag-bg:#e4edf8; --tag-ink:#1b4f8a; --dis:#7a4fb5;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --deva:"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#131718; --card:#1b2123; --ink:#e8edeb; --muted:#9ba8a3; --line:#2f3a3c; --accent:#7fb6dd;
+    --a:#3987e5; --b:#d95926; --good:#4cc27f; --bad:#ff8a80; --warn:#e0a040;
+    --ent:#4a3f12; --tag-bg:#1e3350; --tag-ink:#9cc4f2; --dis:#b99be6; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131718; --card:#1b2123; --ink:#e8edeb; --muted:#9ba8a3; --line:#2f3a3c; --accent:#7fb6dd;
+  --a:#3987e5; --b:#d95926; --good:#4cc27f; --bad:#ff8a80; --warn:#e0a040;
+  --ent:#4a3f12; --tag-bg:#1e3350; --tag-ink:#9cc4f2; --dis:#b99be6; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body)}
+a{color:var(--accent)}
+header.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:center;padding:8px 18px;flex-wrap:wrap}
+header.top b{font-size:15px}
+header.top nav a{margin-right:14px;text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
+header.top nav a.on{color:var(--ink);border-color:var(--accent)}
+main{max-width:1180px;margin:0 auto;padding:22px 18px 70px;display:flex;flex-direction:column;gap:22px}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px;text-wrap:balance;font-weight:600}
+h2{font-size:18px;margin:0 0 10px;font-weight:600;text-wrap:balance}
+h3{font-size:13px;margin:14px 0 6px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+p{margin:0 0 9px;max-width:78ch}
+.muted{color:var(--muted)} .small{font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;margin:6px 0 2px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:500;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.sep td{border-top:2px solid var(--line)}
+.good{color:var(--good)} .bad{color:var(--bad)} .warn{color:var(--warn)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:var(--body);fill:currentColor}
+.ax{stroke:var(--line);stroke-width:1}
+.pill{display:inline-block;font-size:12px;padding:1px 9px;border-radius:999px;border:1px solid var(--line);margin:2px 5px 2px 0;color:var(--muted);white-space:nowrap}
+.pill.a{border-color:var(--a);color:var(--a)} .pill.b{border-color:var(--b);color:var(--b)}
+ul.tight{margin:0;padding-left:18px} ul.tight li{margin:3px 0}
+code{font-family:var(--mono);font-size:12.5px}
+/* transcripts */
+#tx{display:grid;grid-template-columns:330px 1fr;gap:16px;align-items:start}
+#list{max-height:78vh;overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.filters input,.filters select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.row{padding:8px 12px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;gap:9px}
+.row:hover{background:var(--bg)} .row.sel{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.dots{display:flex;flex-direction:column;gap:3px;padding-top:5px}
+.dot{width:9px;height:9px;border-radius:50%;display:block}
+.rid{font-size:12px;color:var(--muted)} .snip{font-family:var(--deva);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){#tx{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+.arm{border-top:4px solid var(--line);padding-top:10px}
+.arm.a{border-color:var(--a)} .arm.b{border-color:var(--b)}
+.deva{font-family:var(--deva);font-size:19px;line-height:1.95}
+.deva .e{background:var(--ent);border-radius:4px;padding:0 3px}
+.deva .e.wrong{text-decoration:line-through}
+.deva .d{color:var(--dis);border-bottom:1px dotted var(--dis)}
+.deva .tag{font-family:var(--mono);font-size:12px;background:var(--tag-bg);color:var(--tag-ink);border-radius:5px;padding:1px 6px;margin:0 3px;white-space:nowrap}
+.deva .edit{font-style:italic;color:var(--warn)}
+.deva .span{border:1px solid var(--line);border-radius:6px;padding:0 5px;margin:0 2px;display:inline}
+.deva .span small{font-family:var(--body);font-size:11px;color:var(--muted);margin-right:5px}
+.deva .br{display:block;height:6px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.chip{font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 8px}
+.chip.bad{border-color:var(--bad);color:var(--bad)} .chip.good{border-color:var(--good);color:var(--good)} .chip.warn{border-color:var(--warn);color:var(--warn)}
+details{margin:6px 0} summary{cursor:pointer;color:var(--muted);font-size:13px}
+.scn{font-size:14px;color:var(--ink)}
+.kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:11px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="top">
+  <b>Single LLM vs Current</b>
+  <nav><a href="#report" id="n-report">Report</a><a href="#transcripts" id="n-transcripts">Transcripts</a></nav>
+  <span class="muted small" id="hdrmeta"></span>
+</header>
+<main>
+<section id="v-report">
+  <div class="card" style="margin-bottom:22px">
+    <h1>One writer call against brief, judge and writer</h1>
+    <p class="muted" id="subtitle"></p>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="card" style="margin-bottom:22px"><h2>Headline numbers</h2><div class="tw" id="headline"></div><div id="reading" style="margin-top:12px"></div></div>
+  <div class="grid2" style="margin-bottom:22px">
+    <div class="card"><h2>Text cost per kept clip</h2><div id="ch-cost"></div><p class="small muted">US dollars of text generation per clip kept, from the gateway's per-call cost. Speech is not included.</p></div>
+    <div class="card"><h2>LLM calls per kept clip</h2><div id="ch-calls"></div><p class="small muted">Includes briefs, judges, writers and every retry.</p></div>
+    <div class="card"><h2>Delivery tags per clip</h2><div id="ch-tags"></div><p class="small muted">Tags and pauses the speech engine will act on. Arm A uses square-bracket tags; B+ uses Gemini 3.8's angle-bracket tags.</p></div>
+    <div class="card"><h2>Transcript length against plan</h2><div id="ch-len"></div><p class="small muted">Words in the clip divided by the planned words. 1.0 is on target; the gate allows plus or minus 25%.</p></div>
+  </div>
+  <div class="card" style="margin-bottom:22px" id="qcard"><h2>Transcript quality: blind read of all clips</h2><div class="tw" id="quality"></div></div>
+  <div class="card" style="margin-bottom:22px"><h2>Expected cost for 170 hours</h2><div class="tw" id="proj"></div><div id="projnotes"></div></div>
+  <div class="card" style="margin-bottom:22px"><h2>Gate results on kept clips</h2><p class="small muted">The same gate set scores every arm. Arm A is scored with its own tag syntax allowed (shown as a flag), so its tag failures are the forbidden-tag rule only.</p><div class="tw" id="gates"></div></div>
+  <div class="card" style="margin-bottom:22px"><h2>Every run</h2><div class="tw" id="runs"></div></div>
+  <div class="card"><h2>Read before trusting any of this</h2><ul class="tight" id="caveats"></ul></div>
+</section>
+
+<section id="v-transcripts" hidden>
+  <div class="card" style="margin-bottom:14px"><h2>Transcripts by slot</h2>
+    <p class="small muted">Left: arm A (brief, judge, writer). Right: B+ (one call). Highlighted words are entities, dotted purple are disfluencies, blue chips are delivery tags the speech engine acts on. Keys: <span class="kbd">j</span> / <span class="kbd">k</span> next and previous.</p>
+    <div class="filters">
+      <input id="q" placeholder="search id or text" size="20">
+      <select id="fhc"><option value="">any hard case</option></select>
+      <select id="fdom"><option value="">any domain</option></select>
+      <select id="fband"><option value="">any band</option></select>
+      <select id="fbver"></select>
+    </div>
+  </div>
+  <div id="tx"><div id="list"></div><div id="detail"><p class="muted">Pick a slot.</p></div></div>
+</section>
+</main>
+<script>
+const D = __DATA__;
+const $ = s => document.querySelector(s);
+const esc = s => (s == null ? "" : String(s)).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = (x, d = 2) => x == null ? "n/a" : Number(x).toFixed(d);
+const usd = (x, d = 4) => x == null ? "n/a" : "$" + Number(x).toFixed(d);
+const ARMS = D.order, A = ARMS.find(a => a.startsWith("A")), BS = ARMS.filter(a => a !== A);
+let FINAL = D.final, BSEL = FINAL;
+const S = a => D.arms[a].summary;
+
+/* ---------- routing ---------- */
+function route() {
+  const h = (location.hash || "#report").slice(1);
+  const v = h === "transcripts" ? "transcripts" : "report";
+  $("#v-report").hidden = v !== "report"; $("#v-transcripts").hidden = v !== "transcripts";
+  $("#n-report").className = v === "report" ? "on" : ""; $("#n-transcripts").className = v === "transcripts" ? "on" : "";
+}
+addEventListener("hashchange", route);
+
+/* ---------- report ---------- */
+function pctDelta(a, b) { return a ? Math.round((b - a) / a * 100) : null; }
+function headline() {
+  const a = S(A), b = S(FINAL);
+  const rows = [
+    ["Slots kept of " + a.planned, a.kept, b.kept, ""],
+    ["Passed on the first attempt", a.first_attempt + " (script writer only)", b.first_attempt + " (writer call)", ""],
+    ["LLM calls", a.calls, b.calls, pctDelta(a.calls, b.calls)],
+    ["Calls per kept clip", fmt(a.calls_per_kept), fmt(b.calls_per_kept), pctDelta(a.calls_per_kept, b.calls_per_kept)],
+    ["Text cost, total", usd(a.total_cost), usd(b.total_cost), pctDelta(a.total_cost, b.total_cost)],
+    ["Text cost per kept clip", usd(a.cost_per_kept), usd(b.cost_per_kept), pctDelta(a.cost_per_kept, b.cost_per_kept)],
+    ["Wall time (s)", a.wall_s, b.wall_s, pctDelta(a.wall_s, b.wall_s)],
+    ["Writer latency p50 / p95 (s)", fmt((a.roles.writer||{}).p50,0) + " / " + fmt((a.roles.writer||{}).p95,0), fmt((b.roles.writer||{}).p50,0) + " / " + fmt((b.roles.writer||{}).p95,0), ""],
+    ["Prompt tokens per call (mean)", a.prompt_tokens_mean, b.prompt_tokens_mean, ""],
+    ["Reasoning tokens per call (mean)", a.reasoning_tokens_mean, b.reasoning_tokens_mean, ""],
+    ["Share of prompt tokens served from cache", fmt(a.cached_share * 100, 0) + "%", fmt(b.cached_share * 100, 0) + "%", ""],
+    ["Words kept", a.words, b.words, ""],
+    ["Estimated audio (min) at 2.191 words/s", a.est_audio_min, b.est_audio_min, ""],
+    ["Audio against planned minutes", fmt(a.audio_over_plan) + "x of " + a.planned_min, fmt(b.audio_over_plan) + "x of " + b.planned_min, ""],
+    ["Delivery tags and pauses per clip", fmt(a.tags_per_clip), fmt(b.tags_per_clip), ""],
+    ["Kept clips failing any gate", a.clips_failing_gates + " of " + a.kept, b.clips_failing_gates + " of " + b.kept, ""],
+    ["Writer temperature", "config 0.9", b.temperature, ""],
+  ];
+  $("#headline").innerHTML = "<table><thead><tr><th>Measure</th><th class='n'>A: current</th><th class='n'>B+: single call (" + esc(FINAL) + ")</th><th class='n'>Change</th></tr></thead><tbody>" +
+    rows.map(r => "<tr><td>" + esc(r[0]) + "</td><td class='n'>" + esc(r[1]) + "</td><td class='n'>" + esc(r[2]) + "</td><td class='n'>" + (r[3] === "" || r[3] == null ? "" : (r[3] > 0 ? "+" : "") + r[3] + "%") + "</td></tr>").join("") + "</tbody></table>";
+  const cost = pctDelta(a.cost_per_kept, b.cost_per_kept), calls = pctDelta(a.calls_per_kept, b.calls_per_kept);
+  $("#reading").innerHTML = "<p><b>Reading.</b> B+ " + (cost < 0 ? "costs " + Math.abs(cost) + "% less" : "costs " + cost + "% more") + " text per kept clip and makes " + Math.abs(calls) + "% " + (calls < 0 ? "fewer" : "more") +
+    " calls per clip. It kept " + b.kept + " of " + b.planned + " against " + a.kept + ". Cost is only the text stage: speech is the same for both arms.</p>";
+}
+function barChart(el, items, fmtv, w = 520) {
+  const max = Math.max(...items.map(i => i.v), 1e-9), rowH = 34, left = 118, right = 66, H = items.length * rowH + 12;
+  let s = `<svg viewBox="0 0 ${w} ${H}" role="img" aria-label="bar chart">`;
+  items.forEach((it, i) => {
+    const y = 6 + i * rowH, bw = Math.max(2, (w - left - right) * it.v / max);
+    s += `<text x="${left - 8}" y="${y + 17}" text-anchor="end" font-size="12.5">${esc(it.label)}</text>`;
+    s += `<rect x="${left}" y="${y + 4}" width="${bw}" height="16" rx="3" fill="${it.color}"/>`;
+    s += `<text x="${left + bw + 6}" y="${y + 17}" font-size="12.5">${esc(fmtv(it.v))}</text>`;
+  });
+  el.innerHTML = s + "</svg>";
+}
+function charts() {
+  const colorOf = a => a === A ? "var(--a)" : "var(--b)";
+  const nameOf = a => a === A ? "A current" : "B+ " + a.replace("BPLUS_", "");
+  const items = f => ARMS.filter(a => f(S(a)) != null).map(a => ({label: nameOf(a), v: f(S(a)), color: colorOf(a)}));
+  barChart($("#ch-cost"), items(s => s.cost_per_kept), v => "$" + v.toFixed(5));
+  barChart($("#ch-calls"), items(s => s.calls_per_kept), v => v.toFixed(2));
+  barChart($("#ch-tags"), items(s => s.tags_per_clip), v => v.toFixed(2));
+  /* length strip: one dot per kept clip, A above B+ */
+  const w = 520, left = 118, right = 20, H = 110, lo = 0.6, hi = 1.5, x = r => left + (w - left - right) * (Math.min(hi, Math.max(lo, r)) - lo) / (hi - lo);
+  let s = `<svg viewBox="0 0 ${w} ${H}" role="img" aria-label="words against plan, one dot per clip">`;
+  const band = [0.75, 1.25];
+  s += `<rect x="${x(band[0])}" y="8" width="${x(band[1]) - x(band[0])}" height="${H - 36}" fill="var(--line)" opacity=".45"/>`;
+  [[A, 30], [FINAL, 70]].forEach(([arm, y]) => {
+    s += `<text x="${left - 8}" y="${y + 4}" text-anchor="end" font-size="12.5">${esc(nameOf(arm))}</text><line class="ax" x1="${left}" x2="${w - right}" y1="${y}" y2="${y}"/>`;
+    Object.values(D.arms[arm].slots).forEach(sl => { if (sl.kept) s += `<circle cx="${x(sl.words / sl.target_words)}" cy="${y}" r="4.5" fill="${colorOf(arm)}" fill-opacity=".75" stroke="var(--card)" stroke-width="1.5"/>`; });
+  });
+  [0.6, 0.75, 1, 1.25, 1.5].forEach(t => s += `<text x="${x(t)}" y="${H - 8}" text-anchor="middle" font-size="11.5" class="muted">${t}</text>`);
+  $("#ch-len").innerHTML = s + "</svg>";
+  $("#legend").innerHTML = `<span><i style="background:var(--a)"></i>A: brief, judge, writer</span><span><i style="background:var(--b)"></i>B+: one writer call</span>`;
+}
+function quality() {
+  const q = D.quality; if (!q) { $("#qcard").hidden = true; return; }
+  const a = q[A], b = q[FINAL];
+  const rows = [["Clips read", a.n, b.n], ["Naturalness (1 to 5)", a.N, b.N], ["Coherence (1 to 5)", a.C, b.C], ["Entities used naturally (1 to 5)", a.E, b.E],
+    ["Clips scoring 4+ on all three", Math.round(a.strong * 100) + "%", Math.round(b.strong * 100) + "%"], ["Clips with a visible defect", a.with_tag + " of " + a.n, b.with_tag + " of " + b.n],
+    ["Clips with a sentence that means nothing", a.nonsense + " of " + a.n, b.nonsense + " of " + b.n]];
+  $("#quality").innerHTML = "<table><thead><tr><th>Measure</th><th class='n'>A: current</th><th class='n'>B+ (" + esc(FINAL) + ")</th></tr></thead><tbody>" +
+    rows.map(r => "<tr><td>" + esc(r[0]) + "</td><td class='n'>" + esc(r[1]) + "</td><td class='n'>" + esc(r[2]) + "</td></tr>").join("") + "</tbody></table>" +
+    "<p class='small muted' style='margin-top:8px'>The two arms tie: a paired comparison on the same slots gives B+ minus A = -0.06 on the 5-point scale (95% interval -0.31 to +0.18). Both have about one clip in nine with a nonsense sentence, which no gate catches. One model scored these blind (arm hidden until after scoring); a Hindi-speaking reader should confirm. Each transcript below shows its scores.</p>";
+}
+function projection() {
+  const arms = [A, ...BS.filter(b => b === FINAL)];
+  let h = "<table><thead><tr><th></th>";
+  arms.forEach(a => h += `<th class='n'>${esc(a === A ? "A current" : "B+ " + a.replace("BPLUS_", ""))}</th>`);
+  h += "</tr></thead><tbody>";
+  const rows = [
+    ["<b>Reading 1: the config's 170 h of planned audio</b> (22,255 scripts)", null],
+    ["Text generation", a => "$" + D.projection[a].planned170.text.toLocaleString()],
+    ["Speech, at the delivered hours below", a => "$" + D.projection[a].planned170.tts.toLocaleString()],
+    ["Delivered audio (h)", a => D.projection[a].planned170.audio_h],
+    ["<b>Total</b>", a => "<b>$" + D.projection[a].planned170.total.toLocaleString() + "</b>"],
+    ["<b>Reading 2: 170 h of audio delivered</b>", null],
+    ["Scripts to plan", a => D.projection[a].delivered170.scripts.toLocaleString()],
+    ["Text generation", a => "$" + D.projection[a].delivered170.text.toLocaleString()],
+    ["Speech", a => "$" + D.projection[a].delivered170.tts.toLocaleString()],
+    ["<b>Total</b>", a => "<b>$" + D.projection[a].delivered170.total.toLocaleString() + "</b>"],
+  ];
+  rows.forEach(r => { h += r[1] ? `<tr><td>${r[0]}</td>${arms.map(a => `<td class='n'>${r[1](a)}</td>`).join("")}</tr>` : `<tr class="sep"><td colspan="${arms.length + 1}">${r[0]}</td></tr>`; });
+  $("#proj").innerHTML = h + "</tbody></table>";
+  const a = S(A), b = S(FINAL);
+  $("#projnotes").innerHTML = "<h3>How this is computed</h3><ul class='tight small'>" +
+    `<li>Text: this run's total text cost divided by the ${a.planned} planned slots (A ${usd(a.cost_per_planned,5)}, B+ ${usd(b.cost_per_planned,5)}), times the scripts. It includes every retry and every lost slot.</li>` +
+    `<li>Speech: $${D.constants.tts_usd_per_hour}/audio hour, measured in the PR #31 pilot (79 clips, 29.4 min) and consistent with the earlier Muse run. Same for both arms.</li>` +
+    `<li>Delivered audio runs above the plan: ${fmt(a.audio_over_plan)}x for A and ${fmt(b.audio_over_plan)}x for B+ here (estimated from words at ${D.constants.wps} words/s, not from audio). Reading 1 pays speech on that larger figure.</li>` +
+    `<li><b>Similarity gate, not included and large:</b> in a 144-slot audit (6 stories × 24 retellings) the configured gate (cosine 0.93) rejected 63% of retellings. If rejected clips are regenerated at that rate, text cost per accepted clip is about 2.7× (about 1.3× with a candidate rule that also needs one shared 4-word run). It hits both arms alike.</li><li><b>Not included:</b> human review, failed speech calls, and the doubling of Gemini speech rates on 2027-01-01 (it would add about $${Math.round(170 * D.constants.tts_usd_per_hour)} to either reading).</li>` +
+    `<li><b>Confidence:</b> 33 slots, one run per arm, so a few percent either way is noise. This plan has 21 plain and 12 negation slots only; condition, self-correction and minimal-pair slots cost more per clip and are not in the sample.</li></ul>`;
+}
+function gates() {
+  const names = ["slot_references", "entity_presence", "word_count", "level1_format", "entity_tagging", "disfluency_budget", "delivery_tags", "hard_case"];
+  let h = "<table><thead><tr><th>Gate</th>" + ARMS.map(a => `<th class='n'>${esc(a === A ? "A current" : "B+ " + a.replace("BPLUS_", ""))}</th>`).join("") + "</tr></thead><tbody>";
+  names.forEach(n => {
+    h += `<tr><td><code>${n}</code></td>` + ARMS.map(a => {
+      const sl = Object.values(D.arms[a].slots).filter(x => x.kept); const f = sl.filter(x => x.gates.some(g => g.name === n && !g.ok)).length;
+      return `<td class='n ${f ? "bad" : ""}'>${f} of ${sl.length}</td>`;
+    }).join("") + "</tr>";
+  });
+  h += `<tr class="sep"><td>Clips with any flag (gender agreement, address style, repeat, tag syntax)</td>` + ARMS.map(a => {
+    const sl = Object.values(D.arms[a].slots).filter(x => x.kept); return `<td class='n'>${sl.filter(x => x.flags.length).length} of ${sl.length}</td>`;
+  }).join("") + "</tr></tbody></table>";
+  $("#gates").innerHTML = h;
+}
+function runs() {
+  let h = "<table><thead><tr><th>Run</th><th class='n'>Kept</th><th class='n'>First attempt</th><th class='n'>Calls</th><th class='n'>Text cost</th><th class='n'>Per kept clip</th><th class='n'>Temp</th><th class='n'>Prompt tokens</th><th class='n'>Cached</th><th class='n'>Tags/clip</th></tr></thead><tbody>";
+  ARMS.forEach(a => { const s = S(a); h += `<tr><td>${esc(a)}</td><td class='n'>${s.kept}/${s.planned}</td><td class='n'>${s.first_attempt}</td><td class='n'>${s.calls}</td><td class='n'>${usd(s.total_cost)}</td><td class='n'>${usd(s.cost_per_kept, 5)}</td><td class='n'>${s.temperature == null ? "0.9" : s.temperature}</td><td class='n'>${s.prompt_tokens_mean}</td><td class='n'>${fmt((s.cached_share || 0) * 100, 0)}%</td><td class='n'>${fmt(s.tags_per_clip)}</td></tr>`; });
+  $("#runs").innerHTML = h + "</tbody></table><p class='small muted' style='margin-top:8px'>First attempt for A counts the script writer's attempt number after its brief stage; for B+ it is the writer call, which includes planning. Not the same event.</p>";
+}
+function caveats() {
+  $("#caveats").innerHTML = [
+    "The plan has 33 slots, 21 with no hard case and 12 negation. Condition, self-correction and minimal pairs were not dealt, so those paths are covered by unit tests only.",
+    "No audio was made. Duration is estimated from words. Tags are untested on audio beyond a small probe (see the tuning notes).",
+    "Quality has not been judged by a person. The gates check form (format, entities, tags, hard-case structure), not whether the Hindi sounds natural. The blind set is the way to find out.",
+    "Both arms use the same model (Muse), the same plan and the same entity catalog. Arm A was run once, on a prompt with a cache-marker bug that is also in the repo.",
+    "Similarity filtering was not part of the test, so variety across the 24 retellings of one story is untested. That is the run that decides whether B+ can replace the brief.",
+    "The OpenRouter key used was shared in chat. Rotate it.",
+  ].map(x => "<li>" + esc(x) + "</li>").join("");
+}
+
+/* ---------- transcripts ---------- */
+function renderTokens(toks) {
+  let h = "";
+  toks.forEach(t => {
+    if (t.k === "w") h += esc(t.t) + " ";
+    else if (t.k === "e") h += `<span class="e${t.wrong ? " wrong" : ""}" title="${esc(t.slot)}">${esc(t.t)}</span> `;
+    else if (t.k === "d") h += `<span class="d" title="${esc(t.type)}">${esc(t.t)}</span> `;
+    else if (t.k === "tag") h += `<span class="tag">${esc(t.t)}</span>`;
+    else if (t.k === "edit") h += `<span class="edit">${esc(t.t)}</span> `;
+    else if (t.k === "open") h += `<span class="span"><small>${esc(t.label)}</small>`;
+    else if (t.k === "mid") h += `<small> / </small>`;
+    else if (t.k === "close") h += `</span> `;
+    else if (t.k === "br") h += `<span class="br"></span>`;
+  });
+  return h;
+}
+function armPanel(arm, sid, cls) {
+  const s = D.arms[arm].slots[sid], sm = S(arm);
+  const title = arm === A ? "A: brief, judge, writer" : "B+: one call (" + arm.replace("BPLUS_", "") + ")";
+  if (!s.kept) return `<div class="arm ${cls}"><h3 style="margin-top:0">${esc(title)}</h3><p class="bad">Lost: no transcript was kept for this slot.</p>${s.first_issues && s.first_issues.length ? "<p class='small muted'>" + esc(s.first_issues.join("; ")) + "</p>" : ""}</div>`;
+  const ratio = s.words / s.target_words;
+  const failed = s.gates.filter(g => !g.ok);
+  let h = `<div class="arm ${cls}"><h3 style="margin-top:0">${esc(title)}</h3><div class="deva">${renderTokens(s.tokens)}</div>`;
+  h += `<div class="chips"><span class="chip">${s.words} words / plan ${s.target_words} (${ratio.toFixed(2)}x)</span><span class="chip">about ${s.est_s} s</span><span class="chip">${s.sentences} sentences</span>` +
+    `<span class="chip ${s.tags ? "" : "warn"}">${s.tags} tags</span><span class="chip">${s.disfluencies} disfluencies</span>` +
+    `<span class="chip">${s.attempts == null ? "?" : s.attempts} attempt${s.attempts === 1 ? "" : "s"}</span><span class="chip">${usd(s.cost, 5)}</span></div>`;
+  if (s.quality) h += `<div class="chips"><span class="chip" title="1 to 5, blind read">read: natural ${s.quality.N} · coherent ${s.quality.C} · entities ${s.quality.E}</span>` + s.quality.tags.map(t => `<span class="chip warn">${esc(t.toLowerCase())}</span>`).join("") + "</div>";
+  h += `<div class="chips">` + (failed.length ? failed.map(g => `<span class="chip bad" title="${esc(g.detail)}">✗ ${esc(g.name)}</span>`).join("") : `<span class="chip good">✓ all gates</span>`) +
+    s.flags.map(f => `<span class="chip warn" title="${esc(f)}">flag: ${esc(f.split(":")[0])}</span>`).join("") + "</div>";
+  if (failed.length) h += `<p class="small bad">${failed.map(g => esc(g.name + ": " + g.detail)).join("<br>")}</p>`;
+  h += `<details><summary>${arm === A ? "Brief the writer was given" : "What the model planned"}</summary><p class="small"><b>Goal:</b> ${esc((s.plan || {}).goal)}<br><b>Moment:</b> ${esc((s.plan || {}).moment)}${s.roles ? "<br><b>Roles:</b> " + esc(s.roles) : ""}</p></details>`;
+  h += `<details><summary>Entities in the clip (${s.entities.length})</summary><ul class="tight small">${s.entities.map(e => "<li class='deva' style='font-size:14px;line-height:1.5'>" + esc(e) + "</li>").join("")}</ul></details>`;
+  if (s.first_issues && s.first_issues.length) h += `<details><summary>First attempt was rejected</summary><p class="small">${esc(s.first_issues.join("; "))}</p></details>`;
+  return h + "</div>";
+}
+let CUR = -1, VIEW = [];
+function setupFilters() {
+  const uniq = k => [...new Set(D.slots.map(s => s[k]))].sort();
+  uniq("hard_case").forEach(v => $("#fhc").innerHTML += `<option>${esc(v)}</option>`);
+  uniq("domain").forEach(v => $("#fdom").innerHTML += `<option>${esc(v)}</option>`);
+  uniq("band").forEach(v => $("#fband").innerHTML += `<option>${esc(v)}</option>`);
+  $("#fbver").innerHTML = BS.map(b => `<option value="${esc(b)}"${b === FINAL ? " selected" : ""}>B+ column: ${esc(b.replace("BPLUS_", ""))}</option>`).join("");
+  ["q", "fhc", "fdom", "fband"].forEach(id => $("#" + id).addEventListener("input", applyFilters));
+  $("#fbver").addEventListener("input", () => { BSEL = $("#fbver").value; applyFilters(); });
+}
+function applyFilters() {
+  const q = $("#q").value.trim().toLowerCase(), hc = $("#fhc").value, dom = $("#fdom").value, band = $("#fband").value;
+  VIEW = D.slots.filter(s => (!hc || s.hard_case === hc) && (!dom || s.domain === dom) && (!band || s.band === band) &&
+    (!q || s.slot_id.toLowerCase().includes(q) || [A, BSEL].some(a => { const t = D.arms[a].slots[s.slot_id]; return t.kept && t.tokens.some(k => k.t && k.t.toLowerCase().includes(q)); })));
+  $("#list").innerHTML = VIEW.map((s, i) => {
+    const a = D.arms[A].slots[s.slot_id], b = D.arms[BSEL].slots[s.slot_id];
+    const first = (b.kept ? b.tokens.filter(t => t.k === "w" || t.k === "e").slice(0, 6).map(t => t.t).join(" ") : "");
+    return `<div class="row" data-i="${i}"><div class="dots"><span class="dot" style="background:${a.kept ? "var(--a)" : "var(--bad)"}" title="A"></span><span class="dot" style="background:${b.kept ? "var(--b)" : "var(--bad)"}" title="B+"></span></div><div><div class="rid">${esc(s.slot_id)} · ${esc(s.hard_case)} · ${s.target_s}s</div><div class="snip">${esc(first)}</div></div></div>`;
+  }).join("");
+  $("#list").onclick = e => { const r = e.target.closest(".row"); if (r) show(+r.dataset.i); };
+  if (CUR >= 0 && VIEW[CUR]) show(CUR); else if (VIEW.length) show(0);
+}
+function show(i) {
+  if (i < 0 || i >= VIEW.length) return; CUR = i; const s = VIEW[i];
+  document.querySelectorAll(".row").forEach(e => e.classList.toggle("sel", +e.dataset.i === i));
+  document.querySelector(".row.sel")?.scrollIntoView({block: "nearest"});
+  const ppl = (s.people || []).map(p => `<li><b>${esc(p.role)}</b>: ${esc(p.description)}</li>`).join("");
+  const ents = (s.card_entities || []).map(e => `<li>${esc(e.type)}: ${esc(e.description)}</li>`).join("");
+  $("#detail").innerHTML = `<div class="card" style="margin-bottom:14px"><div class="chips"><span class="pill">${esc(s.domain)}</span><span class="pill">${esc(s.band)} · ${s.target_s} s</span><span class="pill">${esc(s.mode)}</span><span class="pill">${esc(s.hard_case)}</span><span class="pill">${esc(s.gender)}, ${esc(s.age)}, ${esc(s.register)}</span><span class="pill">digits: ${esc(s.digit_style)}</span><span class="pill">entities ${s.entity_range[0]}-${s.entity_range[1]}</span></div>` +
+    `<details><summary>Scenario: ${esc(s.title)}</summary><p class="scn">${esc(s.story)}</p><p class="small muted">${esc(s.setting)}</p><h3>People</h3><ul class="tight small">${ppl}</ul><h3>Entities on the card</h3><ul class="tight small">${ents}</ul></details></div>` +
+    `<div class="cols">${armPanel(A, s.slot_id, "a")}${armPanel(BSEL, s.slot_id, "b")}</div>`;
+}
+addEventListener("keydown", e => { if (["INPUT", "SELECT", "TEXTAREA"].includes(e.target.tagName) || $("#v-transcripts").hidden) return; if (e.key === "j") show(CUR + 1); if (e.key === "k") show(CUR - 1); });
+
+/* ---------- boot ---------- */
+$("#subtitle").textContent = `Same ${S(A).planned} planned slots, same model, same entity catalog, text only (no speech yet). Config ${D.constants.config}.`;
+$("#hdrmeta").textContent = `${S(A).planned} slots · final B+ run: ${FINAL}`;
+headline(); charts(); quality(); projection(); gates(); runs(); caveats(); setupFilters(); applyFilters(); route();
+</script>
+</body>
+</html>

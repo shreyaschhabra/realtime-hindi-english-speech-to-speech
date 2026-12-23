@@ -1,0 +1,100 @@
+# Pipeline R (manual-recording transcripts). Every value is PROVISIONAL: it comes from manual_transcript_plan.md
+# (sections 2, 4, 6, 7). Change a value only together with config_version and config/fingerprints.json.
+config_version: rec-v3-2026-10-30      # bump on every value change; config/fingerprints.json must match
+status: provisional                    # provisional | approved
+
+budget:
+  hours_target: 40.0                   # PS: the recorded set is about 40 h of audio
+  clips_per_scenario: 5                # owner decision 30 Oct
+  reserve_share: 0.15                  # extra scenarios held back for rejected recordings (decision D3)
+  hours_cap_ps: 200                    # PS cap for the whole Part A dataset (information; this set counts toward it)
+
+duration_bands:                        # owner decision 30 Oct: every clip 20 to 50 s
+  - {name: b20_30, lo: 20, hi: 30, share: 0.30, entities: [4, 7]}
+  - {name: b30_40, lo: 30, hi: 40, share: 0.40, entities: [6, 9]}
+  - {name: b40_50, lo: 40, hi: 50, share: 0.30, entities: [8, 12]}
+
+words:
+  per_second: 2.6                      # real spontaneous speech measured 2.70; read speech assumed a little slower; the pilot replaces this
+  tolerance: 0.20                      # accepted word count is the target plus or minus this fraction
+
+audio:
+  min_seconds: 20                      # recording accepted at intake between these
+  max_seconds: 55                      # PS clip cap is 60 s
+
+quotas:                                # each axis sums to 1; dealt as exact decks by the planner
+  gender: {female: 0.50, male: 0.50}
+  age_band: {age_18_30: 0.30, age_31_50: 0.45, age_51_plus: 0.25}
+  speech_register: {casual: 0.60, formal: 0.40}
+  tech_familiarity: {low: 0.25, medium: 0.50, high: 0.25}
+  listener: {service_agent: 0.70, official_or_shop: 0.15, family_or_friend: 0.15}
+  code_mix: {low: 0.25, medium: 0.50, high: 0.25}
+  digit_style: {hindi_names: 0.70, english_names: 0.15, grouped: 0.10, english_grouped: 0.05}
+  position: {early: 0.34, mid: 0.33, late: 0.33}
+  occupation: even                     # dealt evenly within each domain (owner decision 30 Oct)
+  situation_type: even
+  moment_type: even                    # five distinct moments per scenario, balanced over the whole set
+  phenomenon:                          # primary phenomenon per clip (taxonomy to be written in step R1)
+    none: 0.15
+    negation: 0.10
+    condition: 0.10
+    self_correction: 0.12
+    refusal_or_confirmation: 0.10
+    role_swap: 0.08
+    decisive_final_verb: 0.15
+    approximate_or_relative: 0.08
+    dictation: 0.07
+    question_vs_statement: 0.05
+
+contrast_pairs:
+  enabled: false                       # phase 2: OFF by default (owner decision 30 Oct); the planner can deal pairs when true
+  scenario_share: 0.30                 # share of scenarios with a minimal pair among their 5 clips
+
+fact_sheet:                            # what a scenario seed must hold
+  min_facts: 18
+  min_numeric_facts: 12
+  max_shared_values_between_clips: 3
+  max_clips_per_value: 3
+
+coverage:                              # per-clip entity coverage rules
+  min_distinct_classes: 3
+  max_class_share: 0.50
+  min_numeric_entities: 1
+  digit_string_clip_share: 0.60        # share of clips with a PHONE or ACCOUNT_ID entity
+  person_or_org_clip_share: 0.50
+  otp_pin_entity_share_max: 0.03
+  max_entity_word_share: 0.60          # the spoken forms of a clip's entities may use at most this share of its maximum word count (measured: 1.1% of clips exceed it without a rule)
+
+reader_text:                           # hard limits checked on every transcript
+  max_sentence_words: 30
+  max_consecutive_number_words: 12
+  max_digit_string_length: 12
+  max_unbroken_sentence_seconds: 8
+
+overlap:                               # thresholds are provisional until calibrated in step R5
+  seed_vs_cards_cosine_max: 0.85
+  clip_vs_clip_domain_cosine_max: 0.93
+  clip_vs_scenario_siblings_cosine_max: 0.90
+  clip_vs_synthetic_cosine_max: 0.90
+  clip_vs_synthetic_ngram6_share_max: 0.10
+  shared_digit_strings_with_synthetic_max: 0
+  name_use_max: 3
+  org_or_place_class_share_max: 0.04
+  opener4_share_max: 0.005
+  phrase6_share_max: 0.003
+
+readers:
+  min_readers_per_scenario: 3
+  max_hours_per_reader: 0.8
+  asr_cer_max: 0.05                    # intake check once audio checks exist
+
+planner:
+  seed: rec-plan-seed-1                # every random choice in the planner derives from this string
+
+generation:                            # DECISIONS PENDING: left empty on purpose
+  provider: null
+  seed_writer_model: null
+  clip_writer_model: null
+  temperature: null
+  max_output_tokens: null
+  max_script_retries: 3
