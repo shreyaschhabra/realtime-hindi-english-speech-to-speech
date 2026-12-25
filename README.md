@@ -15,8 +15,8 @@ It fine-tunes a Hindi version of **Hibiki-Zero**, a 3.13B streaming speech-to-sp
 | [`synthetic_data/`](synthetic_data) | Plans, writes, checks, filters and voices Hindi/Hinglish clips | 13,920 clips, 101 hours, 30 voices |
 | [`audio_augmentation/`](audio_augmentation) | Simulates phone codecs, noise and echo without changing timing | Within 2.1 dB of real phone audio |
 | [`sft/`](sft) | Fine-tuning trainer with augmentation during training, loss variants and data checks | Caught 446 evaluation clips in new training lists |
-| [`grpo/`](grpo) | GRPO loop, judge and exact-digit rewards, audio check, reward attack suite | Long numbers right in 34 of 48 texts, but only 7 of 48 spoken outputs |
-| [`serving/`](serving) | WebSocket server for live translation | 19 protocol checks, with a stand-in model |
+| [`grpo/`](grpo) | GRPO loop, judge and exact-digit rewards, audio check, reward attack suite | Measured long numbers right in 34 of 48 texts, but only 9 of 48 spoken outputs, in one early fine-tuned model |
+| [`serving/`](serving) | WebSocket server for live translation, used in the team's submission | 33 ms median from input frame to output frame (one H100, 80 ms frames) |
 
 ```mermaid
 flowchart LR
@@ -34,7 +34,7 @@ flowchart LR
 - **SFT:** [`channel_aug_v31.py`](sft/training/channel_aug_v31.py), [`preflight.py`](sft/training/preflight.py); leak check in [`final_split_overlap.py`](grpo/analysis/final_split_overlap.py)
 - **GRPO:** [`grpo_train.py`](grpo/tools/mnd_sft/grpo_train.py), [`losses.py`](grpo/grpo/losses.py), [design notes](grpo/docs/GRPO_PIPELINE.md)
 - **Rewards:** [`digit_reward.py`](grpo/tools/mnd_sft/digit_reward.py), [`audio_gate.py`](grpo/tools/mnd_sft/audio_gate.py), [`reward_gaming`](grpo/tests/reward_gaming)
-- **Comparing models:** [`compare.py`](grpo/eval/compare.py). On 401 development clips, a team GRPO checkpoint kept intent 4.5 points more often than its SFT baseline (95% interval 0.2 to 8.7).
+- **Comparing models:** [`compare.py`](grpo/eval/compare.py). On 401 development clips, a team GRPO checkpoint kept intent 4.5 points more often than its SFT baseline (95% interval 0.2 to 8.7). On the 1,066 main sessions the same checkpoint gained 2.3 points, which is inconclusive (-0.2 to 4.9).
 
 ## Run the tests
 
@@ -57,7 +57,8 @@ On a Mac without a GPU (23 December 2026): 713 generator tests pass and 1 known 
 
 - Model weights, audio, transcripts and API outputs are not included; competition rules restrict them. Training and live translation will not run from this repo alone.
 - My GRPO loop was tested on CPU and in a short GPU dry run. Ajitesh Irij trained the team's RL checkpoints with a separate trainer.
-- Clip hours are what the pipeline generated, not what the final training set used.
+- Clip hours are what the pipeline generated. The final training set used 7,400 synthetic clips (54.8 hours).
+- A teammate, Ajitesh Irij, first noticed that long numbers could be right in text but wrong in speech. My audio check measured it. The figure of 9 uses the Fourier-2B recognizer; an earlier run with Whisper gave 7.
 - Server paths and account names are placeholders.
 
 ## Credits
