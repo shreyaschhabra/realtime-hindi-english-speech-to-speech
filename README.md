@@ -57,7 +57,7 @@ On a Mac without a GPU (23 December 2026): 713 generator tests pass and 1 known 
 
 - Model weights, audio, transcripts and API outputs are not included; competition rules restrict them. Training and live translation will not run from this repo alone.
 - My GRPO loop was tested on CPU and in a short GPU dry run. Ajitesh Irij trained the team's RL checkpoints with a separate trainer.
-- Clip hours are what the pipeline generated. The final training set used 7,400 synthetic clips (54.8 hours).
+- Clip hours are what the pipeline generated. The final training set used 7,756 synthetic clips (57.5 hours).
 - A teammate, Ajitesh Irij, first noticed that long numbers could be right in text but wrong in speech. My audio check measured it. The figure of 9 uses the Fourier-2B recognizer; an earlier run with Whisper gave 7.
 - Server paths and account names are placeholders.
 
